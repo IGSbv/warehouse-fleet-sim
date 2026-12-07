@@ -11,7 +11,8 @@ def _controllers(context, *_args, **_kwargs):
     return [Node(
         package='warehouse_navigation', executable='navigation_controller',
         namespace=f'{prefix}_{index}', name='navigation_controller', output='screen',
-        parameters=[{'robot_id': f'{prefix}_{index}', 'use_sim_time': False}],
+        parameters=[{'robot_id': f'{prefix}_{index}', 'use_sim_time': False,
+                     'robot_count': count, 'robot_prefix': prefix}],
         condition=IfCondition(LaunchConfiguration('start_controllers')),
     ) for index in range(1, count + 1)]
 

@@ -24,6 +24,10 @@ Ubuntu 22.04, ROS 2 Humble, and Gazebo Classic 11:
 - one-robot RL Gazebo acceptance: working
 - certified static RL clear-route success: 97.27%
 - certified static RL collision rate: 0%
+- dynamic-obstacle Gazebo tests (moving pedestrian): classical crossing,
+  head-on and five-robot fleet pass; RL crossing and head-on pass (head-on
+  only just within its time limit); RL fleet still fails on time. See
+  `docs/VERIFICATION.md` and run `bash tools/run_dynamic_obstacle_tests.sh`.
 
 The deployed RL certificate is intentionally scoped to **static warehouse
 obstacles only**. Temporal TTC is disabled because raw Gazebo LiDAR produced

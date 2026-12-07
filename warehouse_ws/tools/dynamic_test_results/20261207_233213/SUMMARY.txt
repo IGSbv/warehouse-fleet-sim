@@ -1,0 +1,8 @@
+controller scenario  verdict         tasks  min gap obs min gap bots robot hit obs hit bot-bot
+----------------------------------------------------------------------------------------------
+classical  crossing  PASS            1/1       +0.049 m          n/a         0       0       0
+classical  fleet     PASS            5/5       +0.279 m     +0.166 m         0       0       0
+classical  headon    PASS            1/1       +0.344 m          n/a         0       0       0
+rl         crossing  PASS            1/1       -0.007 m          n/a         0       2       0
+rl         fleet     FAIL_TASK       0/5       +0.422 m     +0.106 m         0       0       0
+rl         headon    PASS            1/1       +0.054 m          n/a         0       0       0

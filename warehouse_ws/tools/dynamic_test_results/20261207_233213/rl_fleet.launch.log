@@ -1,0 +1,557 @@
+[INFO] [launch]: All log files can be found below /home/sbv/.ros/log/2026-12-07-23-38-39-252761-DESKTOP-0BJ96AD-25736
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: Spawning 5 isolated warehouse robots.
+[INFO] [gzserver-1]: process started with pid [25848]
+[INFO] [robot_state_publisher-2]: process started with pid [25850]
+[INFO] [spawn_entity.py-3]: process started with pid [25852]
+[INFO] [robot_state_publisher-4]: process started with pid [25854]
+[INFO] [spawn_entity.py-5]: process started with pid [25856]
+[INFO] [robot_state_publisher-6]: process started with pid [25858]
+[INFO] [spawn_entity.py-7]: process started with pid [25860]
+[INFO] [robot_state_publisher-8]: process started with pid [25862]
+[INFO] [spawn_entity.py-9]: process started with pid [25864]
+[INFO] [robot_state_publisher-10]: process started with pid [25866]
+[INFO] [spawn_entity.py-11]: process started with pid [25868]
+[INFO] [fleet_manager-12]: process started with pid [25870]
+[INFO] [status_simulator-13]: process started with pid [25872]
+[INFO] [status_simulator-14]: process started with pid [25874]
+[INFO] [status_simulator-15]: process started with pid [25876]
+[INFO] [status_simulator-16]: process started with pid [25878]
+[INFO] [status_simulator-17]: process started with pid [25886]
+[INFO] [warehouse_map_server-18]: process started with pid [25888]
+[INFO] [traffic_coordinator-19]: process started with pid [25892]
+[INFO] [onnx_policy_node-20]: process started with pid [25894]
+[INFO] [onnx_policy_node-21]: process started with pid [25898]
+[INFO] [onnx_policy_node-22]: process started with pid [25900]
+[INFO] [onnx_policy_node-23]: process started with pid [25902]
+[INFO] [onnx_policy_node-24]: process started with pid [25904]
+[robot_state_publisher-4] [INFO] [1796666934.258027839] [robot_2.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-4] [INFO] [1796666934.258187917] [robot_2.robot_state_publisher]: got segment base_link
+[robot_state_publisher-4] [INFO] [1796666934.258201552] [robot_2.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-4] [INFO] [1796666934.258210870] [robot_2.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-4] [INFO] [1796666934.258218674] [robot_2.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-4] [INFO] [1796666934.258229584] [robot_2.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-4] [INFO] [1796666934.258242178] [robot_2.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-6] [INFO] [1796666934.290670112] [robot_3.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-6] [INFO] [1796666934.290850507] [robot_3.robot_state_publisher]: got segment base_link
+[robot_state_publisher-6] [INFO] [1796666934.290869833] [robot_3.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-6] [INFO] [1796666934.290883358] [robot_3.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-6] [INFO] [1796666934.290895220] [robot_3.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-6] [INFO] [1796666934.290907202] [robot_3.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-6] [INFO] [1796666934.290919044] [robot_3.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-10] [INFO] [1796666934.323017784] [robot_5.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-10] [INFO] [1796666934.323175377] [robot_5.robot_state_publisher]: got segment base_link
+[robot_state_publisher-10] [INFO] [1796666934.323189253] [robot_5.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-10] [INFO] [1796666934.323198290] [robot_5.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-10] [INFO] [1796666934.323206335] [robot_5.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-10] [INFO] [1796666934.323214320] [robot_5.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-10] [INFO] [1796666934.323221854] [robot_5.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-2] [INFO] [1796666934.323137677] [robot_1.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-2] [INFO] [1796666934.323251508] [robot_1.robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1796666934.323268700] [robot_1.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-2] [INFO] [1796666934.323282115] [robot_1.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-2] [INFO] [1796666934.323293446] [robot_1.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-2] [INFO] [1796666934.323304777] [robot_1.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-2] [INFO] [1796666934.323315838] [robot_1.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-8] [INFO] [1796666934.326872406] [robot_4.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-8] [INFO] [1796666934.326995024] [robot_4.robot_state_publisher]: got segment base_link
+[robot_state_publisher-8] [INFO] [1796666934.327009020] [robot_4.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-8] [INFO] [1796666934.327018177] [robot_4.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-8] [INFO] [1796666934.327026342] [robot_4.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-8] [INFO] [1796666934.327034427] [robot_4.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-8] [INFO] [1796666934.327042121] [robot_4.robot_state_publisher]: got segment right_wheel_link
+[gzserver-1] Gazebo multi-robot simulator, version 11.10.2
+[gzserver-1] Copyright (C) 2012 Open Source Robotics Foundation.
+[gzserver-1] Released under the Apache 2 License.
+[gzserver-1] http://gazebosim.org
+[gzserver-1] 
+[gzserver-1] [1;33m[Wrn] [gazebo_ros_init.cpp:178] [0m[1;33m
+[gzserver-1] #     # ####### ####### ###  #####  #######
+[gzserver-1] ##    # #     #    #     #  #     # #
+[gzserver-1] # #   # #     #    #     #  #       #
+[gzserver-1] #  #  # #     #    #     #  #       #####
+[gzserver-1] #   # # #     #    #     #  #       #
+[gzserver-1] #    ## #     #    #     #  #     # #
+[gzserver-1] #     # #######    #    ###  #####  #######
+[gzserver-1] 
+[gzserver-1] This version of Gazebo, now called Gazebo classic, reaches end-of-life
+[gzserver-1] in January 2025. Users are highly encouraged to migrate to the new Gazebo
+[gzserver-1] using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration?utm_source=gazebo_ros_pkgs&utm_medium=cli)
+[gzserver-1] 
+[gzserver-1] [0m[1;33m
+[spawn_entity.py-9] [INFO] [1796666937.871373573] [spawn_robot_4]: Spawn Entity started
+[spawn_entity.py-9] [INFO] [1796666937.872240655] [spawn_robot_4]: Loading entity published on topic /robot_4/robot_description
+[spawn_entity.py-9] [INFO] [1796666937.879050152] [spawn_robot_4]: Waiting for entity xml on /robot_4/robot_description
+[spawn_entity.py-9] [INFO] [1796666937.882128235] [spawn_robot_4]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-9] [INFO] [1796666937.882858242] [spawn_robot_4]: Waiting for service /spawn_entity
+[spawn_entity.py-5] [INFO] [1796666937.928489960] [spawn_robot_2]: Spawn Entity started
+[spawn_entity.py-5] [INFO] [1796666937.929364897] [spawn_robot_2]: Loading entity published on topic /robot_2/robot_description
+[spawn_entity.py-5] [INFO] [1796666937.934371735] [spawn_robot_2]: Waiting for entity xml on /robot_2/robot_description
+[spawn_entity.py-5] [INFO] [1796666937.937474153] [spawn_robot_2]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-5] [INFO] [1796666937.938256758] [spawn_robot_2]: Waiting for service /spawn_entity
+[spawn_entity.py-7] [INFO] [1796666938.012021514] [spawn_robot_3]: Spawn Entity started
+[spawn_entity.py-7] [INFO] [1796666938.012700716] [spawn_robot_3]: Loading entity published on topic /robot_3/robot_description
+[spawn_entity.py-7] [INFO] [1796666938.017920300] [spawn_robot_3]: Waiting for entity xml on /robot_3/robot_description
+[spawn_entity.py-7] [INFO] [1796666938.020224073] [spawn_robot_3]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-7] [INFO] [1796666938.020902885] [spawn_robot_3]: Waiting for service /spawn_entity
+[spawn_entity.py-11] [INFO] [1796666938.025430983] [spawn_robot_5]: Spawn Entity started
+[spawn_entity.py-11] [INFO] [1796666938.026271415] [spawn_robot_5]: Loading entity published on topic /robot_5/robot_description
+[spawn_entity.py-3] [INFO] [1796666938.034289100] [spawn_robot_1]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1796666938.035171400] [spawn_robot_1]: Loading entity published on topic /robot_1/robot_description
+[spawn_entity.py-11] [INFO] [1796666938.038029252] [spawn_robot_5]: Waiting for entity xml on /robot_5/robot_description
+[spawn_entity.py-11] [INFO] [1796666938.041128454] [spawn_robot_5]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-11] [INFO] [1796666938.041907051] [spawn_robot_5]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1796666938.044080641] [spawn_robot_1]: Waiting for entity xml on /robot_1/robot_description
+[spawn_entity.py-3] [INFO] [1796666938.046847325] [spawn_robot_1]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1796666938.047644558] [spawn_robot_1]: Waiting for service /spawn_entity
+[spawn_entity.py-5] [INFO] [1796666938.954758537] [spawn_robot_2]: Calling service /spawn_entity
+[spawn_entity.py-7] [INFO] [1796666939.035623024] [spawn_robot_3]: Calling service /spawn_entity
+[spawn_entity.py-11] [INFO] [1796666939.060528773] [spawn_robot_5]: Calling service /spawn_entity
+[spawn_entity.py-3] [INFO] [1796666939.066476700] [spawn_robot_1]: Calling service /spawn_entity
+[spawn_entity.py-9] [INFO] [1796666939.147882098] [spawn_robot_4]: Calling service /spawn_entity
+[spawn_entity.py-5] [INFO] [1796666939.558908954] [spawn_robot_2]: Spawn status: SpawnEntity: Successfully spawned entity [robot_2]
+[gzserver-1] [1;32m[Msg] [0m[1;32mWaiting for master.[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mConnected to gazebo master @ [0m[1;32mhttp://127.0.0.1:12967[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mPublicized address: [0m[1;32m10.255.255.254[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mLoading world file [[0m[1;32m/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_gazebo/share/warehouse_gazebo/worlds/warehouse.world[0m[1;32m][0m[1;32m
+[onnx_policy_node-20] [INFO] [1796666939.582275843] [robot_1.onnx_policy_node]: Loaded validated policy warehouse_policy.onnx with CPUExecutionProvider.
+[onnx_policy_node-23] [INFO] [1796666939.596768875] [robot_4.onnx_policy_node]: Loaded validated policy warehouse_policy.onnx with CPUExecutionProvider.
+[onnx_policy_node-22] [INFO] [1796666939.596768915] [robot_3.onnx_policy_node]: Loaded validated policy warehouse_policy.onnx with CPUExecutionProvider.
+[onnx_policy_node-24] [INFO] [1796666939.597563612] [robot_5.onnx_policy_node]: Loaded validated policy warehouse_policy.onnx with CPUExecutionProvider.
+[onnx_policy_node-20] [WARN] [1796666939.626108477] [robot_1.onnx_policy_node]: Motion inhibited: waiting for fresh odometry, LiDAR, and goal data.
+[onnx_policy_node-22] [WARN] [1796666939.641847205] [robot_3.onnx_policy_node]: Motion inhibited: waiting for fresh odometry, LiDAR, and goal data.
+[onnx_policy_node-24] [WARN] [1796666939.643395022] [robot_5.onnx_policy_node]: Motion inhibited: waiting for fresh odometry, LiDAR, and goal data.
+[onnx_policy_node-23] [WARN] [1796666939.650419140] [robot_4.onnx_policy_node]: Motion inhibited: waiting for fresh odometry, LiDAR, and goal data.
+[gzserver-1] [0m[1;33m[0m[1;33m[0m[INFO] [1796666939.685235753] [robot_2.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796666939.685755920] [robot_2.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796666939.686868539] [robot_2.differential_drive]: Subscribed to [/robot_2/cmd_vel]
+[gzserver-1] [INFO] [1796666939.689668834] [robot_2.differential_drive]: Advertise odometry on [/robot_2/odom]
+[gzserver-1] [INFO] [1796666939.694732959] [robot_2.differential_drive]: Publishing odom transforms between [robot_2/odom] and [robot_2/base_footprint]
+[INFO] [spawn_entity.py-5]: process has finished cleanly [pid 25856]
+[onnx_policy_node-21] [INFO] [1796666939.872591906] [robot_2.onnx_policy_node]: Loaded validated policy warehouse_policy.onnx with CPUExecutionProvider.
+[onnx_policy_node-21] [WARN] [1796666939.925992696] [robot_2.onnx_policy_node]: Motion inhibited: waiting for fresh odometry, LiDAR, and goal data.
+[spawn_entity.py-7] [INFO] [1796666940.125937722] [spawn_robot_3]: Spawn status: SpawnEntity: Successfully spawned entity [robot_3]
+[fleet_manager-12] [INFO] [1796666940.221523865] [fleet_manager]: Fleet manager ready for 5 robots; allocator=hungarian.
+[gzserver-1] [INFO] [1796666940.234026246] [robot_3.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796666940.234140458] [robot_3.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796666940.235171816] [robot_3.differential_drive]: Subscribed to [/robot_3/cmd_vel]
+[gzserver-1] [INFO] [1796666940.236146407] [robot_3.differential_drive]: Advertise odometry on [/robot_3/odom]
+[gzserver-1] [INFO] [1796666940.238077878] [robot_3.differential_drive]: Publishing odom transforms between [robot_3/odom] and [robot_3/base_footprint]
+[INFO] [spawn_entity.py-7]: process has finished cleanly [pid 25860]
+[spawn_entity.py-11] [INFO] [1796666940.670663338] [spawn_robot_5]: Spawn status: SpawnEntity: Successfully spawned entity [robot_5]
+[gzserver-1] [INFO] [1796666940.777351929] [robot_5.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796666940.777449841] [robot_5.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796666940.778098908] [robot_5.differential_drive]: Subscribed to [/robot_5/cmd_vel]
+[gzserver-1] [INFO] [1796666940.778664931] [robot_5.differential_drive]: Advertise odometry on [/robot_5/odom]
+[gzserver-1] [INFO] [1796666940.780651003] [robot_5.differential_drive]: Publishing odom transforms between [robot_5/odom] and [robot_5/base_footprint]
+[INFO] [spawn_entity.py-11]: process has finished cleanly [pid 25868]
+[spawn_entity.py-3] [INFO] [1796666941.273703076] [spawn_robot_1]: Spawn status: SpawnEntity: Successfully spawned entity [robot_1]
+[gzserver-1] [INFO] [1796666941.379067328] [robot_1.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796666941.379175309] [robot_1.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796666941.379854872] [robot_1.differential_drive]: Subscribed to [/robot_1/cmd_vel]
+[gzserver-1] [INFO] [1796666941.380436994] [robot_1.differential_drive]: Advertise odometry on [/robot_1/odom]
+[gzserver-1] [INFO] [1796666941.382058479] [robot_1.differential_drive]: Publishing odom transforms between [robot_1/odom] and [robot_1/base_footprint]
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 25852]
+[spawn_entity.py-9] [INFO] [1796666941.826322428] [spawn_robot_4]: Spawn status: SpawnEntity: Successfully spawned entity [robot_4]
+[gzserver-1] [INFO] [1796666941.837325784] [robot_4.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796666941.837451598] [robot_4.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796666941.837941970] [robot_4.differential_drive]: Subscribed to [/robot_4/cmd_vel]
+[gzserver-1] [INFO] [1796666941.838501750] [robot_4.differential_drive]: Advertise odometry on [/robot_4/odom]
+[gzserver-1] [INFO] [1796666941.840144414] [robot_4.differential_drive]: Publishing odom transforms between [robot_4/odom] and [robot_4/base_footprint]
+[INFO] [spawn_entity.py-9]: process has finished cleanly [pid 25864]
+[gzserver-1] [INFO] [1796666964.764195151] [dyn_obs.dyn_obs_planar_move]: Subscribed to [/dyn_obs/cmd_vel]
+[gzserver-1] [INFO] [1796666964.764874474] [dyn_obs.dyn_obs_planar_move]: Advertise odometry on [/dyn_obs/odom]
+[fleet_manager-12] [INFO] [1796666968.213350951] [fleet_manager]: Assigned task dyn_fleet_1 to robot_1; cost=12.74.
+[onnx_policy_node-20] [INFO] [1796666968.213469341] [robot_1.onnx_policy_node]: Received task 'dyn_fleet_1': pickup=(4.00, 4.50), dropoff=(-4.00, -3.65).
+[onnx_policy_node-21] [INFO] [1796666968.261390494] [robot_2.onnx_policy_node]: Received task 'dyn_fleet_2': pickup=(3.00, 4.50), dropoff=(-3.00, -3.65).
+[fleet_manager-12] [INFO] [1796666968.272130160] [fleet_manager]: Assigned task dyn_fleet_2 to robot_2; cost=11.42.
+[onnx_policy_node-20] [INFO] [1796666968.284718921] [robot_1.onnx_policy_node]: Planned 81 waypoints to (4.00, 4.50).
+[onnx_policy_node-22] [INFO] [1796666968.310049851] [robot_3.onnx_policy_node]: Received task 'dyn_fleet_3': pickup=(2.00, 4.50), dropoff=(1.50, -3.65).
+[fleet_manager-12] [INFO] [1796666968.330144608] [fleet_manager]: Assigned task dyn_fleet_3 to robot_3; cost=10.31.
+[onnx_policy_node-21] [INFO] [1796666968.332425658] [robot_2.onnx_policy_node]: Planned 81 waypoints to (3.00, 4.50).
+[onnx_policy_node-22] [INFO] [1796666968.378958982] [robot_3.onnx_policy_node]: Planned 81 waypoints to (2.00, 4.50).
+[onnx_policy_node-23] [INFO] [1796666968.387693120] [robot_4.onnx_policy_node]: Received task 'dyn_fleet_4': pickup=(1.00, 4.50), dropoff=(2.50, -3.65).
+[fleet_manager-12] [INFO] [1796666968.390828999] [fleet_manager]: Assigned task dyn_fleet_4 to robot_4; cost=9.50.
+[onnx_policy_node-24] [INFO] [1796666968.437751998] [robot_5.onnx_policy_node]: Received task 'dyn_fleet_5': pickup=(0.00, 4.50), dropoff=(3.50, -3.65).
+[fleet_manager-12] [INFO] [1796666968.448382539] [fleet_manager]: Assigned task dyn_fleet_5 to robot_5; cost=9.07.
+[onnx_policy_node-23] [INFO] [1796666968.454493701] [robot_4.onnx_policy_node]: Planned 81 waypoints to (1.00, 4.50).
+[onnx_policy_node-24] [INFO] [1796666968.512046742] [robot_5.onnx_policy_node]: Planned 81 waypoints to (0.00, 4.50).
+[onnx_policy_node-24] [INFO] [1796666975.962560342] [robot_5.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-22] [INFO] [1796666976.307569369] [robot_3.onnx_policy_node]: Dynamic guard stop: yielding to robot_4
+[onnx_policy_node-22] [INFO] [1796666988.005504437] [robot_3.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-20] [INFO] [1796666989.600164468] [robot_1.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-20] [INFO] [1796667002.711702610] [robot_1.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-21] [INFO] [1796667009.514297388] [robot_2.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-20] [INFO] [1796667012.301265930] [robot_1.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-21] [INFO] [1796667020.143978655] [robot_2.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-22] [INFO] [1796667039.295797677] [robot_3.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-22] [INFO] [1796667052.889413078] [robot_3.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-22] [INFO] [1796667072.592579075] [robot_3.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-21] [INFO] [1796667087.244911996] [robot_2.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-23] [INFO] [1796667095.007459926] [robot_4.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-24] [INFO] [1796667097.171413276] [robot_5.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-23] [INFO] [1796667099.488542611] [robot_4.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-24] [INFO] [1796667105.459853515] [robot_5.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-21] [INFO] [1796667106.117485684] [robot_2.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-21] [INFO] [1796667117.822115502] [robot_2.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-22] [INFO] [1796667119.092608695] [robot_3.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-22] [INFO] [1796667126.203924131] [robot_3.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-20] [INFO] [1796667128.302378501] [robot_1.onnx_policy_node]: Task 'dyn_fleet_1' pickup reached; planning drop-off.
+[onnx_policy_node-20] [INFO] [1796667128.375931162] [robot_1.onnx_policy_node]: Planned 80 waypoints to (-4.00, -3.65).
+[onnx_policy_node-24] [INFO] [1796667128.959741792] [robot_5.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-24] [INFO] [1796667148.852128777] [robot_5.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-21] [INFO] [1796667149.220148698] [robot_2.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-22] [INFO] [1796667152.198109935] [robot_3.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-21] [INFO] [1796667162.322857740] [robot_2.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-23] [INFO] [1796667163.895433039] [robot_4.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-23] [INFO] [1796667168.496233857] [robot_4.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-23] [INFO] [1796667171.799287978] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-21] [INFO] [1796667172.820244960] [robot_2.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-23] [INFO] [1796667174.297644469] [robot_4.onnx_policy_node]: Dynamic guard reverse: yielding (backing away)
+[onnx_policy_node-24] [INFO] [1796667176.167911062] [robot_5.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-23] [INFO] [1796667176.897161664] [robot_4.onnx_policy_node]: Dynamic guard reverse: yielding (backing away)
+[onnx_policy_node-20] [INFO] [1796667177.524093446] [robot_1.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-21] [INFO] [1796667178.115700480] [robot_2.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-24] [INFO] [1796667178.179467311] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding to robot_4
+[onnx_policy_node-23] [INFO] [1796667178.906250255] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667180.264571735] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding to robot_4
+[onnx_policy_node-23] [INFO] [1796667181.011554088] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667182.257814222] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding to robot_4
+[onnx_policy_node-24] [INFO] [1796667183.058621877] [robot_5.onnx_policy_node]: Planned 86 waypoints to (0.00, 4.50).
+[onnx_policy_node-23] [INFO] [1796667183.085496667] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667183.100950501] [robot_5.onnx_policy_node]: Blocked for 6.0s; replanned around 1 stationary obstacle(s) (76 -> 86 waypoints).
+[onnx_policy_node-24] [INFO] [1796667184.352392314] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667185.199683118] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667186.458882377] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667187.288089455] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667188.444265107] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667189.290456399] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667190.467497996] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-22] [INFO] [1796667191.316781013] [robot_3.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-23] [INFO] [1796667191.404732372] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667192.456015969] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667193.498249003] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667194.549805629] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667195.494323222] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667196.561807616] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667197.504047322] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667198.648517976] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-20] [INFO] [1796667199.001086283] [robot_1.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-23] [INFO] [1796667199.594693064] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667200.648890402] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667201.597233188] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667202.750109719] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667203.598094323] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667204.852492538] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-20] [INFO] [1796667205.315180805] [robot_1.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-23] [INFO] [1796667205.692291656] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667206.958418271] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667207.782324115] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667208.965722382] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667209.793264316] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-22] [INFO] [1796667209.897375907] [robot_3.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-24] [INFO] [1796667210.954458354] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667211.896348601] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667213.050894099] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667213.896027026] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667215.169813770] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-20] [INFO] [1796667215.305106457] [robot_1.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-23] [INFO] [1796667215.907628634] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667217.171746655] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667218.008797096] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667219.250393339] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667220.005628697] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667221.252186124] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667222.095654425] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667223.255175413] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667224.106061286] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-22] [INFO] [1796667224.708317108] [robot_3.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-24] [INFO] [1796667225.348043889] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667226.207404484] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667227.343287271] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667228.288196300] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667229.455165394] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667230.294931594] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667231.561547942] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667232.389686294] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-22] [INFO] [1796667233.399760934] [robot_3.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-24] [INFO] [1796667233.557811367] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667234.399387302] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-20] [INFO] [1796667235.199086627] [robot_1.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-24] [INFO] [1796667235.650341592] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667236.491340904] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-22] [INFO] [1796667236.606762419] [robot_3.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-24] [INFO] [1796667237.646442686] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667238.596438932] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667239.752210339] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667240.606489889] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667241.759949679] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667242.595601731] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667243.763833022] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667244.701450135] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-21] [INFO] [1796667244.818292072] [robot_2.onnx_policy_node]: Task 'dyn_fleet_2' pickup reached; planning drop-off.
+[onnx_policy_node-21] [INFO] [1796667244.892761177] [robot_2.onnx_policy_node]: Planned 80 waypoints to (-3.00, -3.65).
+[onnx_policy_node-24] [INFO] [1796667245.853485708] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667246.792956356] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667247.848313484] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667248.788780946] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667249.955235863] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667250.791657771] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667251.955597698] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-21] [INFO] [1796667252.218605695] [robot_2.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-23] [INFO] [1796667252.903766156] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667254.055415510] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667254.901799452] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667256.052959207] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667257.033762822] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667258.050483227] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667259.098447793] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667260.060998228] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667261.204979537] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667262.167598859] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667263.203369516] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667264.157488305] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-22] [INFO] [1796667264.599999394] [robot_3.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-23] [INFO] [1796667265.308189486] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667266.163524096] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667267.407753114] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667268.157299367] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667269.495692703] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667270.256069711] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667271.499669979] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667272.259987876] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667273.504763701] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667274.362566030] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667276.411187628] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667277.748489336] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667278.399009561] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667279.858213999] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667281.025903148] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-20] [INFO] [1796667281.801919836] [robot_1.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-24] [INFO] [1796667281.864546938] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-21] [INFO] [1796667282.232979958] [robot_2.onnx_policy_node]: Dynamic guard idle: 
+[onnx_policy_node-23] [INFO] [1796667283.091640818] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667283.863236098] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667285.090063663] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-24] [INFO] [1796667285.954638118] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-23] [INFO] [1796667287.194337669] [robot_4.onnx_policy_node]: Dynamic guard stop: yielding
+[onnx_policy_node-20] [INFO] [1796667287.398777401] [robot_1.onnx_policy_node]: Dynamic guard slow: slowing for obstacle_17
+[onnx_policy_node-24] [INFO] [1796667287.946242958] [robot_5.onnx_policy_node]: Dynamic guard stop: yielding
+[robot_state_publisher-4] [INFO] [1796667288.872364034] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1796667288.872557618] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-10] [INFO] [1796667288.873294889] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-6] [INFO] [1796667288.873302653] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-8] [INFO] [1796667288.873766886] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 25850]
+[INFO] [robot_state_publisher-4]: process has finished cleanly [pid 25854]
+[INFO] [robot_state_publisher-10]: process has finished cleanly [pid 25866]
+[INFO] [robot_state_publisher-6]: process has finished cleanly [pid 25858]
+[INFO] [robot_state_publisher-8]: process has finished cleanly [pid 25862]
+[INFO] [fleet_manager-12]: process has finished cleanly [pid 25870]
+[INFO] [gzserver-1]: process has finished cleanly [pid 25848]
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;36m[0m[1;32m[0m
+[gzserver-1] [1;33m[0m[1;31m[0m
+[onnx_policy_node-23] Traceback (most recent call last):
+[onnx_policy_node-23]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node", line 33, in <module>
+[onnx_policy_node-22] Traceback (most recent call last):
+[onnx_policy_node-22]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node", line 33, in <module>
+[status_simulator-15] Traceback (most recent call last):
+[status_simulator-15]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-14] Traceback (most recent call last):
+[status_simulator-14]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[onnx_policy_node-20] Traceback (most recent call last):
+[onnx_policy_node-20]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node", line 33, in <module>
+[onnx_policy_node-24] Traceback (most recent call last):
+[onnx_policy_node-24]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node", line 33, in <module>
+[status_simulator-16] Traceback (most recent call last):
+[status_simulator-16]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-15]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-15]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[onnx_policy_node-23]     sys.exit(load_entry_point('warehouse-rl', 'console_scripts', 'onnx_policy_node')())
+[onnx_policy_node-23]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_rl/warehouse_rl/onnx_policy_node.py", line 761, in main
+[onnx_policy_node-22]     sys.exit(load_entry_point('warehouse-rl', 'console_scripts', 'onnx_policy_node')())
+[onnx_policy_node-22]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_rl/warehouse_rl/onnx_policy_node.py", line 761, in main
+[onnx_policy_node-20]     sys.exit(load_entry_point('warehouse-rl', 'console_scripts', 'onnx_policy_node')())
+[onnx_policy_node-20]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_rl/warehouse_rl/onnx_policy_node.py", line 761, in main
+[status_simulator-16]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-16]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[onnx_policy_node-24]     sys.exit(load_entry_point('warehouse-rl', 'console_scripts', 'onnx_policy_node')())
+[onnx_policy_node-24]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_rl/warehouse_rl/onnx_policy_node.py", line 761, in main
+[status_simulator-14]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-14]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[warehouse_map_server-18] Traceback (most recent call last):
+[warehouse_map_server-18]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/warehouse_map_server", line 33, in <module>
+[traffic_coordinator-19] Traceback (most recent call last):
+[traffic_coordinator-19]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/traffic_coordinator", line 33, in <module>
+[traffic_coordinator-19]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'traffic_coordinator')())
+[traffic_coordinator-19]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/traffic_coordinator_node.py", line 63, in main
+[warehouse_map_server-18]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'warehouse_map_server')())
+[warehouse_map_server-18]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/map_server.py", line 35, in main
+[status_simulator-16]     rclpy.spin(node)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-16]     executor.spin_once()
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-16]     self._spin_once_impl(timeout_sec)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-16]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-16]     return next(self._cb_iter)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-16]     raise ExternalShutdownException()
+[status_simulator-16] rclpy.executors.ExternalShutdownException
+[status_simulator-15]     rclpy.spin(node)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-15]     executor.spin_once()
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-15]     self._spin_once_impl(timeout_sec)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-15]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-15]     return next(self._cb_iter)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-15]     raise ExternalShutdownException()
+[status_simulator-15] rclpy.executors.ExternalShutdownException
+[status_simulator-14]     rclpy.spin(node)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-14]     executor.spin_once()
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-14]     self._spin_once_impl(timeout_sec)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-14]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-14]     return next(self._cb_iter)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-14]     raise ExternalShutdownException()
+[status_simulator-14] rclpy.executors.ExternalShutdownException
+[onnx_policy_node-22]     rclpy.spin(node)
+[onnx_policy_node-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[onnx_policy_node-22]     executor.spin_once()
+[onnx_policy_node-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[onnx_policy_node-22]     self._spin_once_impl(timeout_sec)
+[onnx_policy_node-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[onnx_policy_node-24]     rclpy.spin(node)
+[onnx_policy_node-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[onnx_policy_node-24]     executor.spin_once()
+[onnx_policy_node-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[onnx_policy_node-24]     self._spin_once_impl(timeout_sec)
+[onnx_policy_node-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[onnx_policy_node-20]     rclpy.spin(node)
+[onnx_policy_node-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[onnx_policy_node-20]     executor.spin_once()
+[onnx_policy_node-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[onnx_policy_node-20]     self._spin_once_impl(timeout_sec)
+[onnx_policy_node-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[onnx_policy_node-22]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[onnx_policy_node-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[onnx_policy_node-24]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[onnx_policy_node-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[onnx_policy_node-24]     return next(self._cb_iter)
+[onnx_policy_node-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[onnx_policy_node-24]     raise ExternalShutdownException()
+[onnx_policy_node-24] rclpy.executors.ExternalShutdownException
+[onnx_policy_node-20]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[onnx_policy_node-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[onnx_policy_node-20]     return next(self._cb_iter)
+[onnx_policy_node-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[onnx_policy_node-20]     raise ExternalShutdownException()
+[onnx_policy_node-20] rclpy.executors.ExternalShutdownException
+[onnx_policy_node-22]     return next(self._cb_iter)
+[onnx_policy_node-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[onnx_policy_node-22]     raise ExternalShutdownException()
+[onnx_policy_node-22] rclpy.executors.ExternalShutdownException
+[onnx_policy_node-23]     rclpy.spin(node)
+[onnx_policy_node-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[onnx_policy_node-23]     executor.spin_once()
+[onnx_policy_node-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[onnx_policy_node-23]     self._spin_once_impl(timeout_sec)
+[onnx_policy_node-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[onnx_policy_node-23]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[onnx_policy_node-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[onnx_policy_node-23]     return next(self._cb_iter)
+[onnx_policy_node-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[onnx_policy_node-23]     raise ExternalShutdownException()
+[onnx_policy_node-23] rclpy.executors.ExternalShutdownException
+[warehouse_map_server-18]     rclpy.spin(node)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[warehouse_map_server-18]     executor.spin_once()
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[warehouse_map_server-18]     self._spin_once_impl(timeout_sec)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[warehouse_map_server-18]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[warehouse_map_server-18]     return next(self._cb_iter)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[warehouse_map_server-18]     raise ExternalShutdownException()
+[warehouse_map_server-18] rclpy.executors.ExternalShutdownException
+[traffic_coordinator-19]     rclpy.spin(node)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[traffic_coordinator-19]     executor.spin_once()
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[traffic_coordinator-19]     self._spin_once_impl(timeout_sec)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[traffic_coordinator-19]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[traffic_coordinator-19]     return next(self._cb_iter)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[traffic_coordinator-19]     raise ExternalShutdownException()
+[traffic_coordinator-19] rclpy.executors.ExternalShutdownException
+[ERROR] [status_simulator-16]: process has died [pid 25878, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_4 --params-file /tmp/launch_params_b0y01tzb'].
+[ERROR] [status_simulator-14]: process has died [pid 25874, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_2 --params-file /tmp/launch_params_be4es8le'].
+[ERROR] [status_simulator-15]: process has died [pid 25876, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_3 --params-file /tmp/launch_params_2j2y9c63'].
+[status_simulator-17] Traceback (most recent call last):
+[status_simulator-17]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-13] Traceback (most recent call last):
+[status_simulator-13]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[ERROR] [traffic_coordinator-19]: process has died [pid 25892, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/traffic_coordinator --ros-args --params-file /tmp/launch_params_zd0ndaon'].
+[ERROR] [warehouse_map_server-18]: process has died [pid 25888, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/warehouse_map_server --ros-args'].
+[status_simulator-13]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-13]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[status_simulator-17]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-17]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[status_simulator-13]     rclpy.spin(node)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-13]     executor.spin_once()
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-13]     self._spin_once_impl(timeout_sec)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-13]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-13]     return next(self._cb_iter)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-13]     raise ExternalShutdownException()
+[status_simulator-13] rclpy.executors.ExternalShutdownException
+[status_simulator-17]     rclpy.spin(node)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-17]     executor.spin_once()
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-17]     self._spin_once_impl(timeout_sec)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-17]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-17]     return next(self._cb_iter)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-17]     raise ExternalShutdownException()
+[status_simulator-17] rclpy.executors.ExternalShutdownException
+[onnx_policy_node-21] Traceback (most recent call last):
+[onnx_policy_node-21]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node", line 33, in <module>
+[onnx_policy_node-21]     sys.exit(load_entry_point('warehouse-rl', 'console_scripts', 'onnx_policy_node')())
+[onnx_policy_node-21]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_rl/warehouse_rl/onnx_policy_node.py", line 761, in main
+[onnx_policy_node-21]     rclpy.spin(node)
+[onnx_policy_node-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[onnx_policy_node-21]     executor.spin_once()
+[onnx_policy_node-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[onnx_policy_node-21]     self._spin_once_impl(timeout_sec)
+[onnx_policy_node-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[onnx_policy_node-21]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[onnx_policy_node-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[onnx_policy_node-21]     return next(self._cb_iter)
+[onnx_policy_node-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[onnx_policy_node-21]     raise ExternalShutdownException()
+[onnx_policy_node-21] rclpy.executors.ExternalShutdownException
+[ERROR] [onnx_policy_node-24]: process has died [pid 25904, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node --ros-args -r __node:=onnx_policy_node -r __ns:=/robot_5 --params-file /tmp/launch_params_ogw4v3_t'].
+[ERROR] [onnx_policy_node-22]: process has died [pid 25900, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node --ros-args -r __node:=onnx_policy_node -r __ns:=/robot_3 --params-file /tmp/launch_params_btf9ara6'].
+[ERROR] [status_simulator-17]: process has died [pid 25886, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_5 --params-file /tmp/launch_params_cftxekmy'].
+[ERROR] [status_simulator-13]: process has died [pid 25872, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_1 --params-file /tmp/launch_params_urk0au94'].
+[ERROR] [onnx_policy_node-23]: process has died [pid 25902, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node --ros-args -r __node:=onnx_policy_node -r __ns:=/robot_4 --params-file /tmp/launch_params_d6_w3aqn'].
+[ERROR] [onnx_policy_node-20]: process has died [pid 25894, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node --ros-args -r __node:=onnx_policy_node -r __ns:=/robot_1 --params-file /tmp/launch_params_bcwfc06f'].
+[ERROR] [onnx_policy_node-21]: process has died [pid 25898, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node --ros-args -r __node:=onnx_policy_node -r __ns:=/robot_2 --params-file /tmp/launch_params_6uuzyi2y'].

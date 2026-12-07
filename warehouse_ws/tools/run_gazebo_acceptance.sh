@@ -61,9 +61,12 @@ cleanup() {
 }
 trap cleanup EXIT INT TERM
 
+# ros2 launch rejects an empty "model_path:=", so pass it only when set.
+model_args=()
+[[ -n "$model_path" ]] && model_args=(model_path:="$model_path")
 setsid ros2 launch warehouse_gazebo system.launch.py \
   robot_count:=1 controller:="$controller" gui:="$gui" \
-  model_path:="$model_path" provider:="$provider" \
+  "${model_args[@]}" provider:="$provider" \
   >"$test_dir/system.log" 2>&1 &
 launcher_pid=$!
 
@@ -74,8 +77,8 @@ contains_line() {
 }
 
 for _ in $(seq 1 45); do
-  services=$(ros2 service list 2>/dev/null || true)
-  topics=$(ros2 topic list 2>/dev/null || true)
+  services=$(timeout 20 ros2 service list --no-daemon 2>/dev/null || true)
+  topics=$(timeout 20 ros2 topic list --no-daemon 2>/dev/null || true)
   if contains_line '/fleet/assign_task' "$services" &&
      contains_line '/robot_1/scan' "$topics" &&
      contains_line '/robot_1/odom' "$topics"; then
@@ -87,16 +90,16 @@ for _ in $(seq 1 45); do
   fi
   sleep 1
 done
-services=$(ros2 service list 2>/dev/null || true)
-topics=$(ros2 topic list 2>/dev/null || true)
+services=$(timeout 20 ros2 service list --no-daemon 2>/dev/null || true)
+topics=$(timeout 20 ros2 topic list --no-daemon 2>/dev/null || true)
 contains_line '/fleet/assign_task' "$services"
 contains_line '/robot_1/scan' "$topics"
 contains_line '/robot_1/odom' "$topics"
-timeout 10 ros2 topic echo /robot_1/scan --once --field range_max >"$test_dir/scan.txt"
+timeout 10 ros2 topic echo --no-daemon /robot_1/scan --once --field range_max >"$test_dir/scan.txt"
 grep -q '12.0' "$test_dir/scan.txt"
-timeout 10 ros2 topic echo /robot_1/odom --once >"$test_dir/odom.txt"
+timeout 10 ros2 topic echo --no-daemon /robot_1/odom --once >"$test_dir/odom.txt"
 
-timeout "$task_timeout" ros2 topic echo /robot_1/task_result --once >"$test_dir/result.txt" &
+timeout "$task_timeout" ros2 topic echo --no-daemon /robot_1/task_result --once >"$test_dir/result.txt" &
 result_pid=$!
 sleep 1
 ros2 service call /fleet/assign_task warehouse_interfaces/srv/AssignTask \
@@ -105,7 +108,7 @@ ros2 service call /fleet/assign_task warehouse_interfaces/srv/AssignTask \
 grep -q 'accepted=True' "$test_dir/assignment.txt"
 wait "$result_pid"
 grep -q '^outcome: 0$' "$test_dir/result.txt"
-timeout 10 ros2 topic echo /robot_1/status --once >"$test_dir/status.txt"
+timeout 10 ros2 topic echo --no-daemon /robot_1/status --once >"$test_dir/status.txt"
 grep -q '^state: 0$' "$test_dir/status.txt"
 grep -q "^current_task_id: ''$" "$test_dir/status.txt"
 

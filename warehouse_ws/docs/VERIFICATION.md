@@ -89,3 +89,31 @@ obstacles with TTC disabled. The 0.42 m frontal stop, continuous slowdown, and
 
 The evaluator still records dynamic-obstacle diagnostics, but they are
 non-gating and must not be presented as a dynamic-obstacle certification.
+
+## 2026-12-07: Dynamic-obstacle Gazebo tests
+
+`tools/run_dynamic_obstacle_tests.sh`: a blind 0.25 m-radius pedestrian walks
+through the robots' routes while real delivery tasks run. `PASS` requires no
+robot-caused or robot-robot contact and every task succeeded (a blind
+pedestrian walking into a stopped robot is recorded as `obstacle_hit` and
+does not fail the run).
+
+| Controller | Scenario | Before (`20261207_204157`) | After (`20261207_233213`) |
+|---|---|---|---|
+| RL | crossing | FAIL_TASK, 0/1, obstacle_hit 2 | PASS, 1/1, obstacle_hit 2 |
+| RL | headon | FAIL_TASK, 0/1 (shield stall at rack) | PASS, 1/1 at 219.9 s of 220 s (marginal; an earlier run timed out) |
+| RL | fleet | FAIL_COLLISION, 0/5, robot_caused 1, obstacle_hit 55, robot_robot 9 | FAIL_TASK, 0/5, no contacts |
+| Classical | crossing | FAIL_COLLISION, 1/1, robot_caused 1 | PASS, 1/1, no contacts |
+| Classical | headon | PASS, 1/1 | PASS, 1/1 |
+| Classical | fleet | FAIL_COLLISION, 0/5, robot_robot 15 | PASS, 5/5 in 131 s, no contacts |
+
+Static regression after the change: 26 ROS package tests passed (the 16
+original plus 10 dynamic-guard/planner tests); `run_gazebo_acceptance.sh`
+passed for both classical and RL. The certified shield source hash is
+unchanged (`abfab402...e208c`), so the static RL certificate still verifies.
+
+Remaining RL limits (need retraining, not deployment changes): the policy
+cruises at 0.1-0.27 m/s, brakes and turns away whenever it faces a rack face
+within ~1.5 m, ignores goals behind it, and steers with a ~16 degree left-goal
+bias. In the fleet scenario the robots leave the bay row towards a rack face
+and cannot finish five ~40 m deliveries within 320 s.

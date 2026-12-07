@@ -159,6 +159,8 @@ def run(scenario_name, controller, out_path):
             self.client = self.create_client(AssignTask, '/fleet/assign_task')
             self.task_ids = []
             self.assignments = {}
+            self.trajectory = []
+            self._next_sample = 0.0
             self.create_timer(0.02, self._tick)
 
         def _odom(self, n, m):
@@ -227,8 +229,22 @@ def run(scenario_name, controller, out_path):
             elif gap > CONTACT_CLEAR and key in self.open_contacts:
                 del self.open_contacts[key]
 
+        def _sample(self):
+            # Diagnostics only (2 Hz): where every body was, for post-mortems.
+            now = time.monotonic() - self.t0
+            if now < self._next_sample:
+                return
+            self._next_sample = now + 0.5
+            self.trajectory.append(dict(
+                t=round(now, 2),
+                obs=None if self.obs is None else [round(c, 2) for c in self.obs[:2]],
+                robots={n: [round(p[0], 2), round(p[1], 2), round(p[2], 2),
+                            round(self.speed.get(n, 0.0), 2)] for n, p in sorted(self.pose.items())}))
+
         def _tick(self):
             self._drive_obstacle()
+            if self.task_ids:
+                self._sample()
             if self.obs is not None:
                 for n, p in self.pose.items():
                     g = circle_rect_gap(self.obs[0], self.obs[1], p)
@@ -281,6 +297,7 @@ def run(scenario_name, controller, out_path):
                        min_gap_robot_obstacle=None if node.min_obs is None else round(node.min_obs, 3),
                        min_gap_robot_robot=None if node.min_bots is None else round(node.min_bots, 3),
                        contacts=counts, events=node.events[:50],
+                       trajectory=node.trajectory,
                        obstacle=dict(radius=OBSTACLE_RADIUS, speed=sc['speed'], path=sc['path']),
                        footprint_half_extents=ROBOT_HALF)
     Path(out_path).write_text(json.dumps(summary, indent=1))

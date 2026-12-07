@@ -1,0 +1,521 @@
+[INFO] [launch]: All log files can be found below /home/sbv/.ros/log/2026-12-07-23-48-12-931573-DESKTOP-0BJ96AD-27761
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: Spawning 5 isolated warehouse robots.
+[INFO] [gzserver-1]: process started with pid [27879]
+[INFO] [robot_state_publisher-2]: process started with pid [27881]
+[INFO] [spawn_entity.py-3]: process started with pid [27883]
+[INFO] [robot_state_publisher-4]: process started with pid [27885]
+[INFO] [spawn_entity.py-5]: process started with pid [27887]
+[INFO] [robot_state_publisher-6]: process started with pid [27889]
+[INFO] [spawn_entity.py-7]: process started with pid [27891]
+[INFO] [robot_state_publisher-8]: process started with pid [27893]
+[INFO] [spawn_entity.py-9]: process started with pid [27895]
+[INFO] [robot_state_publisher-10]: process started with pid [27897]
+[INFO] [spawn_entity.py-11]: process started with pid [27899]
+[INFO] [fleet_manager-12]: process started with pid [27901]
+[INFO] [status_simulator-13]: process started with pid [27903]
+[INFO] [status_simulator-14]: process started with pid [27905]
+[INFO] [status_simulator-15]: process started with pid [27907]
+[INFO] [status_simulator-16]: process started with pid [27909]
+[INFO] [status_simulator-17]: process started with pid [27915]
+[INFO] [warehouse_map_server-18]: process started with pid [27919]
+[INFO] [traffic_coordinator-19]: process started with pid [27925]
+[INFO] [navigation_controller-20]: process started with pid [27927]
+[INFO] [navigation_controller-21]: process started with pid [27929]
+[INFO] [navigation_controller-22]: process started with pid [27931]
+[INFO] [navigation_controller-23]: process started with pid [27933]
+[INFO] [navigation_controller-24]: process started with pid [27935]
+[robot_state_publisher-6] [INFO] [1796667507.929385925] [robot_3.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-6] [INFO] [1796667507.929568625] [robot_3.robot_state_publisher]: got segment base_link
+[robot_state_publisher-6] [INFO] [1796667507.929613889] [robot_3.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-6] [INFO] [1796667507.929627664] [robot_3.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-6] [INFO] [1796667507.929639546] [robot_3.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-6] [INFO] [1796667507.929650567] [robot_3.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-6] [INFO] [1796667507.929661197] [robot_3.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-4] [INFO] [1796667507.963236295] [robot_2.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-4] [INFO] [1796667507.963410880] [robot_2.robot_state_publisher]: got segment base_link
+[robot_state_publisher-4] [INFO] [1796667507.963426479] [robot_2.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-4] [INFO] [1796667507.963435345] [robot_2.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-4] [INFO] [1796667507.963443080] [robot_2.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-4] [INFO] [1796667507.963455012] [robot_2.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-4] [INFO] [1796667507.963467275] [robot_2.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-2] [INFO] [1796667507.963434935] [robot_1.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-2] [INFO] [1796667507.963530142] [robot_1.robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1796667507.963543316] [robot_1.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-2] [INFO] [1796667507.963552534] [robot_1.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-2] [INFO] [1796667507.963560609] [robot_1.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-2] [INFO] [1796667507.963568543] [robot_1.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-2] [INFO] [1796667507.963576548] [robot_1.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-8] [INFO] [1796667507.966211536] [robot_4.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-8] [INFO] [1796667507.966349523] [robot_4.robot_state_publisher]: got segment base_link
+[robot_state_publisher-8] [INFO] [1796667507.966367416] [robot_4.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-8] [INFO] [1796667507.966380761] [robot_4.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-8] [INFO] [1796667507.966442997] [robot_4.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-8] [INFO] [1796667507.966475547] [robot_4.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-8] [INFO] [1796667507.966489393] [robot_4.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-10] [INFO] [1796667508.008124003] [robot_5.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-10] [INFO] [1796667508.008290693] [robot_5.robot_state_publisher]: got segment base_link
+[robot_state_publisher-10] [INFO] [1796667508.008311401] [robot_5.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-10] [INFO] [1796667508.008324836] [robot_5.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-10] [INFO] [1796667508.008337460] [robot_5.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-10] [INFO] [1796667508.008349512] [robot_5.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-10] [INFO] [1796667508.008361534] [robot_5.robot_state_publisher]: got segment right_wheel_link
+[gzserver-1] Gazebo multi-robot simulator, version 11.10.2
+[gzserver-1] Copyright (C) 2012 Open Source Robotics Foundation.
+[gzserver-1] Released under the Apache 2 License.
+[gzserver-1] http://gazebosim.org
+[gzserver-1] 
+[gzserver-1] [1;33m[Wrn] [gazebo_ros_init.cpp:178] [0m[1;33m
+[gzserver-1] #     # ####### ####### ###  #####  #######
+[gzserver-1] ##    # #     #    #     #  #     # #
+[gzserver-1] # #   # #     #    #     #  #       #
+[gzserver-1] #  #  # #     #    #     #  #       #####
+[gzserver-1] #   # # #     #    #     #  #       #
+[gzserver-1] #    ## #     #    #     #  #     # #
+[gzserver-1] #     # #######    #    ###  #####  #######
+[gzserver-1] 
+[gzserver-1] This version of Gazebo, now called Gazebo classic, reaches end-of-life
+[gzserver-1] in January 2025. Users are highly encouraged to migrate to the new Gazebo
+[gzserver-1] using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration?utm_source=gazebo_ros_pkgs&utm_medium=cli)
+[gzserver-1] 
+[gzserver-1] [0m[1;33m
+[spawn_entity.py-7] [INFO] [1796667511.633108846] [spawn_robot_3]: Spawn Entity started
+[spawn_entity.py-7] [INFO] [1796667511.633814257] [spawn_robot_3]: Loading entity published on topic /robot_3/robot_description
+[spawn_entity.py-7] [INFO] [1796667511.644401594] [spawn_robot_3]: Waiting for entity xml on /robot_3/robot_description
+[spawn_entity.py-7] [INFO] [1796667511.655008215] [spawn_robot_3]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-7] [INFO] [1796667511.656477475] [spawn_robot_3]: Waiting for service /spawn_entity
+[spawn_entity.py-5] [INFO] [1796667511.706920654] [spawn_robot_2]: Spawn Entity started
+[spawn_entity.py-5] [INFO] [1796667511.707699171] [spawn_robot_2]: Loading entity published on topic /robot_2/robot_description
+[spawn_entity.py-5] [INFO] [1796667511.713299218] [spawn_robot_2]: Waiting for entity xml on /robot_2/robot_description
+[spawn_entity.py-5] [INFO] [1796667511.716896062] [spawn_robot_2]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-5] [INFO] [1796667511.717569464] [spawn_robot_2]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1796667511.726199853] [spawn_robot_1]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1796667511.727041728] [spawn_robot_1]: Loading entity published on topic /robot_1/robot_description
+[spawn_entity.py-3] [INFO] [1796667511.731604478] [spawn_robot_1]: Waiting for entity xml on /robot_1/robot_description
+[spawn_entity.py-3] [INFO] [1796667511.735530685] [spawn_robot_1]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1796667511.736292401] [spawn_robot_1]: Waiting for service /spawn_entity
+[spawn_entity.py-11] [INFO] [1796667511.778967551] [spawn_robot_5]: Spawn Entity started
+[spawn_entity.py-11] [INFO] [1796667511.780077604] [spawn_robot_5]: Loading entity published on topic /robot_5/robot_description
+[spawn_entity.py-11] [INFO] [1796667511.785800981] [spawn_robot_5]: Waiting for entity xml on /robot_5/robot_description
+[spawn_entity.py-11] [INFO] [1796667511.787923466] [spawn_robot_5]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-11] [INFO] [1796667511.788401264] [spawn_robot_5]: Waiting for service /spawn_entity
+[spawn_entity.py-9] [INFO] [1796667511.806882831] [spawn_robot_4]: Spawn Entity started
+[spawn_entity.py-9] [INFO] [1796667511.807650127] [spawn_robot_4]: Loading entity published on topic /robot_4/robot_description
+[spawn_entity.py-9] [INFO] [1796667511.811918470] [spawn_robot_4]: Waiting for entity xml on /robot_4/robot_description
+[spawn_entity.py-9] [INFO] [1796667511.815887577] [spawn_robot_4]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-9] [INFO] [1796667511.816520533] [spawn_robot_4]: Waiting for service /spawn_entity
+[spawn_entity.py-11] [INFO] [1796667512.551851410] [spawn_robot_5]: Calling service /spawn_entity
+[spawn_entity.py-9] [INFO] [1796667512.579744880] [spawn_robot_4]: Calling service /spawn_entity
+[spawn_entity.py-7] [INFO] [1796667512.688054471] [spawn_robot_3]: Calling service /spawn_entity
+[spawn_entity.py-5] [INFO] [1796667512.730216077] [spawn_robot_2]: Calling service /spawn_entity
+[spawn_entity.py-3] [INFO] [1796667512.751824215] [spawn_robot_1]: Calling service /spawn_entity
+[spawn_entity.py-11] [INFO] [1796667513.032109239] [spawn_robot_5]: Spawn status: SpawnEntity: Successfully spawned entity [robot_5]
+[gzserver-1] [0m[1;33m[0m[1;33m[0m[INFO] [1796667513.164135578] [robot_5.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796667513.164659853] [robot_5.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796667513.166580452] [robot_5.differential_drive]: Subscribed to [/robot_5/cmd_vel]
+[gzserver-1] [INFO] [1796667513.172802594] [robot_5.differential_drive]: Advertise odometry on [/robot_5/odom]
+[gzserver-1] [INFO] [1796667513.178683955] [robot_5.differential_drive]: Publishing odom transforms between [robot_5/odom] and [robot_5/base_footprint]
+[gzserver-1] [1;32m[Msg] [0m[1;32mWaiting for master.[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mConnected to gazebo master @ [0m[1;32mhttp://127.0.0.1:12793[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mPublicized address: [0m[1;32m10.255.255.254[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mLoading world file [[0m[1;32m/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_gazebo/share/warehouse_gazebo/worlds/warehouse.world[0m[1;32m][0m[1;32m
+[INFO] [spawn_entity.py-11]: process has finished cleanly [pid 27899]
+[fleet_manager-12] [INFO] [1796667513.507053183] [fleet_manager]: Fleet manager ready for 5 robots; allocator=hungarian.
+[spawn_entity.py-9] [INFO] [1796667513.625441676] [spawn_robot_4]: Spawn status: SpawnEntity: Successfully spawned entity [robot_4]
+[gzserver-1] [INFO] [1796667513.639990654] [robot_4.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796667513.640060524] [robot_4.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796667513.642282574] [robot_4.differential_drive]: Subscribed to [/robot_4/cmd_vel]
+[gzserver-1] [INFO] [1796667513.643140338] [robot_4.differential_drive]: Advertise odometry on [/robot_4/odom]
+[gzserver-1] [INFO] [1796667513.646004110] [robot_4.differential_drive]: Publishing odom transforms between [robot_4/odom] and [robot_4/base_footprint]
+[navigation_controller-24] [INFO] [1796667513.713499529] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[INFO] [spawn_entity.py-9]: process has finished cleanly [pid 27895]
+[spawn_entity.py-7] [INFO] [1796667514.068304165] [spawn_robot_3]: Spawn status: SpawnEntity: Successfully spawned entity [robot_3]
+[navigation_controller-23] [INFO] [1796667514.176542784] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[gzserver-1] [INFO] [1796667514.178208381] [robot_3.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796667514.178283801] [robot_3.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796667514.178765897] [robot_3.differential_drive]: Subscribed to [/robot_3/cmd_vel]
+[gzserver-1] [INFO] [1796667514.180017784] [robot_3.differential_drive]: Advertise odometry on [/robot_3/odom]
+[gzserver-1] [INFO] [1796667514.181724636] [robot_3.differential_drive]: Publishing odom transforms between [robot_3/odom] and [robot_3/base_footprint]
+[INFO] [spawn_entity.py-7]: process has finished cleanly [pid 27891]
+[spawn_entity.py-5] [INFO] [1796667514.603034311] [spawn_robot_2]: Spawn status: SpawnEntity: Successfully spawned entity [robot_2]
+[gzserver-1] [INFO] [1796667514.709124928] [robot_2.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796667514.709231757] [robot_2.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796667514.709741865] [robot_2.differential_drive]: Subscribed to [/robot_2/cmd_vel]
+[gzserver-1] [INFO] [1796667514.710256561] [robot_2.differential_drive]: Advertise odometry on [/robot_2/odom]
+[gzserver-1] [INFO] [1796667514.712091471] [robot_2.differential_drive]: Publishing odom transforms between [robot_2/odom] and [robot_2/base_footprint]
+[navigation_controller-22] [INFO] [1796667514.734086728] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[INFO] [spawn_entity.py-5]: process has finished cleanly [pid 27887]
+[spawn_entity.py-3] [INFO] [1796667515.166814034] [spawn_robot_1]: Spawn status: SpawnEntity: Successfully spawned entity [robot_1]
+[navigation_controller-21] [INFO] [1796667515.258347627] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-4.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[gzserver-1] [INFO] [1796667515.270985986] [robot_1.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796667515.271133941] [robot_1.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796667515.271605838] [robot_1.differential_drive]: Subscribed to [/robot_1/cmd_vel]
+[gzserver-1] [INFO] [1796667515.272286483] [robot_1.differential_drive]: Advertise odometry on [/robot_1/odom]
+[gzserver-1] [INFO] [1796667515.273969631] [robot_1.differential_drive]: Publishing odom transforms between [robot_1/odom] and [robot_1/base_footprint]
+[navigation_controller-24] [INFO] [1796667515.320370275] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 27883]
+[navigation_controller-23] [INFO] [1796667515.794626450] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667515.893943008] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-5.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667516.344335754] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667516.858976753] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-4.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667517.344836283] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667517.356768618] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-5.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667517.850765191] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667518.409887541] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667518.921429378] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-4.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667519.370106597] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667519.430511162] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-5.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667519.868956355] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667520.414648072] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667520.958406756] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-4.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667521.404700648] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667521.464414248] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-5.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667521.902342436] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667522.449645688] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667523.009742462] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-4.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667523.447293272] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667523.457006616] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-5.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667523.957500781] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667524.447348597] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667525.057215487] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-4.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667525.491769670] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667525.516440281] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-5.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667526.018507119] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667526.455782845] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667527.096550485] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-4.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667527.499581209] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667527.515177595] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-5.00,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667528.052557218] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667528.500312897] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667529.162238561] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-4.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667529.509006481] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667529.564624757] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-5.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667530.045363615] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667530.505398030] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667531.153795669] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-4.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667531.504837998] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667531.566497083] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-5.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667532.092227059] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667532.552761772] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667533.211180823] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-4.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667533.561503009] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667533.625450179] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-5.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667534.165830043] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667534.564711010] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667535.211612117] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-4.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667535.563572641] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667535.681232497] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-5.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667536.166036969] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667536.607716917] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667537.207207588] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-4.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667537.578822232] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.01,-4.51,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667537.674100227] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-5.01,-4.50,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667538.208660745] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.01,-4.51,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667538.612737187] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.01,-4.51,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667539.254041915] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-4.01,-4.51,0.00) target=None remaining=0 blockers=[]
+[gzserver-1] [INFO] [1796667539.397457179] [dyn_obs.dyn_obs_planar_move]: Subscribed to [/dyn_obs/cmd_vel]
+[gzserver-1] [INFO] [1796667539.398085419] [dyn_obs.dyn_obs_planar_move]: Advertise odometry on [/dyn_obs/odom]
+[navigation_controller-24] [INFO] [1796667539.605881532] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.01,-4.51,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667539.677578736] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-5.01,-4.51,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667540.202130377] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.01,-4.51,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667540.654500671] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.01,-4.51,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667541.321520664] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-4.01,-4.51,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667541.609016212] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(-1.01,-4.51,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667541.724181793] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-5.01,-4.51,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667542.208121406] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(-2.01,-4.51,0.00) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667542.644437595] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(-3.01,-4.51,0.00) target=None remaining=0 blockers=[]
+[fleet_manager-12] [INFO] [1796667543.066013199] [fleet_manager]: Assigned task dyn_fleet_1 to robot_1; cost=12.75.
+[fleet_manager-12] [INFO] [1796667543.136046212] [fleet_manager]: Assigned task dyn_fleet_2 to robot_2; cost=11.42.
+[fleet_manager-12] [INFO] [1796667543.209107244] [fleet_manager]: Assigned task dyn_fleet_3 to robot_3; cost=10.31.
+[fleet_manager-12] [INFO] [1796667543.275080257] [fleet_manager]: Assigned task dyn_fleet_4 to robot_4; cost=9.50.
+[fleet_manager-12] [INFO] [1796667543.356107442] [fleet_manager]: Assigned task dyn_fleet_5 to robot_5; cost=9.07.
+[navigation_controller-24] [INFO] [1796667547.763780164] [robot_5.navigation_controller]: robot_5: dynamic guard slow: slowing for robot_4 pose=(-1.13,-3.75,1.78) target=(-1.38, -3.62) remaining=76 blockers=[]
+[navigation_controller-22] [INFO] [1796667547.801885608] [robot_3.navigation_controller]: robot_3: dynamic guard slow: slowing for robot_2 pose=(-3.14,-3.75,1.89) target=(-3.38, -3.62) remaining=76 blockers=[]
+[navigation_controller-23] [INFO] [1796667547.862904540] [robot_4.navigation_controller]: robot_4: dynamic guard slow: slowing for robot_3 pose=(-2.14,-3.75,1.81) target=(-2.38, -3.62) remaining=76 blockers=[]
+[navigation_controller-21] [INFO] [1796667549.410605777] [robot_2.navigation_controller]: robot_2: dynamic guard slow: slowing for robot_1 pose=(-4.32,-3.63,2.90) target=(-4.62, -3.62) remaining=75 blockers=[]
+[navigation_controller-22] [INFO] [1796667549.792851790] [robot_3.navigation_controller]: robot_3: dynamic guard slow: slowing for robot_2 pose=(-3.43,-3.61,3.09) target=(-3.62, -3.62) remaining=75 blockers=[]
+[navigation_controller-24] [INFO] [1796667549.799163897] [robot_5.navigation_controller]: robot_5: dynamic guard slow: slowing for robot_4 pose=(-1.48,-3.61,3.09) target=(-1.88, -3.62) remaining=74 blockers=[]
+[navigation_controller-23] [INFO] [1796667549.906627419] [robot_4.navigation_controller]: robot_4: dynamic guard slow: slowing for robot_3 pose=(-2.43,-3.61,3.09) target=(-2.62, -3.62) remaining=75 blockers=[]
+[navigation_controller-22] [INFO] [1796667552.908042314] [robot_3.navigation_controller]: robot_3: dynamic guard slow: slowing for robot_2 pose=(-4.18,-3.62,-3.13) target=(-4.38, -3.62) remaining=72 blockers=[]
+[navigation_controller-23] [INFO] [1796667553.054773202] [robot_4.navigation_controller]: robot_4: dynamic guard slow: slowing for robot_3 pose=(-3.21,-3.63,-3.13) target=(-3.62, -3.62) remaining=71 blockers=[]
+[navigation_controller-24] [INFO] [1796667553.111031167] [robot_5.navigation_controller]: robot_5: dynamic guard slow: slowing for robot_4 pose=(-2.28,-3.63,-3.13) target=(-2.62, -3.62) remaining=71 blockers=[]
+[navigation_controller-22] [INFO] [1796667554.905928768] [robot_3.navigation_controller]: robot_3: dynamic guard slow: slowing for robot_2 pose=(-4.64,-3.63,-3.14) target=(-4.88, -3.62) remaining=70 blockers=[]
+[navigation_controller-23] [INFO] [1796667555.094140445] [robot_4.navigation_controller]: robot_4: dynamic guard slow: slowing for robot_3 pose=(-3.68,-3.63,-3.14) target=(-3.88, -3.62) remaining=70 blockers=[]
+[navigation_controller-24] [INFO] [1796667555.098477678] [robot_5.navigation_controller]: robot_5: dynamic guard slow: slowing for robot_4 pose=(-2.73,-3.63,3.14) target=(-3.12, -3.62) remaining=69 blockers=[]
+[navigation_controller-24] [INFO] [1796667557.176856892] [robot_5.navigation_controller]: robot_5: dynamic guard slow: slowing for robot_4 pose=(-3.25,-3.63,3.13) target=(-3.62, -3.62) remaining=67 blockers=[]
+[navigation_controller-23] [INFO] [1796667557.907346976] [robot_4.navigation_controller]: robot_4: dynamic guard slow: slowing for robot_3 pose=(-4.42,-3.63,3.13) target=(-4.62, -3.62) remaining=67 blockers=[]
+[navigation_controller-24] [INFO] [1796667559.179658325] [robot_5.navigation_controller]: robot_5: dynamic guard slow: slowing for robot_4 pose=(-3.69,-3.62,3.14) target=(-3.88, -3.62) remaining=66 blockers=[]
+[navigation_controller-23] [INFO] [1796667559.909288589] [robot_4.navigation_controller]: robot_4: dynamic guard slow: slowing for robot_3 pose=(-4.78,-3.63,3.14) target=(-5.12, -3.62) remaining=65 blockers=[]
+[navigation_controller-24] [INFO] [1796667561.161903734] [robot_5.navigation_controller]: robot_5: dynamic guard slow: slowing for robot_4 pose=(-4.17,-3.62,3.14) target=(-4.38, -3.62) remaining=64 blockers=[]
+[navigation_controller-24] [INFO] [1796667563.217377499] [robot_5.navigation_controller]: robot_5: dynamic guard slow: slowing for robot_4 pose=(-4.62,-3.62,-3.14) target=(-4.88, -3.62) remaining=62 blockers=[]
+[navigation_controller-22] [INFO] [1796667576.100735778] [robot_3.navigation_controller]: robot_3: dynamic guard slow: slowing for robot_2 pose=(-5.87,1.94,1.57) target=(-5.88, 2.12) remaining=43 blockers=[]
+[navigation_controller-23] [INFO] [1796667580.367194256] [robot_4.navigation_controller]: robot_4: dynamic guard slow: slowing for robot_3 pose=(-5.87,1.99,1.57) target=(-5.88, 2.38) remaining=38 blockers=[]
+[navigation_controller-24] [INFO] [1796667584.708603301] [robot_5.navigation_controller]: robot_5: dynamic guard slow: slowing for robot_4 pose=(-5.87,2.04,1.57) target=(-5.88, 2.38) remaining=34 blockers=[]
+[navigation_controller-22] [INFO] [1796667622.000658720] [robot_3.navigation_controller]: robot_3: dynamic guard slow: slowing for robot_2 pose=(4.44,3.63,0.00) target=(4.62, 3.62) remaining=52 blockers=[]
+[navigation_controller-23] [INFO] [1796667625.505164248] [robot_4.navigation_controller]: robot_4: dynamic guard slow: slowing for robot_3 pose=(4.17,3.63,0.00) target=(4.38, 3.62) remaining=49 blockers=[]
+[navigation_controller-24] [INFO] [1796667630.015050091] [robot_5.navigation_controller]: robot_5: dynamic guard slow: slowing for robot_4 pose=(4.19,3.63,0.00) target=(4.38, 3.62) remaining=45 blockers=[]
+[navigation_controller-21] [INFO] [1796667639.856948967] [robot_2.navigation_controller]: robot_2: dynamic guard slow: slowing for robot_1 pose=(5.87,-2.26,-1.57) target=(5.88, -2.62) remaining=40 blockers=[]
+[navigation_controller-22] [INFO] [1796667643.792569123] [robot_3.navigation_controller]: robot_3: dynamic guard slow: slowing for robot_2 pose=(5.87,-2.07,-1.57) target=(5.88, -2.38) remaining=23 blockers=[]
+[navigation_controller-23] [INFO] [1796667649.052069108] [robot_4.navigation_controller]: robot_4: dynamic guard slow: slowing for robot_3 pose=(5.87,-2.34,-1.57) target=(5.88, -2.62) remaining=18 blockers=[]
+[navigation_controller-21] [INFO] [1796667657.850898343] [robot_2.navigation_controller]: robot_2: dynamic guard slow: slowing for obstacle_8 pose=(1.38,-3.62,3.14) target=(1.12, -3.62) remaining=17 blockers=[]
+[navigation_controller-22] [INFO] [1796667659.447256606] [robot_3.navigation_controller]: robot_3: dynamic guard slow: slowing for robot_2 pose=(2.32,-3.62,3.14) target=(2.12, -3.62) remaining=3 blockers=[]
+[navigation_controller-21] [INFO] [1796667659.850537988] [robot_2.navigation_controller]: robot_2: dynamic guard slow: slowing for obstacle_8 pose=(1.09,-3.62,-3.13) target=(0.88, -3.62) remaining=16 blockers=[]
+[fleet_manager-12] [INFO] [1796667661.595290769] [fleet_manager]: Task dyn_fleet_3 completed by robot_3.
+[navigation_controller-22] [INFO] [1796667661.595471275] [robot_3.navigation_controller]: robot_3: completed task dyn_fleet_3.
+[navigation_controller-22] [INFO] [1796667661.666073561] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(1.79,-3.62,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667662.157830273] [robot_2.navigation_controller]: robot_2: dynamic guard slow: slowing for obstacle_8 pose=(0.83,-3.62,-3.14) target=(0.62, -3.62) remaining=15 blockers=[]
+[navigation_controller-23] [INFO] [1796667662.554976470] [robot_4.navigation_controller]: robot_4: completed task dyn_fleet_4.
+[fleet_manager-12] [INFO] [1796667662.555155773] [fleet_manager]: Task dyn_fleet_4 completed by robot_4.
+[navigation_controller-23] [INFO] [1796667662.615202707] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(2.79,-3.62,3.14) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667663.706694759] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(1.77,-3.62,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667664.016825958] [robot_5.navigation_controller]: robot_5: completed task dyn_fleet_5.
+[fleet_manager-12] [INFO] [1796667664.016937786] [fleet_manager]: Task dyn_fleet_5 completed by robot_5.
+[navigation_controller-24] [INFO] [1796667664.073638990] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(3.80,-3.62,3.14) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667664.657489700] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(2.77,-3.62,3.14) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667665.747369724] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(1.77,-3.62,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667666.097927073] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(3.77,-3.62,3.14) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667666.698052246] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(2.77,-3.62,3.14) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667667.794585019] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(1.77,-3.62,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667667.980556660] [robot_1.navigation_controller]: robot_1: completed task dyn_fleet_1.
+[fleet_manager-12] [INFO] [1796667667.980721096] [fleet_manager]: Task dyn_fleet_1 completed by robot_1.
+[navigation_controller-20] [INFO] [1796667668.054862112] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-3.71,-3.63,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667668.160742628] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(3.77,-3.62,3.14) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667668.754488594] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(2.77,-3.62,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667669.839415931] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(1.78,-3.62,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667670.056405063] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-3.74,-3.63,3.14) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667670.217945629] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(3.77,-3.62,3.14) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667670.749233618] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(2.77,-3.62,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667671.896328022] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(1.78,-3.62,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667672.069773749] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-3.73,-3.62,3.14) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667672.257131758] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(3.77,-3.62,3.14) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667672.760794683] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(2.77,-3.62,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667673.943727068] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(1.78,-3.62,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667674.118277740] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-3.73,-3.62,3.14) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667674.305314812] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(3.78,-3.62,3.14) target=None remaining=0 blockers=[]
+[fleet_manager-12] [INFO] [1796667674.512814464] [fleet_manager]: Task dyn_fleet_2 completed by robot_2.
+[navigation_controller-21] [INFO] [1796667674.513031368] [robot_2.navigation_controller]: robot_2: completed task dyn_fleet_2.
+[navigation_controller-21] [INFO] [1796667674.572418426] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-2.71,-3.63,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667674.809987595] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(2.77,-3.62,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-22] [INFO] [1796667676.006373268] [robot_3.navigation_controller]: robot_3: dynamic guard idle:  pose=(1.78,-3.62,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-20] [INFO] [1796667676.134768399] [robot_1.navigation_controller]: robot_1: dynamic guard idle:  pose=(-3.73,-3.62,3.14) target=None remaining=0 blockers=[]
+[navigation_controller-24] [INFO] [1796667676.313347930] [robot_5.navigation_controller]: robot_5: dynamic guard idle:  pose=(3.78,-3.62,3.14) target=None remaining=0 blockers=[]
+[navigation_controller-21] [INFO] [1796667676.611547158] [robot_2.navigation_controller]: robot_2: dynamic guard idle:  pose=(-2.73,-3.63,-3.14) target=None remaining=0 blockers=[]
+[navigation_controller-23] [INFO] [1796667676.800095049] [robot_4.navigation_controller]: robot_4: dynamic guard idle:  pose=(2.78,-3.62,-3.14) target=None remaining=0 blockers=[]
+[robot_state_publisher-10] [INFO] [1796667677.860774552] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-4] [INFO] [1796667677.860855112] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-8] [INFO] [1796667677.861195174] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-6] [INFO] [1796667677.861980333] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1796667677.862871090] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [robot_state_publisher-6]: process has finished cleanly [pid 27889]
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 27881]
+[INFO] [robot_state_publisher-4]: process has finished cleanly [pid 27885]
+[INFO] [robot_state_publisher-8]: process has finished cleanly [pid 27893]
+[INFO] [robot_state_publisher-10]: process has finished cleanly [pid 27897]
+[INFO] [fleet_manager-12]: process has finished cleanly [pid 27901]
+[status_simulator-15] Traceback (most recent call last):
+[status_simulator-15]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-14] Traceback (most recent call last):
+[status_simulator-14]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-13] Traceback (most recent call last):
+[status_simulator-13]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-17] Traceback (most recent call last):
+[status_simulator-17]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-16] Traceback (most recent call last):
+[status_simulator-16]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-14]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-14]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[status_simulator-13]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-13]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[status_simulator-17]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-17]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[status_simulator-15]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-15]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[status_simulator-16]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-16]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[warehouse_map_server-18] Traceback (most recent call last):
+[warehouse_map_server-18]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/warehouse_map_server", line 33, in <module>
+[traffic_coordinator-19] Traceback (most recent call last):
+[traffic_coordinator-19]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/traffic_coordinator", line 33, in <module>
+[status_simulator-14]     rclpy.spin(node)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-14]     executor.spin_once()
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-14]     self._spin_once_impl(timeout_sec)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-14]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-14]     return next(self._cb_iter)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-14]     raise ExternalShutdownException()
+[status_simulator-14] rclpy.executors.ExternalShutdownException
+[status_simulator-15]     rclpy.spin(node)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-15]     executor.spin_once()
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-15]     self._spin_once_impl(timeout_sec)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-15]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-15]     return next(self._cb_iter)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-15]     raise ExternalShutdownException()
+[status_simulator-15] rclpy.executors.ExternalShutdownException
+[warehouse_map_server-18]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'warehouse_map_server')())
+[warehouse_map_server-18]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/map_server.py", line 35, in main
+[INFO] [gzserver-1]: process has finished cleanly [pid 27879]
+[status_simulator-13]     rclpy.spin(node)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-13]     executor.spin_once()
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-13]     self._spin_once_impl(timeout_sec)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-13]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-13]     return next(self._cb_iter)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-13]     raise ExternalShutdownException()
+[status_simulator-13] rclpy.executors.ExternalShutdownException
+[status_simulator-16]     rclpy.spin(node)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-16]     executor.spin_once()
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-16]     self._spin_once_impl(timeout_sec)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-16]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-16]     return next(self._cb_iter)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-16]     raise ExternalShutdownException()
+[status_simulator-16] rclpy.executors.ExternalShutdownException
+[status_simulator-17]     rclpy.spin(node)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-17]     executor.spin_once()
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-17]     self._spin_once_impl(timeout_sec)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-17]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-17]     return next(self._cb_iter)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-17]     raise ExternalShutdownException()
+[status_simulator-17] rclpy.executors.ExternalShutdownException
+[traffic_coordinator-19]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'traffic_coordinator')())
+[traffic_coordinator-19]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/traffic_coordinator_node.py", line 63, in main
+[warehouse_map_server-18]     rclpy.spin(node)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[warehouse_map_server-18]     executor.spin_once()
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[warehouse_map_server-18]     self._spin_once_impl(timeout_sec)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[warehouse_map_server-18]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[warehouse_map_server-18]     return next(self._cb_iter)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[warehouse_map_server-18]     raise ExternalShutdownException()
+[warehouse_map_server-18] rclpy.executors.ExternalShutdownException
+[traffic_coordinator-19]     rclpy.spin(node)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[traffic_coordinator-19]     executor.spin_once()
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[traffic_coordinator-19]     self._spin_once_impl(timeout_sec)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[traffic_coordinator-19]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[traffic_coordinator-19]     return next(self._cb_iter)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[traffic_coordinator-19]     raise ExternalShutdownException()
+[traffic_coordinator-19] rclpy.executors.ExternalShutdownException
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;36m[0m[1;32m[0m
+[gzserver-1] [1;33m[0m[1;31m[0m
+[navigation_controller-24] Traceback (most recent call last):
+[navigation_controller-24]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller", line 33, in <module>
+[navigation_controller-22] Traceback (most recent call last):
+[navigation_controller-22]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller", line 33, in <module>
+[navigation_controller-23] Traceback (most recent call last):
+[navigation_controller-23]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller", line 33, in <module>
+[navigation_controller-22]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'navigation_controller')())
+[navigation_controller-22]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/navigation_controller_node.py", line 283, in main
+[navigation_controller-24]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'navigation_controller')())
+[navigation_controller-24]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/navigation_controller_node.py", line 283, in main
+[navigation_controller-23]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'navigation_controller')())
+[navigation_controller-23]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/navigation_controller_node.py", line 283, in main
+[navigation_controller-23]     rclpy.spin(node)
+[navigation_controller-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[navigation_controller-22]     rclpy.spin(node)
+[navigation_controller-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[navigation_controller-23]     executor.spin_once()
+[navigation_controller-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[navigation_controller-23]     self._spin_once_impl(timeout_sec)
+[navigation_controller-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[navigation_controller-23]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[navigation_controller-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[navigation_controller-23]     return next(self._cb_iter)
+[navigation_controller-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[navigation_controller-23]     raise ExternalShutdownException()
+[navigation_controller-23] rclpy.executors.ExternalShutdownException
+[navigation_controller-22]     executor.spin_once()
+[navigation_controller-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[navigation_controller-22]     self._spin_once_impl(timeout_sec)
+[navigation_controller-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[navigation_controller-22]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[navigation_controller-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[navigation_controller-22]     return next(self._cb_iter)
+[navigation_controller-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[navigation_controller-22]     raise ExternalShutdownException()
+[navigation_controller-22] rclpy.executors.ExternalShutdownException
+[navigation_controller-24]     rclpy.spin(node)
+[navigation_controller-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[navigation_controller-24]     executor.spin_once()
+[navigation_controller-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[navigation_controller-24]     self._spin_once_impl(timeout_sec)
+[navigation_controller-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[navigation_controller-24]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[navigation_controller-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[navigation_controller-24]     return next(self._cb_iter)
+[navigation_controller-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[navigation_controller-24]     raise ExternalShutdownException()
+[navigation_controller-24] rclpy.executors.ExternalShutdownException
+[navigation_controller-20] Traceback (most recent call last):
+[navigation_controller-20]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller", line 33, in <module>
+[ERROR] [status_simulator-13]: process has died [pid 27903, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_1 --params-file /tmp/launch_params_n39jut9e'].
+[navigation_controller-20]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'navigation_controller')())
+[navigation_controller-20]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/navigation_controller_node.py", line 283, in main
+[ERROR] [status_simulator-14]: process has died [pid 27905, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_2 --params-file /tmp/launch_params__c5no9bn'].
+[ERROR] [status_simulator-17]: process has died [pid 27915, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_5 --params-file /tmp/launch_params_75xxspw7'].
+[navigation_controller-20]     rclpy.spin(node)
+[navigation_controller-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[navigation_controller-20]     executor.spin_once()
+[navigation_controller-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[navigation_controller-20]     self._spin_once_impl(timeout_sec)
+[navigation_controller-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[navigation_controller-20]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[navigation_controller-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[navigation_controller-20]     return next(self._cb_iter)
+[navigation_controller-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[navigation_controller-20]     raise ExternalShutdownException()
+[navigation_controller-20] rclpy.executors.ExternalShutdownException
+[ERROR] [warehouse_map_server-18]: process has died [pid 27919, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/warehouse_map_server --ros-args'].
+[ERROR] [traffic_coordinator-19]: process has died [pid 27925, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/traffic_coordinator --ros-args --params-file /tmp/launch_params_575_uzy_'].
+[ERROR] [status_simulator-16]: process has died [pid 27909, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_4 --params-file /tmp/launch_params_37jon2y8'].
+[ERROR] [status_simulator-15]: process has died [pid 27907, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_3 --params-file /tmp/launch_params_8igq5x5j'].
+[navigation_controller-21] Traceback (most recent call last):
+[navigation_controller-21]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller", line 33, in <module>
+[navigation_controller-21]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'navigation_controller')())
+[navigation_controller-21]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/navigation_controller_node.py", line 283, in main
+[navigation_controller-21]     rclpy.spin(node)
+[navigation_controller-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[navigation_controller-21]     executor.spin_once()
+[navigation_controller-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[navigation_controller-21]     self._spin_once_impl(timeout_sec)
+[navigation_controller-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[navigation_controller-21]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[navigation_controller-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[navigation_controller-21]     return next(self._cb_iter)
+[navigation_controller-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[navigation_controller-21]     raise ExternalShutdownException()
+[navigation_controller-21] rclpy.executors.ExternalShutdownException
+[ERROR] [navigation_controller-24]: process has died [pid 27935, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller --ros-args -r __node:=navigation_controller -r __ns:=/robot_5 --params-file /tmp/launch_params_cxzr77du'].
+[ERROR] [navigation_controller-22]: process has died [pid 27931, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller --ros-args -r __node:=navigation_controller -r __ns:=/robot_3 --params-file /tmp/launch_params_ff2mtqy_'].
+[ERROR] [navigation_controller-23]: process has died [pid 27933, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller --ros-args -r __node:=navigation_controller -r __ns:=/robot_4 --params-file /tmp/launch_params_na9fsby8'].
+[ERROR] [navigation_controller-20]: process has died [pid 27927, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller --ros-args -r __node:=navigation_controller -r __ns:=/robot_1 --params-file /tmp/launch_params_g99eo17v'].
+[ERROR] [navigation_controller-21]: process has died [pid 27929, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller --ros-args -r __node:=navigation_controller -r __ns:=/robot_2 --params-file /tmp/launch_params_d6j46czt'].

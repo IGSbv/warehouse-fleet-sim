@@ -51,7 +51,7 @@ for controller in $CONTROLLERS; do
     lp=$!
     ready=0
     for _ in $(seq 1 120); do
-      topics=$(ros2 topic list 2>/dev/null); services=$(ros2 service list 2>/dev/null)
+      topics=$(timeout 20 ros2 topic list --no-daemon 2>/dev/null); services=$(timeout 20 ros2 service list --no-daemon 2>/dev/null)
       if grep -qx "/robot_${robots}/odom" <<<"$topics" && grep -qx /fleet/assign_task <<<"$services"; then
         ready=1; break
       fi

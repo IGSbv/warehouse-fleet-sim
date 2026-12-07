@@ -10,6 +10,8 @@ from .grid_map import Cell
 class ReservationDecision:
     allowed: bool
     conflict_with: str = ''
+    conflict_cell: tuple = ()
+    conflict_step: int = -1
 
 
 class TimeSpaceReservationTable:
@@ -30,16 +32,18 @@ class TimeSpaceReservationTable:
         for robot_id in ordered:
             path = robot_paths[robot_id][:self.horizon_steps]
             conflict = ''
+            conflict_cell, conflict_step = (), -1
             for step, cell in enumerate(path):
                 owner = occupancy.get((cell, step))
                 if owner and owner != robot_id:
-                    conflict = owner
+                    conflict, conflict_cell, conflict_step = owner, cell, step
                     break
                 if step and (cell, path[step - 1], step) in edges:
                     conflict = edges[(cell, path[step - 1], step)]
+                    conflict_cell, conflict_step = cell, step
                     break
             if conflict:
-                decisions[robot_id] = ReservationDecision(False, conflict)
+                decisions[robot_id] = ReservationDecision(False, conflict, conflict_cell, conflict_step)
                 self.wait_age[robot_id] = self.wait_age.get(robot_id, 0) + 1
                 continue
             for step, cell in enumerate(path):

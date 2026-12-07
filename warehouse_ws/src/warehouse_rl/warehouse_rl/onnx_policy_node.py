@@ -9,7 +9,8 @@ from __future__ import annotations
 
 import hashlib
 import json
-from math import atan2, cos, isclose, pi, sin, sqrt
+import os
+from math import atan2, cos, hypot, isclose, pi, sin, sqrt
 from pathlib import Path
 from time import monotonic
 
@@ -22,7 +23,8 @@ from rclpy.qos import DurabilityPolicy, QoSProfile, ReliabilityPolicy, qos_profi
 from sensor_msgs.msg import LaserScan
 from std_msgs.msg import Bool
 from warehouse_interfaces.msg import RobotStatus, Task, TaskResult
-from warehouse_navigation.grid_map import WarehouseGridMap
+from warehouse_navigation.dynamic_guard import DynamicGuard, PeerState, peer_agents, rear_clearance
+from warehouse_navigation.grid_map import WarehouseGridMap, static_clearance
 
 from . import safety_shield
 from .environment import EnvironmentConfig, observation_size
@@ -69,6 +71,39 @@ class OnnxPolicyNode(Node):
         self.declare_parameter('history_length', 3)
         self.declare_parameter('provider', 'cpu')
         self.declare_parameter('require_validation', True)
+        # Predictive dynamic-obstacle guard.  It is applied *after* the
+        # certified static shield and can only slow, stop, turn in place or
+        # back away slowly; the certified shield source and parameters are
+        # unchanged, so the static certificate still verifies.
+        self.declare_parameter('enable_dynamic_guard', True)
+        self.declare_parameter('robot_count', 1)
+        self.declare_parameter('robot_prefix', 'robot')
+        self.declare_parameter('blocked_replan_s', 6.0)
+        # The policy was trained to reach goals 1.8-3.1 m ahead; feeding it the
+        # next 0.25 m grid cell gives almost no steering signal.  Track the A*
+        # route with a pure-pursuit carrot this far ahead instead.
+        self.declare_parameter('goal_lookahead_m', 1.5)
+        # Probing the certified policy with ray-cast warehouse scans shows its
+        # steering balances with the goal ~16 deg (10-20 deg) to the LEFT of
+        # the heading in every lane (a curved approach that suits its short
+        # training episodes).  While following a route that settles 0.3-0.4 m
+        # right of the path and into the rack-face safety envelope.  The
+        # carrot is therefore presented rotated by this trim so the policy's
+        # equilibrium points at the real route.  Set 0.0 to disable.
+        self.declare_parameter('goal_bearing_trim_rad', 0.28)
+        # Training only presented goals roughly ahead of the robot (within
+        # ~10 degrees).  When the route bearing leaves that distribution the
+        # node turns in place (still through the shield and dynamic guard)
+        # until the carrot is ahead again, then hands control back.
+        self.declare_parameter('align_start_rad', 1.05)
+        self.declare_parameter('align_stop_rad', 0.35)
+        self.declare_parameter('align_turn_speed', 0.8)
+        # Final docking: pickup/drop-off goals sit beside racks, so the last
+        # metre requires facing a rack, which the lane-trained policy never
+        # saw (it brakes and turns away).  Inside this radius of the *final*
+        # goal a proportional go-to-goal law docks the robot instead.
+        self.declare_parameter('terminal_approach_m', 1.2)
+        self.declare_parameter('terminal_speed', 0.2)
         self.robot_id = str(self.get_parameter('robot_id').value)
         self.config = EnvironmentConfig()
         model_path = Path(str(self.get_parameter('model_path').value))
@@ -118,6 +153,14 @@ class OnnxPolicyNode(Node):
         self.traffic_permitted = True
         self._watchdog_announced = False
         self._last_shield_log_at = 0.0
+        self.guard_enabled = bool(self.get_parameter('enable_dynamic_guard').value)
+        self._aligning = False
+        self._debug = os.environ.get('WAREHOUSE_RL_DEBUG', '') == '1'
+        self._last_debug_at = 0.0
+        self.guard = DynamicGuard()
+        self.peers: dict[str, PeerState] = {}
+        self._last_replan_at = -1e9
+        self._last_guard_log_at = -1e9
 
         assignment_qos = QoSProfile(
             depth=1, reliability=ReliabilityPolicy.RELIABLE,
@@ -133,7 +176,19 @@ class OnnxPolicyNode(Node):
         self.create_subscription(PoseStamped, 'charging_goal', self._on_non_task_goal, assignment_qos)
         self.create_subscription(Task, 'assigned_task', self._on_task, assignment_qos)
         self.create_subscription(Bool, 'traffic_permitted', self._on_permission, 10)
+        prefix = str(self.get_parameter('robot_prefix').value)
+        for index in range(1, int(self.get_parameter('robot_count').value) + 1):
+            peer_id = f'{prefix}_{index}'
+            if peer_id == self.robot_id:
+                continue
+            self.peers[peer_id] = PeerState()
+            self.create_subscription(Odometry, f'/{peer_id}/odom',
+                                     lambda m, pid=peer_id: self._on_peer_odom(pid, m),
+                                     qos_profile_sensor_data)
+            self.create_subscription(PathMessage, f'/{peer_id}/global_path',
+                                     lambda m, pid=peer_id: self._on_peer_path(pid, m), 10)
         self.create_timer(1.0 / float(self.get_parameter('control_rate_hz').value), self._control)
+        self.create_timer(1.0, self._publish_remaining_path)
         self.get_logger().info(
             f'Loaded validated policy {model_path.name} with {self.session.get_providers()[0]}.')
 
@@ -215,6 +270,16 @@ class OnnxPolicyNode(Node):
             history_length=int(self.get_parameter('history_length').value),
         )
 
+    def _on_peer_odom(self, peer_id: str, message: Odometry) -> None:
+        state = self.peers[peer_id]
+        state.x, state.y = message.pose.pose.position.x, message.pose.pose.position.y
+        state.yaw = _yaw(message.pose.pose.orientation)
+        state.speed = message.twist.twist.linear.x
+        state.stamp = monotonic()
+
+    def _on_peer_path(self, peer_id: str, message: PathMessage) -> None:
+        self.peers[peer_id].path = [(pose.pose.position.x, pose.pose.position.y) for pose in message.poses]
+
     def _on_odom(self, message: Odometry) -> None:
         position = message.pose.pose.position
         first_pose = self.pose is None
@@ -257,6 +322,11 @@ class OnnxPolicyNode(Node):
         self.ranges = next_ranges
         self.scan_angles = next_angles
         self.last_scan_at = scan_time
+        if self.guard_enabled and self.pose is not None:
+            guard_ranges = np.where(invalid | np.isneginf(np.asarray(message.ranges, dtype=np.float32)),
+                                    np.inf, next_ranges)
+            peers = [(p.x, p.y) for p in self.peers.values() if scan_time - p.stamp <= 1.0]
+            self.guard.on_scan(scan_time, self.pose, guard_ranges, next_angles, peers)
 
     def _on_status(self, message: RobotStatus) -> None:
         self.battery = float(np.clip(message.battery_percentage / 100.0, 0.0, 1.0))
@@ -279,7 +349,7 @@ class OnnxPolicyNode(Node):
             f'{task.dropoff_pose.pose.position.y:.2f}).')
         self._plan_to(task.pickup_pose)
 
-    def _plan_to(self, final_goal: PoseStamped) -> None:
+    def _plan_to(self, final_goal: PoseStamped, blocked=(), keep_on_failure: bool = False) -> None:
         expected_frame = f'{self.robot_id}/odom'
         if final_goal.header.frame_id not in ('', expected_frame):
             self._fail_task(f'Goal frame {final_goal.header.frame_id!r} is not {expected_frame!r}.')
@@ -290,7 +360,10 @@ class OnnxPolicyNode(Node):
         cells = self.grid.astar(
             self.grid.world_to_cell(self.pose[0], self.pose[1]),
             self.grid.world_to_cell(final_goal.pose.position.x, final_goal.pose.position.y),
+            blocked,
         )
+        if not cells and keep_on_failure:
+            return
         if not cells:
             self._fail_task('No collision-free A* route to goal.')
             return
@@ -332,12 +405,20 @@ class OnnxPolicyNode(Node):
             self.history_primed = False
             self.history_index = 0
             self.shield_previous_scan_at = 0.0
+            if ready:
+                # Holding for traffic: the guard may still back away slowly
+                # from a person walking into the robot.
+                stop = Twist()
+                self._apply_dynamic_guard(stop)
+                self.command_publisher.publish(stop)
+                return
             self._stop()
             if not ready and not self._watchdog_announced:
                 self.get_logger().warning('Motion inhibited: waiting for fresh odometry, LiDAR, and goal data.')
                 self._watchdog_announced = True
             return
         self._watchdog_announced = False
+        self._skip_passed_waypoints()
         if self._at_goal():
             self._advance_waypoint_or_mission()
             return
@@ -350,8 +431,103 @@ class OnnxPolicyNode(Node):
         command = Twist()
         command.linear.x = float((np.clip(action[0], -1.0, 1.0) + 1.0) * 0.5 * self.config.max_linear_speed)
         command.angular.z = float(np.clip(action[1], -1.0, 1.0) * self.config.max_angular_speed)
+        bearing = self._carrot_bearing()
+        final = self.waypoints[-1].pose.position
+        final_distance = hypot(final.x - self.pose[0], final.y - self.pose[1])
+        if final_distance <= float(self.get_parameter('terminal_approach_m').value):
+            # No shelf fits between two free cells this close, so dock
+            # straight at the final goal.
+            self.waypoint_index = len(self.waypoints) - 1
+            self.goal = self.waypoints[-1]
+            bearing = self._carrot_bearing()
+            self._aligning = False
+            command.angular.z = float(np.clip(2.0 * bearing, -1.0, 1.0))
+            command.linear.x = (0.0 if abs(bearing) > 0.6 else float(
+                self.get_parameter('terminal_speed').value
+                * max(0.0, cos(bearing)) * min(1.0, final_distance / 0.4 + 0.25)))
+        elif abs(bearing) > float(self.get_parameter('align_start_rad').value):
+            self._aligning = True
+        elif abs(bearing) < float(self.get_parameter('align_stop_rad').value):
+            self._aligning = False
+        if self._aligning:
+            command.linear.x = 0.0
+            command.angular.z = float(np.copysign(
+                float(self.get_parameter('align_turn_speed').value), bearing))
+        stage = ('dock' if final_distance <= float(self.get_parameter('terminal_approach_m').value)
+                 else 'align' if self._aligning else 'policy')
+        before = (command.linear.x, command.angular.z)
         self._apply_lidar_safety(command, front_clearance)
+        shielded = (command.linear.x, command.angular.z)
+        self._apply_dynamic_guard(command)
         self.command_publisher.publish(command)
+        if self._debug and now - self._last_debug_at >= 1.0:
+            self._last_debug_at = now
+            self.get_logger().info(
+                f'DEBUG pose=({self.pose[0]:.2f},{self.pose[1]:.2f},{self.pose[2]:.2f}) stage={stage} '
+                f'carrot={tuple(round(c, 2) for c in self._carrot())} bearing={bearing:.2f} '
+                f'front={front_clearance:.2f} cmd={before[0]:.2f},{before[1]:.2f} '
+                f'shield={shielded[0]:.2f},{shielded[1]:.2f} out={command.linear.x:.2f},{command.angular.z:.2f} '
+                f'permitted={self.traffic_permitted}')
+
+    def _apply_dynamic_guard(self, command: Twist) -> None:
+        """Post-filter the shielded command against predicted moving obstacles."""
+        if not self.guard_enabled or self.pose is None or self.ranges is None:
+            return
+        now = monotonic()
+        path_ahead = [(w.pose.position.x, w.pose.position.y) for w in self.waypoints[self.waypoint_index:]]
+        decision = self.guard.filter(
+            now, self.pose, command.linear.x, command.angular.z, path_ahead,
+            peer_agents(self.robot_id, self.peers, now),
+            rear_clearance(self.ranges, self.scan_angles))
+        envelope = (float(self.get_parameter('robot_radius').value)
+                    + float(self.get_parameter('collision_envelope_margin').value))
+        if decision.linear < 0.0 and np.min(self.ranges[self.ranges > 0.0], initial=np.inf) <= envelope:
+            # Never replace a certified envelope hard stop with motion.
+            decision = type(decision)(0.0, 0.0, 'stop', decision.reason, decision.blockers,
+                                      decision.stopped_for_s)
+        command.linear.x = float(min(command.linear.x, decision.linear)
+                                 if decision.linear >= 0.0 else decision.linear)
+        command.angular.z = float(decision.angular if decision.mode in ('stop', 'reverse')
+                                  else command.angular.z)
+        if decision.mode != 'go' and now - self._last_guard_log_at > 2.0:
+            self.get_logger().info(f'Dynamic guard {decision.mode}: {decision.reason}')
+            self._last_guard_log_at = now
+        self._replan_if_blocked(decision, now)
+
+    def _replan_if_blocked(self, decision, now: float) -> None:
+        if (decision.mode not in ('stop', 'turn') or not decision.blockers or not self.waypoints
+                or decision.stopped_for_s < float(self.get_parameter('blocked_replan_s').value)
+                or now - self._last_replan_at < 8.0):
+            return
+        self._last_replan_at = now
+        blocked = set()
+        for bx, by in decision.blockers:
+            for x_index in range(self.grid.spec.width):
+                for y_index in range(self.grid.spec.height):
+                    cx, cy = self.grid.cell_to_world((x_index, y_index))
+                    if hypot(cx - bx, cy - by) < 0.75:
+                        blocked.add((x_index, y_index))
+        final_goal = self.waypoints[-1]
+        before = len(self.waypoints) - self.waypoint_index
+        self._plan_to(final_goal, blocked, keep_on_failure=True)
+        self.get_logger().info(
+            f'Blocked for {decision.stopped_for_s:.1f}s; replanned around '
+            f'{len(decision.blockers)} stationary obstacle(s) ({before} -> '
+            f'{len(self.waypoints) - self.waypoint_index} waypoints).')
+
+    def _publish_remaining_path(self) -> None:
+        if self.pose is None:
+            return
+        path = PathMessage()
+        path.header.stamp = self.get_clock().now().to_msg()
+        path.header.frame_id = f'{self.robot_id}/odom'
+        if self.goal is not None and self.waypoints:
+            current = PoseStamped()
+            current.header = path.header
+            current.pose.position.x, current.pose.position.y = self.pose[0], self.pose[1]
+            current.pose.orientation.w = 1.0
+            path.poses = [current] + list(self.waypoints[self.waypoint_index:])
+        self.path_publisher.publish(path)
 
     def _advance_waypoint_or_mission(self) -> None:
         self.waypoint_index += 1
@@ -424,12 +600,104 @@ class OnnxPolicyNode(Node):
         ))
         return ranges[np.argmin(differences, axis=0)], target_angles
 
+    def _skip_passed_waypoints(self) -> None:
+        """Advance past intermediate waypoints the robot has reached or passed."""
+        x_position, y_position, _ = self.pose
+        while self.waypoint_index < len(self.waypoints) - 1:
+            current = self.waypoints[self.waypoint_index].pose.position
+            following = self.waypoints[self.waypoint_index + 1].pose.position
+            reached = hypot(current.x - x_position, current.y - y_position) <= 0.35
+            passed = ((following.x - current.x) * (x_position - current.x)
+                      + (following.y - current.y) * (y_position - current.y)) > 0.0
+            if not (reached or passed):
+                break
+            self.waypoint_index += 1
+        self.goal = self.waypoints[self.waypoint_index]
+
+    def _carrot_bearing(self) -> float:
+        carrot_x, carrot_y = self._carrot()
+        x_position, y_position, yaw = self.pose
+        heading = atan2(carrot_y - y_position, carrot_x - x_position)
+        return atan2(sin(heading - yaw), cos(heading - yaw))
+
+    @staticmethod
+    def _line_clear(a: tuple[float, float], b: tuple[float, float], clearance: float) -> bool:
+        length = hypot(b[0] - a[0], b[1] - a[1])
+        steps = max(1, int(length / 0.1))
+        return all(static_clearance(a[0] + (b[0] - a[0]) * k / steps,
+                                    a[1] + (b[1] - a[1]) * k / steps) >= clearance
+                   for k in range(steps + 1))
+
+    @staticmethod
+    def _within_corridor(a, skipped, b, tolerance: float) -> bool:
+        dx, dy = b[0] - a[0], b[1] - a[1]
+        length = hypot(dx, dy)
+        if length < 1e-9:
+            return True
+        return all(abs(dx * (p[1] - a[1]) - dy * (p[0] - a[0])) / length <= tolerance for p in skipped)
+
+    def _route_ahead(self, window: int = 20) -> list[tuple[float, float]]:
+        """Remaining A* route with grid staircases pulled straight.
+
+        Vertices are joined while every skipped vertex stays within 0.2 m of
+        the shortcut (removing 0.25 m grid staircases but keeping the lane A*
+        chose) and the shortcut keeps 0.45 m from shelves and walls.  The
+        remaining vertices are real corners, e.g. around a rack end.
+        """
+        points = [(w.pose.position.x, w.pose.position.y)
+                  for w in self.waypoints[self.waypoint_index:self.waypoint_index + window]]
+        anchor = (self.pose[0], self.pose[1])
+        route = []
+        i = 0
+        while i < len(points):
+            j = i
+            while (j + 1 < len(points)
+                   and self._within_corridor(anchor, points[i:j + 1], points[j + 1], 0.2)
+                   and self._line_clear(anchor, points[j + 1], 0.45)):
+                j += 1
+            route.append(points[j])
+            anchor = points[j]
+            i = j + 1
+        return route
+
+    def _carrot(self) -> tuple[float, float]:
+        """Point ``goal_lookahead_m`` along the remaining route (or the goal).
+
+        The carrot is not allowed past a sharp corner (> 50 degrees) until the
+        robot is within 0.5 m of it; pure pursuit would otherwise cut the
+        corner towards the rack end, which the policy treats as a wall ahead.
+        """
+        lookahead = float(self.get_parameter('goal_lookahead_m').value)
+        x_position, y_position, _ = self.pose
+        previous = (x_position, y_position)
+        remaining = lookahead
+        route = self._route_ahead()
+        for k, point in enumerate(route):
+            segment = hypot(point[0] - previous[0], point[1] - previous[1])
+            if segment >= remaining and segment > 1e-9:
+                f = remaining / segment
+                return (previous[0] + f * (point[0] - previous[0]),
+                        previous[1] + f * (point[1] - previous[1]))
+            if k + 1 < len(route) and hypot(point[0] - x_position, point[1] - y_position) > 0.5:
+                incoming = atan2(point[1] - previous[1], point[0] - previous[0])
+                outgoing = atan2(route[k + 1][1] - point[1], route[k + 1][0] - point[0])
+                if abs(atan2(sin(outgoing - incoming), cos(outgoing - incoming))) > 0.87:
+                    return point
+            remaining -= segment
+            previous = point
+        return previous
+
     def _observation(self) -> tuple[np.ndarray, float]:
         x_position, y_position, yaw = self.pose
-        delta_x = self.goal.pose.position.x - x_position
-        delta_y = self.goal.pose.position.y - y_position
+        carrot_x, carrot_y = self._carrot()
+        delta_x = carrot_x - x_position
+        delta_y = carrot_y - y_position
         goal_body = np.array([cos(yaw) * delta_x + sin(yaw) * delta_y,
                               -sin(yaw) * delta_x + cos(yaw) * delta_y], dtype=np.float32)
+        trim = float(self.get_parameter('goal_bearing_trim_rad').value)
+        if trim:
+            goal_body = np.array([cos(trim) * goal_body[0] - sin(trim) * goal_body[1],
+                                  sin(trim) * goal_body[0] + cos(trim) * goal_body[1]], dtype=np.float32)
         bins, target_angles = self._policy_scan(self.ranges)
         front = bins[np.abs(target_angles) <= 0.35]
         front_clearance = float(np.min(front)) if front.size else 0.0

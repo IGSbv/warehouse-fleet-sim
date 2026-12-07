@@ -1,0 +1,1 @@
+rl/fleet: FAIL_TASK  tasks 0/5  contacts {'robot_caused': 0, 'obstacle_hit': 0, 'robot_robot': 0}  min gap 0.422

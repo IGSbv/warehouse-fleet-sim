@@ -1,15 +1,19 @@
 from __future__ import annotations
 
-from math import atan2, cos, pi, sin, sqrt
+from math import atan2, cos, hypot, pi, sin, sqrt
+from time import monotonic
 
+import numpy as np
 import rclpy
 from geometry_msgs.msg import PoseStamped, Twist
 from nav_msgs.msg import Odometry, Path
 from rclpy.node import Node
+from rclpy.qos import qos_profile_sensor_data
 from sensor_msgs.msg import LaserScan
 from std_msgs.msg import Bool
 from warehouse_interfaces.msg import Task, TaskResult
 
+from .dynamic_guard import DynamicGuard, PeerState, peer_agents, rear_clearance
 from .grid_map import WarehouseGridMap
 
 
@@ -31,7 +35,20 @@ class NavigationController(Node):
         self.declare_parameter('waypoint_tolerance', 0.18)
         self.declare_parameter('stop_distance', 0.40)
         self.declare_parameter('slow_distance', 0.90)
+        # Predictive dynamic-obstacle guard (people and fleet peers).
+        self.declare_parameter('enable_dynamic_guard', True)
+        self.declare_parameter('robot_count', 1)
+        self.declare_parameter('robot_prefix', 'robot')
+        self.declare_parameter('blocked_replan_s', 6.0)
         self.robot_id = str(self.get_parameter('robot_id').value)
+        self.guard_enabled = bool(self.get_parameter('enable_dynamic_guard').value)
+        self.guard = DynamicGuard()
+        self.peers: dict[str, PeerState] = {}
+        self.speed = 0.0
+        self.scan_ranges: np.ndarray | None = None
+        self.scan_angles: np.ndarray | None = None
+        self._last_replan_at = -1e9
+        self._last_guard_log_at = -1e9
         self.grid = WarehouseGridMap()
         self.pose: tuple[float, float, float] | None = None
         self.goal: PoseStamped | None = None
@@ -50,12 +67,38 @@ class NavigationController(Node):
         self.create_subscription(PoseStamped, 'charging_goal', self._on_goal, 10)
         self.create_subscription(Task, 'assigned_task', self._on_task, 10)
         self.create_subscription(Bool, 'traffic_permitted', self._on_permission, 10)
+        prefix = str(self.get_parameter('robot_prefix').value)
+        for index in range(1, int(self.get_parameter('robot_count').value) + 1):
+            peer_id = f'{prefix}_{index}'
+            if peer_id == self.robot_id:
+                continue
+            self.peers[peer_id] = PeerState()
+            self.create_subscription(Odometry, f'/{peer_id}/odom',
+                                     lambda m, pid=peer_id: self._on_peer_odom(pid, m),
+                                     qos_profile_sensor_data)
+            self.create_subscription(Path, f'/{peer_id}/global_path',
+                                     lambda m, pid=peer_id: self._on_peer_path(pid, m), 10)
         self.create_timer(0.05, self._control_step)
+        # Republish the *remaining* route so the traffic coordinator and fleet
+        # peers reason about where this robot still has to go.
+        self.create_timer(1.0, self._publish_remaining_path)
+
+    def _on_peer_odom(self, peer_id, message):
+        state = self.peers[peer_id]
+        position = message.pose.pose.position
+        state.x, state.y = position.x, position.y
+        state.yaw = _yaw_from_quaternion(message.pose.pose.orientation)
+        state.speed = message.twist.twist.linear.x
+        state.stamp = monotonic()
+
+    def _on_peer_path(self, peer_id, message):
+        self.peers[peer_id].path = [(pose.pose.position.x, pose.pose.position.y) for pose in message.poses]
 
     def _on_odom(self, message):
         had_pose = self.pose is not None
         position = message.pose.pose.position
         self.pose = (position.x, position.y, _yaw_from_quaternion(message.pose.pose.orientation))
+        self.speed = message.twist.twist.linear.x
         # Fleet assignment can arrive while Gazebo is still bringing up odometry.
         # Plan as soon as the first pose establishes the map-frame start cell.
         if not had_pose and self.goal is not None and not self.waypoints:
@@ -70,6 +113,14 @@ class NavigationController(Node):
             if abs(angle) <= 0.45:
                 clearance = min(clearance, distance)
         self.forward_clearance = clearance
+        ranges = np.asarray(message.ranges, dtype=np.float64)
+        ranges[~np.isfinite(ranges) | (ranges < message.range_min) | (ranges > message.range_max)] = np.inf
+        self.scan_ranges = ranges
+        self.scan_angles = message.angle_min + np.arange(ranges.size) * message.angle_increment
+        if self.guard_enabled and self.pose is not None:
+            now = monotonic()
+            peers = [(p.x, p.y) for p in self.peers.values() if now - p.stamp <= 1.0]
+            self.guard.on_scan(now, self.pose, ranges, self.scan_angles, peers)
 
     def _on_goal(self, message):
         self.dropoff_goal = None
@@ -83,23 +134,38 @@ class NavigationController(Node):
     def _on_permission(self, message):
         self.traffic_permitted = message.data
 
-    def _plan_to(self, goal):
+    def _plan_to(self, goal, blocked=(), keep_on_failure=False):
         if self.pose is None:
             self.goal = goal
             return
         self.goal = goal
         cells = self.grid.astar(self.grid.world_to_cell(self.pose[0], self.pose[1]),
-                                self.grid.world_to_cell(goal.pose.position.x, goal.pose.position.y))
+                                self.grid.world_to_cell(goal.pose.position.x, goal.pose.position.y),
+                                blocked)
+        if not cells and keep_on_failure:
+            return
         self.waypoints = [self.grid.cell_to_world(cell) for cell in cells]
         self.waypoint_index = 0
         if not cells:
             self.get_logger().warning(f'{self.robot_id}: no A* path to goal.')
             self._publish_stop()
             return
+        self._publish_path(self.waypoints)
+
+    def _publish_remaining_path(self):
+        if self.pose is None:
+            return
+        if self.waypoints and self.waypoint_index < len(self.waypoints):
+            self._publish_path([(self.pose[0], self.pose[1])] + self.waypoints[self.waypoint_index:])
+        else:
+            # Parked: an empty path releases this robot's reservations.
+            self._publish_path([])
+
+    def _publish_path(self, points):
         path = Path()
         path.header.stamp = self.get_clock().now().to_msg()
         path.header.frame_id = f'{self.robot_id}/odom'
-        for x_position, y_position in self.waypoints:
+        for x_position, y_position in points:
             waypoint = PoseStamped()
             waypoint.header = path.header
             waypoint.pose.position.x = x_position
@@ -110,7 +176,7 @@ class NavigationController(Node):
 
     def _control_step(self):
         if self.pose is None or not self.waypoints or self.waypoint_index >= len(self.waypoints):
-            self._publish_stop()
+            self._publish_guarded(Twist())
             return
         x_position, y_position, yaw = self.pose
         target_x, target_y = self.waypoints[self.waypoint_index]
@@ -127,7 +193,7 @@ class NavigationController(Node):
                 return
             return
         if not self.traffic_permitted:
-            self._publish_stop()
+            self._publish_guarded(Twist())
             return
         heading_error = atan2(sin(atan2(target_y - y_position, target_x - x_position) - yaw),
                               cos(atan2(target_y - y_position, target_x - x_position) - yaw))
@@ -147,7 +213,51 @@ class NavigationController(Node):
                 float(self.get_parameter('max_linear_speed').value)
                 * obstacle_scale * turn_scale
             )
+        self._publish_guarded(command)
+
+    def _publish_guarded(self, command):
+        """Filter a command through the predictive dynamic guard."""
+        if not self.guard_enabled or self.pose is None or self.scan_ranges is None:
+            self.cmd_publisher.publish(command)
+            return
+        now = monotonic()
+        path_ahead = self.waypoints[self.waypoint_index:] if self.waypoints else []
+        decision = self.guard.filter(
+            now, self.pose, command.linear.x, command.angular.z, path_ahead,
+            peer_agents(self.robot_id, self.peers, now),
+            rear_clearance(self.scan_ranges, self.scan_angles))
+        command.linear.x, command.angular.z = decision.linear, decision.angular
         self.cmd_publisher.publish(command)
+        if decision.mode != 'go' and now - self._last_guard_log_at > 2.0:
+            target = (self.waypoints[self.waypoint_index] if self.waypoints and
+                      self.waypoint_index < len(self.waypoints) else None)
+            self.get_logger().info(
+                f'{self.robot_id}: dynamic guard {decision.mode}: {decision.reason} '
+                f'pose=({self.pose[0]:.2f},{self.pose[1]:.2f},{self.pose[2]:.2f}) '
+                f'target={target and (round(target[0], 2), round(target[1], 2))} '
+                f'remaining={len(path_ahead)} blockers={[(round(x, 2), round(y, 2)) for x, y in decision.blockers]}')
+            self._last_guard_log_at = now
+        self._replan_if_blocked(decision, now)
+
+    def _replan_if_blocked(self, decision, now):
+        """Route around a stalled obstacle after waiting for it to clear."""
+        if (decision.mode not in ('stop', 'turn') or not decision.blockers or self.goal is None
+                or decision.stopped_for_s < float(self.get_parameter('blocked_replan_s').value)
+                or now - self._last_replan_at < 8.0):
+            return
+        self._last_replan_at = now
+        blocked = set()
+        for bx, by in decision.blockers:
+            for x_index in range(self.grid.spec.width):
+                for y_index in range(self.grid.spec.height):
+                    cx, cy = self.grid.cell_to_world((x_index, y_index))
+                    if hypot(cx - bx, cy - by) < 0.75:
+                        blocked.add((x_index, y_index))
+        before = len(self.waypoints) - self.waypoint_index
+        self._plan_to(self.goal, blocked, keep_on_failure=True)
+        self.get_logger().info(
+            f'{self.robot_id}: blocked for {decision.stopped_for_s:.1f}s; replanned around '
+            f'{len(decision.blockers)} stationary obstacle(s) ({before} -> {len(self.waypoints)} waypoints).')
 
     def _publish_stop(self):
         self.cmd_publisher.publish(Twist())

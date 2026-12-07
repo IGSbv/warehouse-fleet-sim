@@ -33,6 +33,8 @@ def _nodes(context, *_args, **_kwargs):
             'model_path': model_path,
             'provider': provider,
             'require_validation': True,
+            'robot_count': count,
+            'robot_prefix': prefix,
             'use_sim_time': False,
             **shield_parameters,
         }],

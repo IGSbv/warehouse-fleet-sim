@@ -1,0 +1,1 @@
+classical/fleet: FAIL_COLLISION  tasks 0/5  contacts {'robot_caused': 0, 'obstacle_hit': 0, 'robot_robot': 15}  min gap 0.428

@@ -1,0 +1,6 @@
+[INFO] [1796658186.689749322] [spawn_entity]: Spawn Entity started
+[INFO] [1796658186.691025574] [spawn_entity]: Loading entity XML from file /mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/tools/dynamic_obstacle.sdf
+[INFO] [1796658186.697997856] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[INFO] [1796658186.698920942] [spawn_entity]: Waiting for service /spawn_entity
+[INFO] [1796658186.709309554] [spawn_entity]: Calling service /spawn_entity
+[INFO] [1796658186.833466535] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [dyn_obs]

@@ -1,0 +1,36 @@
+# Deterministic five-robot acceptance/demo workload.
+#
+# Each pickup is closest to a different spawn bay.  ``robot_id`` is
+# intentionally omitted by the runner so the fleet manager, rather than the
+# scenario, chooses the assignee using its Hungarian allocation policy.
+name: allocation_path_demo
+description: Parallel inbound moves through the lower warehouse aisle.
+robot_count: 5
+start_delay_s: 8.0
+timeout_s: 150.0
+tasks:
+  - task_id: demo_inbound_01
+    expected_robot_id: robot_1
+    pickup: [-5.0, -3.90]
+    dropoff: [-4.60, -3.35]
+    priority: 80
+  - task_id: demo_inbound_02
+    expected_robot_id: robot_2
+    pickup: [-4.0, -3.90]
+    dropoff: [-3.60, -3.35]
+    priority: 75
+  - task_id: demo_inbound_03
+    expected_robot_id: robot_3
+    pickup: [-3.0, -3.90]
+    dropoff: [-2.60, -3.35]
+    priority: 70
+  - task_id: demo_inbound_04
+    expected_robot_id: robot_4
+    pickup: [-2.0, -3.90]
+    dropoff: [-1.60, -3.35]
+    priority: 65
+  - task_id: demo_inbound_05
+    expected_robot_id: robot_5
+    pickup: [-1.0, -3.90]
+    dropoff: [-0.60, -3.35]
+    priority: 60

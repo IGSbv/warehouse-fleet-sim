@@ -1,0 +1,1 @@
+classical/crossing: FAIL_COLLISION  tasks 1/1  contacts {'robot_caused': 1, 'obstacle_hit': 0, 'robot_robot': 0}  min gap -0.032

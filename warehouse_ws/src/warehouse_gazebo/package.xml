@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>warehouse_gazebo</name>
+  <version>0.1.0</version>
+  <description>Gazebo Classic world and launch files for warehouse fleet simulation.</description>
+  <maintainer email="maintainer@example.com">Warehouse Robotics Team</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>warehouse_description</exec_depend>
+  <exec_depend>warehouse_fleet_manager</exec_depend>
+  <exec_depend>warehouse_navigation</exec_depend>
+  <exec_depend>warehouse_rl</exec_depend>
+  <exec_depend>xacro</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+
+  <export><build_type>ament_cmake</build_type></export>
+</package>

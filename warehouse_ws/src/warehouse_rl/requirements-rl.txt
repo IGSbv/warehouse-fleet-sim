@@ -1,0 +1,6 @@
+# Install after activating the Python environment that owns Isaac Sim.
+onnx>=1.16
+onnxscript>=0.1
+onnxruntime-gpu>=1.18
+# Isaac Sim / Isaac Lab are installed from NVIDIA's matching distribution;
+# do not mix their Python packages with an arbitrary system-pip version.

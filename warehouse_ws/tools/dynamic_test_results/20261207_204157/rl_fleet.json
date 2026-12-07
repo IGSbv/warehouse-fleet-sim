@@ -1,0 +1,809 @@
+{
+ "scenario": "fleet",
+ "controller": "rl",
+ "verdict": "FAIL_COLLISION",
+ "tasks_total": 5,
+ "tasks_succeeded": 0,
+ "task_results": {},
+ "assignments": {
+  "dyn_fleet_1": {
+   "robot": "robot_1",
+   "accepted": true,
+   "message": "Task assigned."
+  },
+  "dyn_fleet_2": {
+   "robot": "robot_2",
+   "accepted": true,
+   "message": "Task assigned."
+  },
+  "dyn_fleet_3": {
+   "robot": "robot_3",
+   "accepted": true,
+   "message": "Task assigned."
+  },
+  "dyn_fleet_4": {
+   "robot": "robot_4",
+   "accepted": true,
+   "message": "Task assigned."
+  },
+  "dyn_fleet_5": {
+   "robot": "robot_5",
+   "accepted": true,
+   "message": "Task assigned."
+  }
+ },
+ "duration_s": 320.0,
+ "min_gap_robot_obstacle": -0.039,
+ "min_gap_robot_robot": -0.043,
+ "contacts": {
+  "robot_caused": 1,
+  "obstacle_hit": 55,
+  "robot_robot": 9
+ },
+ "events": [
+  {
+   "t": 8.57,
+   "pair": "robot_4-robot_5",
+   "kind": "robot_robot",
+   "penetration": 0.0,
+   "speeds": [
+    0.005,
+    0.004
+   ]
+  },
+  {
+   "t": 9.55,
+   "pair": "robot_3-robot_4",
+   "kind": "robot_robot",
+   "penetration": 0.003,
+   "speeds": [
+    0.027,
+    -0.001
+   ]
+  },
+  {
+   "t": 11.15,
+   "pair": "robot_5-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.014,
+   "robot_speed": -0.0,
+   "robot": [
+    -0.36,
+    -4.46,
+    0.05
+   ],
+   "obstacle": [
+    -0.0,
+    -4.9
+   ]
+  },
+  {
+   "t": 11.55,
+   "pair": "robot_3-robot_4",
+   "kind": "robot_robot",
+   "penetration": 0.001,
+   "speeds": [
+    0.204,
+    -0.001
+   ]
+  },
+  {
+   "t": 12.79,
+   "pair": "robot_3-robot_4",
+   "kind": "robot_robot",
+   "penetration": 0.001,
+   "speeds": [
+    0.185,
+    0.122
+   ]
+  },
+  {
+   "t": 13.11,
+   "pair": "robot_5-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.011,
+   "robot_speed": 0.0,
+   "robot": [
+    -0.21,
+    -4.45,
+    0.15
+   ],
+   "obstacle": [
+    0.0,
+    -4.89
+   ]
+  },
+  {
+   "t": 15.17,
+   "pair": "robot_5-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.002,
+   "robot_speed": 0.093,
+   "robot": [
+    -0.01,
+    -4.4,
+    0.25
+   ],
+   "obstacle": [
+    0.0,
+    -4.89
+   ]
+  },
+  {
+   "t": 17.95,
+   "pair": "robot_5-dyn_obs",
+   "kind": "robot_caused",
+   "penetration": 0.006,
+   "robot_speed": -0.129,
+   "robot": [
+    0.21,
+    -4.18,
+    -0.39
+   ],
+   "obstacle": [
+    -0.01,
+    -4.61
+   ]
+  },
+  {
+   "t": 21.35,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.011,
+   "robot_speed": -0.0,
+   "robot": [
+    -0.42,
+    -4.24,
+    0.18
+   ],
+   "obstacle": [
+    -0.0,
+    -4.63
+   ]
+  },
+  {
+   "t": 24.21,
+   "pair": "robot_2-robot_3",
+   "kind": "robot_robot",
+   "penetration": 0.0,
+   "speeds": [
+    0.001,
+    0.017
+   ]
+  },
+  {
+   "t": 24.57,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.014,
+   "robot_speed": 0.0,
+   "robot": [
+    -0.25,
+    -4.19,
+    -0.08
+   ],
+   "obstacle": [
+    -0.0,
+    -4.67
+   ]
+  },
+  {
+   "t": 27.91,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.003,
+   "robot_speed": 0.004,
+   "robot": [
+    0.02,
+    -4.14,
+    0.1
+   ],
+   "obstacle": [
+    0.0,
+    -4.62
+   ]
+  },
+  {
+   "t": 31.61,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.003,
+   "robot_speed": -0.003,
+   "robot": [
+    0.03,
+    -4.05,
+    -0.0
+   ],
+   "obstacle": [
+    -0.0,
+    -4.52
+   ]
+  },
+  {
+   "t": 35.61,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.002,
+   "robot_speed": 0.009,
+   "robot": [
+    0.03,
+    -4.01,
+    -0.01
+   ],
+   "obstacle": [
+    -0.0,
+    -4.49
+   ]
+  },
+  {
+   "t": 39.79,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.003,
+   "robot_speed": -0.007,
+   "robot": [
+    0.03,
+    -3.97,
+    -0.01
+   ],
+   "obstacle": [
+    -0.0,
+    -4.45
+   ]
+  },
+  {
+   "t": 44.09,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.003,
+   "robot_speed": -0.042,
+   "robot": [
+    0.03,
+    -3.93,
+    -0.12
+   ],
+   "obstacle": [
+    -0.0,
+    -4.41
+   ]
+  },
+  {
+   "t": 44.95,
+   "pair": "robot_4-robot_5",
+   "kind": "robot_robot",
+   "penetration": 0.001,
+   "speeds": [
+    -0.001,
+    -0.001
+   ]
+  },
+  {
+   "t": 48.71,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.005,
+   "robot_speed": -0.056,
+   "robot": [
+    0.03,
+    -3.89,
+    -0.06
+   ],
+   "obstacle": [
+    -0.0,
+    -4.36
+   ]
+  },
+  {
+   "t": 53.49,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.002,
+   "robot_speed": -0.014,
+   "robot": [
+    0.02,
+    -3.87,
+    -0.11
+   ],
+   "obstacle": [
+    -0.0,
+    -4.34
+   ]
+  },
+  {
+   "t": 58.59,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.002,
+   "robot_speed": -0.034,
+   "robot": [
+    0.02,
+    -3.77,
+    -0.1
+   ],
+   "obstacle": [
+    -0.0,
+    -4.25
+   ]
+  },
+  {
+   "t": 59.41,
+   "pair": "robot_4-robot_5",
+   "kind": "robot_robot",
+   "penetration": 0.0,
+   "speeds": [
+    0.157,
+    0.0
+   ]
+  },
+  {
+   "t": 59.99,
+   "pair": "robot_4-robot_5",
+   "kind": "robot_robot",
+   "penetration": 0.006,
+   "speeds": [
+    -0.001,
+    0.004
+   ]
+  },
+  {
+   "t": 64.01,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.007,
+   "robot_speed": -0.0,
+   "robot": [
+    0.11,
+    -3.71,
+    0.07
+   ],
+   "obstacle": [
+    -0.0,
+    -4.19
+   ]
+  },
+  {
+   "t": 69.75,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.0,
+   "robot_speed": -0.0,
+   "robot": [
+    0.12,
+    -3.67,
+    -0.22
+   ],
+   "obstacle": [
+    -0.0,
+    -4.14
+   ]
+  },
+  {
+   "t": 71.31,
+   "pair": "robot_4-robot_5",
+   "kind": "robot_robot",
+   "penetration": 0.005,
+   "speeds": [
+    0.081,
+    0.0
+   ]
+  },
+  {
+   "t": 75.73,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.01,
+   "robot_speed": -0.003,
+   "robot": [
+    0.25,
+    -3.62,
+    0.03
+   ],
+   "obstacle": [
+    -0.0,
+    -4.1
+   ]
+  },
+  {
+   "t": 81.73,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.003,
+   "robot_speed": -0.003,
+   "robot": [
+    0.25,
+    -3.62,
+    0.04
+   ],
+   "obstacle": [
+    -0.0,
+    -4.11
+   ]
+  },
+  {
+   "t": 87.75,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.013,
+   "robot_speed": -0.0,
+   "robot": [
+    0.25,
+    -3.62,
+    0.04
+   ],
+   "obstacle": [
+    -0.0,
+    -4.1
+   ]
+  },
+  {
+   "t": 93.75,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.006,
+   "robot_speed": -0.0,
+   "robot": [
+    0.25,
+    -3.63,
+    0.04
+   ],
+   "obstacle": [
+    -0.0,
+    -4.11
+   ]
+  },
+  {
+   "t": 99.79,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.003,
+   "robot_speed": 0.0,
+   "robot": [
+    0.24,
+    -3.63,
+    -0.02
+   ],
+   "obstacle": [
+    0.0,
+    -4.1
+   ]
+  },
+  {
+   "t": 105.85,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.001,
+   "robot_speed": -0.0,
+   "robot": [
+    0.25,
+    -3.63,
+    -0.13
+   ],
+   "obstacle": [
+    0.0,
+    -4.08
+   ]
+  },
+  {
+   "t": 112.11,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.011,
+   "robot_speed": -0.0,
+   "robot": [
+    0.25,
+    -3.63,
+    -0.13
+   ],
+   "obstacle": [
+    0.0,
+    -4.07
+   ]
+  },
+  {
+   "t": 118.29,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.006,
+   "robot_speed": -0.003,
+   "robot": [
+    0.25,
+    -3.63,
+    -0.13
+   ],
+   "obstacle": [
+    0.0,
+    -4.08
+   ]
+  },
+  {
+   "t": 124.49,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.015,
+   "robot_speed": -0.0,
+   "robot": [
+    0.25,
+    -3.63,
+    -0.14
+   ],
+   "obstacle": [
+    0.0,
+    -4.07
+   ]
+  },
+  {
+   "t": 130.75,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.015,
+   "robot_speed": 0.0,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    -0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 137.15,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.002,
+   "robot_speed": -0.0,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    -0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 143.43,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.01,
+   "robot_speed": -0.0,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    -0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 149.81,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.001,
+   "robot_speed": -0.002,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    -0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 156.17,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.009,
+   "robot_speed": 0.001,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    -0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 162.43,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.001,
+   "robot_speed": -0.0,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    -0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 168.63,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.009,
+   "robot_speed": -0.0,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    -0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 175.03,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.002,
+   "robot_speed": -0.0,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 181.25,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.01,
+   "robot_speed": -0.0,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 187.55,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.002,
+   "robot_speed": -0.0,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 193.77,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.01,
+   "robot_speed": -0.0,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.23
+   ],
+   "obstacle": [
+    0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 200.07,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.001,
+   "robot_speed": -0.0,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    -0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 206.29,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.009,
+   "robot_speed": -0.0,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    -0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 212.65,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.001,
+   "robot_speed": -0.0,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    -0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 218.95,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.009,
+   "robot_speed": -0.0,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    -0.0,
+    -4.05
+   ]
+  },
+  {
+   "t": 225.23,
+   "pair": "robot_4-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.001,
+   "robot_speed": -0.0,
+   "robot": [
+    0.28,
+    -3.63,
+    -0.22
+   ],
+   "obstacle": [
+    0.0,
+    -4.05
+   ]
+  }
+ ],
+ "obstacle": {
+  "radius": 0.25,
+  "speed": 0.4,
+  "path": [
+   [
+    0.0,
+    -5.3
+   ],
+   [
+    0.0,
+    -3.2
+   ]
+  ]
+ },
+ "footprint_half_extents": [
+  0.29,
+  0.23
+ ]
+}

@@ -1,0 +1,8 @@
+# ROS 2 colcon build products
+warehouse_ws/build/
+warehouse_ws/install/
+warehouse_ws/log/
+
+# Python build products
+__pycache__/
+*.py[cod]

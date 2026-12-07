@@ -1,0 +1,8 @@
+# Submit a task to the fleet manager. An empty robot_id asks the manager to
+# select the robot; a non-empty robot_id requests that robot explicitly.
+warehouse_interfaces/Task task
+string robot_id
+---
+bool accepted
+string assigned_robot_id
+string message

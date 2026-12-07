@@ -1,0 +1,1 @@
+rl/headon: FAIL_TASK  tasks 0/1  contacts {'robot_caused': 0, 'obstacle_hit': 0, 'robot_robot': 0}  min gap 7.083

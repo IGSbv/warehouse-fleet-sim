@@ -1,0 +1,1 @@
+rl/fleet: FAIL_COLLISION  tasks 0/5  contacts {'robot_caused': 1, 'obstacle_hit': 55, 'robot_robot': 9}  min gap -0.039

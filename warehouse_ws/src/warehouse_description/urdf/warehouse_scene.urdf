@@ -1,0 +1,3690 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="warehouse_scene">
+  <link name="world" />
+  <link name="Floor">
+    <visual>
+      <geometry>
+        <box size="14 12 0.1" />
+      </geometry>
+      <material name="Floor_material">
+        <color rgba="0.39 0.43 0.47 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Floor_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Floor" />
+    <origin xyz="0 0 -0.05" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Collision">
+    <collision>
+      <geometry>
+        <box size="10.5 0.55 2" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Rack_1_Collision_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Collision" />
+    <origin xyz="0 -2.7 1" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_0_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_0_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_0_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_0_m0p24" />
+    <origin xyz="-5.2 -2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_0_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_0_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_0_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_0_0p24" />
+    <origin xyz="-5.2 -2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_1_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_1_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_1_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_1_m0p24" />
+    <origin xyz="-3.71429 -2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_1_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_1_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_1_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_1_0p24" />
+    <origin xyz="-3.71429 -2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_2_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_2_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_2_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_2_m0p24" />
+    <origin xyz="-2.22857 -2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_2_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_2_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_2_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_2_0p24" />
+    <origin xyz="-2.22857 -2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_3_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_3_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_3_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_3_m0p24" />
+    <origin xyz="-0.742857 -2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_3_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_3_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_3_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_3_0p24" />
+    <origin xyz="-0.742857 -2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_4_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_4_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_4_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_4_m0p24" />
+    <origin xyz="0.742857 -2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_4_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_4_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_4_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_4_0p24" />
+    <origin xyz="0.742857 -2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_5_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_5_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_5_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_5_m0p24" />
+    <origin xyz="2.22857 -2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_5_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_5_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_5_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_5_0p24" />
+    <origin xyz="2.22857 -2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_6_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_6_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_6_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_6_m0p24" />
+    <origin xyz="3.71429 -2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_6_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_6_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_6_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_6_0p24" />
+    <origin xyz="3.71429 -2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_7_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_7_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_7_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_7_m0p24" />
+    <origin xyz="5.2 -2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Post_7_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_1_Post_7_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Post_7_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Post_7_0p24" />
+    <origin xyz="5.2 -2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Deck_0">
+    <visual>
+      <geometry>
+        <box size="10.45 0.54 0.07" />
+      </geometry>
+      <material name="Rack_1_Deck_0_material">
+        <color rgba="0.96 0.39 0.08 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Deck_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Deck_0" />
+    <origin xyz="0 -2.7 0.18" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_0_0">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_0_0_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_0_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_0_0" />
+    <origin xyz="-4.46 -2.7 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_0_1">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_0_1_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_0_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_0_1" />
+    <origin xyz="-2.97429 -2.7 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_0_2">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_0_2_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_0_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_0_2" />
+    <origin xyz="-1.48857 -2.7 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_0_3">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_0_3_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_0_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_0_3" />
+    <origin xyz="-0.00285714 -2.7 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_0_4">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_0_4_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_0_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_0_4" />
+    <origin xyz="1.48286 -2.7 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_0_5">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_0_5_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_0_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_0_5" />
+    <origin xyz="2.96857 -2.7 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_0_6">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_0_6_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_0_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_0_6" />
+    <origin xyz="4.45429 -2.7 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Deck_1">
+    <visual>
+      <geometry>
+        <box size="10.45 0.54 0.07" />
+      </geometry>
+      <material name="Rack_1_Deck_1_material">
+        <color rgba="0.96 0.39 0.08 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Deck_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Deck_1" />
+    <origin xyz="0 -2.7 0.95" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_1_0">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_1_0_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_1_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_1_0" />
+    <origin xyz="-4.46 -2.7 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_1_1">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_1_1_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_1_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_1_1" />
+    <origin xyz="-2.97429 -2.7 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_1_2">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_1_2_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_1_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_1_2" />
+    <origin xyz="-1.48857 -2.7 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_1_3">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_1_3_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_1_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_1_3" />
+    <origin xyz="-0.00285714 -2.7 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_1_4">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_1_4_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_1_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_1_4" />
+    <origin xyz="1.48286 -2.7 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_1_5">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_1_5_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_1_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_1_5" />
+    <origin xyz="2.96857 -2.7 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_1_6">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_1_6_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_1_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_1_6" />
+    <origin xyz="4.45429 -2.7 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Deck_2">
+    <visual>
+      <geometry>
+        <box size="10.45 0.54 0.07" />
+      </geometry>
+      <material name="Rack_1_Deck_2_material">
+        <color rgba="0.96 0.39 0.08 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Deck_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Deck_2" />
+    <origin xyz="0 -2.7 1.72" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_2_0">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_2_0_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_2_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_2_0" />
+    <origin xyz="-4.46 -2.7 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_2_1">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_2_1_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_2_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_2_1" />
+    <origin xyz="-2.97429 -2.7 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_2_2">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_2_2_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_2_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_2_2" />
+    <origin xyz="-1.48857 -2.7 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_2_3">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_2_3_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_2_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_2_3" />
+    <origin xyz="-0.00285714 -2.7 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_2_4">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_2_4_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_2_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_2_4" />
+    <origin xyz="1.48286 -2.7 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_2_5">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_2_5_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_2_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_2_5" />
+    <origin xyz="2.96857 -2.7 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_1_Parcel_2_6">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_1_Parcel_2_6_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_1_Parcel_2_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_1_Parcel_2_6" />
+    <origin xyz="4.45429 -2.7 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Collision">
+    <collision>
+      <geometry>
+        <box size="10.5 0.55 2" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Rack_2_Collision_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Collision" />
+    <origin xyz="0 0 1" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_0_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_0_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_0_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_0_m0p24" />
+    <origin xyz="-5.2 -0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_0_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_0_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_0_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_0_0p24" />
+    <origin xyz="-5.2 0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_1_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_1_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_1_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_1_m0p24" />
+    <origin xyz="-3.71429 -0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_1_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_1_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_1_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_1_0p24" />
+    <origin xyz="-3.71429 0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_2_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_2_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_2_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_2_m0p24" />
+    <origin xyz="-2.22857 -0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_2_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_2_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_2_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_2_0p24" />
+    <origin xyz="-2.22857 0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_3_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_3_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_3_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_3_m0p24" />
+    <origin xyz="-0.742857 -0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_3_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_3_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_3_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_3_0p24" />
+    <origin xyz="-0.742857 0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_4_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_4_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_4_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_4_m0p24" />
+    <origin xyz="0.742857 -0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_4_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_4_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_4_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_4_0p24" />
+    <origin xyz="0.742857 0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_5_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_5_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_5_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_5_m0p24" />
+    <origin xyz="2.22857 -0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_5_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_5_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_5_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_5_0p24" />
+    <origin xyz="2.22857 0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_6_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_6_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_6_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_6_m0p24" />
+    <origin xyz="3.71429 -0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_6_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_6_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_6_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_6_0p24" />
+    <origin xyz="3.71429 0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_7_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_7_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_7_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_7_m0p24" />
+    <origin xyz="5.2 -0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Post_7_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_2_Post_7_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Post_7_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Post_7_0p24" />
+    <origin xyz="5.2 0.24 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Deck_0">
+    <visual>
+      <geometry>
+        <box size="10.45 0.54 0.07" />
+      </geometry>
+      <material name="Rack_2_Deck_0_material">
+        <color rgba="0.96 0.39 0.08 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Deck_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Deck_0" />
+    <origin xyz="0 0 0.18" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_0_0">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_0_0_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_0_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_0_0" />
+    <origin xyz="-4.46 0 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_0_1">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_0_1_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_0_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_0_1" />
+    <origin xyz="-2.97429 0 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_0_2">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_0_2_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_0_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_0_2" />
+    <origin xyz="-1.48857 0 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_0_3">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_0_3_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_0_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_0_3" />
+    <origin xyz="-0.00285714 0 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_0_4">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_0_4_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_0_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_0_4" />
+    <origin xyz="1.48286 0 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_0_5">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_0_5_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_0_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_0_5" />
+    <origin xyz="2.96857 0 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_0_6">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_0_6_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_0_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_0_6" />
+    <origin xyz="4.45429 0 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Deck_1">
+    <visual>
+      <geometry>
+        <box size="10.45 0.54 0.07" />
+      </geometry>
+      <material name="Rack_2_Deck_1_material">
+        <color rgba="0.96 0.39 0.08 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Deck_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Deck_1" />
+    <origin xyz="0 0 0.95" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_1_0">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_1_0_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_1_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_1_0" />
+    <origin xyz="-4.46 0 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_1_1">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_1_1_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_1_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_1_1" />
+    <origin xyz="-2.97429 0 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_1_2">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_1_2_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_1_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_1_2" />
+    <origin xyz="-1.48857 0 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_1_3">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_1_3_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_1_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_1_3" />
+    <origin xyz="-0.00285714 0 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_1_4">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_1_4_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_1_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_1_4" />
+    <origin xyz="1.48286 0 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_1_5">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_1_5_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_1_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_1_5" />
+    <origin xyz="2.96857 0 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_1_6">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_1_6_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_1_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_1_6" />
+    <origin xyz="4.45429 0 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Deck_2">
+    <visual>
+      <geometry>
+        <box size="10.45 0.54 0.07" />
+      </geometry>
+      <material name="Rack_2_Deck_2_material">
+        <color rgba="0.96 0.39 0.08 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Deck_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Deck_2" />
+    <origin xyz="0 0 1.72" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_2_0">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_2_0_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_2_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_2_0" />
+    <origin xyz="-4.46 0 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_2_1">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_2_1_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_2_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_2_1" />
+    <origin xyz="-2.97429 0 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_2_2">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_2_2_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_2_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_2_2" />
+    <origin xyz="-1.48857 0 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_2_3">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_2_3_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_2_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_2_3" />
+    <origin xyz="-0.00285714 0 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_2_4">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_2_4_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_2_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_2_4" />
+    <origin xyz="1.48286 0 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_2_5">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_2_5_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_2_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_2_5" />
+    <origin xyz="2.96857 0 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_2_Parcel_2_6">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_2_Parcel_2_6_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_2_Parcel_2_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_2_Parcel_2_6" />
+    <origin xyz="4.45429 0 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Collision">
+    <collision>
+      <geometry>
+        <box size="10.5 0.55 2" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Rack_3_Collision_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Collision" />
+    <origin xyz="0 2.7 1" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_0_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_0_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_0_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_0_m0p24" />
+    <origin xyz="-5.2 2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_0_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_0_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_0_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_0_0p24" />
+    <origin xyz="-5.2 2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_1_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_1_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_1_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_1_m0p24" />
+    <origin xyz="-3.71429 2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_1_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_1_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_1_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_1_0p24" />
+    <origin xyz="-3.71429 2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_2_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_2_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_2_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_2_m0p24" />
+    <origin xyz="-2.22857 2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_2_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_2_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_2_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_2_0p24" />
+    <origin xyz="-2.22857 2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_3_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_3_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_3_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_3_m0p24" />
+    <origin xyz="-0.742857 2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_3_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_3_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_3_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_3_0p24" />
+    <origin xyz="-0.742857 2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_4_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_4_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_4_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_4_m0p24" />
+    <origin xyz="0.742857 2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_4_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_4_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_4_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_4_0p24" />
+    <origin xyz="0.742857 2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_5_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_5_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_5_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_5_m0p24" />
+    <origin xyz="2.22857 2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_5_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_5_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_5_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_5_0p24" />
+    <origin xyz="2.22857 2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_6_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_6_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_6_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_6_m0p24" />
+    <origin xyz="3.71429 2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_6_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_6_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_6_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_6_0p24" />
+    <origin xyz="3.71429 2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_7_m0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_7_m0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_7_m0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_7_m0p24" />
+    <origin xyz="5.2 2.46 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Post_7_0p24">
+    <visual>
+      <geometry>
+        <box size="0.065 0.065 2.05" />
+      </geometry>
+      <material name="Rack_3_Post_7_0p24_material">
+        <color rgba="0.09 0.16 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Post_7_0p24_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Post_7_0p24" />
+    <origin xyz="5.2 2.94 1.025" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Deck_0">
+    <visual>
+      <geometry>
+        <box size="10.45 0.54 0.07" />
+      </geometry>
+      <material name="Rack_3_Deck_0_material">
+        <color rgba="0.96 0.39 0.08 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Deck_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Deck_0" />
+    <origin xyz="0 2.7 0.18" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_0_0">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_0_0_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_0_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_0_0" />
+    <origin xyz="-4.46 2.7 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_0_1">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_0_1_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_0_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_0_1" />
+    <origin xyz="-2.97429 2.7 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_0_2">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_0_2_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_0_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_0_2" />
+    <origin xyz="-1.48857 2.7 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_0_3">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_0_3_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_0_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_0_3" />
+    <origin xyz="-0.00285714 2.7 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_0_4">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_0_4_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_0_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_0_4" />
+    <origin xyz="1.48286 2.7 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_0_5">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_0_5_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_0_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_0_5" />
+    <origin xyz="2.96857 2.7 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_0_6">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_0_6_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_0_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_0_6" />
+    <origin xyz="4.45429 2.7 0.455" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Deck_1">
+    <visual>
+      <geometry>
+        <box size="10.45 0.54 0.07" />
+      </geometry>
+      <material name="Rack_3_Deck_1_material">
+        <color rgba="0.96 0.39 0.08 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Deck_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Deck_1" />
+    <origin xyz="0 2.7 0.95" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_1_0">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_1_0_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_1_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_1_0" />
+    <origin xyz="-4.46 2.7 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_1_1">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_1_1_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_1_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_1_1" />
+    <origin xyz="-2.97429 2.7 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_1_2">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_1_2_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_1_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_1_2" />
+    <origin xyz="-1.48857 2.7 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_1_3">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_1_3_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_1_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_1_3" />
+    <origin xyz="-0.00285714 2.7 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_1_4">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_1_4_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_1_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_1_4" />
+    <origin xyz="1.48286 2.7 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_1_5">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_1_5_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_1_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_1_5" />
+    <origin xyz="2.96857 2.7 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_1_6">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_1_6_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_1_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_1_6" />
+    <origin xyz="4.45429 2.7 1.225" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Deck_2">
+    <visual>
+      <geometry>
+        <box size="10.45 0.54 0.07" />
+      </geometry>
+      <material name="Rack_3_Deck_2_material">
+        <color rgba="0.96 0.39 0.08 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Deck_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Deck_2" />
+    <origin xyz="0 2.7 1.72" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_2_0">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_2_0_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_2_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_2_0" />
+    <origin xyz="-4.46 2.7 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_2_1">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_2_1_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_2_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_2_1" />
+    <origin xyz="-2.97429 2.7 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_2_2">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_2_2_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_2_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_2_2" />
+    <origin xyz="-1.48857 2.7 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_2_3">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_2_3_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_2_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_2_3" />
+    <origin xyz="-0.00285714 2.7 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_2_4">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_2_4_material">
+        <color rgba="0.62 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_2_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_2_4" />
+    <origin xyz="1.48286 2.7 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_2_5">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_2_5_material">
+        <color rgba="0.66 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_2_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_2_5" />
+    <origin xyz="2.96857 2.7 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="Rack_3_Parcel_2_6">
+    <visual>
+      <geometry>
+        <box size="0.88 0.46 0.48" />
+      </geometry>
+      <material name="Rack_3_Parcel_2_6_material">
+        <color rgba="0.58 0.43 0.27 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Rack_3_Parcel_2_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Rack_3_Parcel_2_6" />
+    <origin xyz="4.45429 2.7 1.995" rpy="0 0 0" />
+  </joint>
+  <link name="EndWall_m1">
+    <visual>
+      <geometry>
+        <box size="0.16 12 2.4" />
+      </geometry>
+      <material name="EndWall_m1_material">
+        <color rgba="0.67 0.71 0.73 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="0.16 12 2.4" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="EndWall_m1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="EndWall_m1" />
+    <origin xyz="-7 0 1.2" rpy="0 0 0" />
+  </joint>
+  <link name="SideWall_m1">
+    <visual>
+      <geometry>
+        <box size="14 0.16 2.4" />
+      </geometry>
+      <material name="SideWall_m1_material">
+        <color rgba="0.67 0.71 0.73 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="14 0.16 2.4" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="SideWall_m1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="SideWall_m1" />
+    <origin xyz="0 -6 1.2" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_m1_0">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_m1_0_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_m1_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_m1_0" />
+    <origin xyz="-5 -4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_0_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_0_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_0_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_0_m0p38" />
+    <origin xyz="-5.38 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_0_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_0_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_0_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_0_0p38" />
+    <origin xyz="-4.62 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_m1_1">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_m1_1_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_m1_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_m1_1" />
+    <origin xyz="-4 -4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_1_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_1_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_1_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_1_m0p38" />
+    <origin xyz="-4.38 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_1_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_1_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_1_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_1_0p38" />
+    <origin xyz="-3.62 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_m1_2">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_m1_2_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_m1_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_m1_2" />
+    <origin xyz="-3 -4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_2_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_2_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_2_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_2_m0p38" />
+    <origin xyz="-3.38 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_2_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_2_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_2_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_2_0p38" />
+    <origin xyz="-2.62 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_m1_3">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_m1_3_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_m1_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_m1_3" />
+    <origin xyz="-2 -4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_3_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_3_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_3_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_3_m0p38" />
+    <origin xyz="-2.38 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_3_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_3_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_3_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_3_0p38" />
+    <origin xyz="-1.62 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_m1_4">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_m1_4_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_m1_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_m1_4" />
+    <origin xyz="-1 -4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_4_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_4_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_4_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_4_m0p38" />
+    <origin xyz="-1.38 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_4_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_4_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_4_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_4_0p38" />
+    <origin xyz="-0.62 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_m1_5">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_m1_5_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_m1_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_m1_5" />
+    <origin xyz="0 -4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_5_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_5_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_5_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_5_m0p38" />
+    <origin xyz="-0.38 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_5_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_5_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_5_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_5_0p38" />
+    <origin xyz="0.38 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_m1_6">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_m1_6_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_m1_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_m1_6" />
+    <origin xyz="1 -4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_6_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_6_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_6_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_6_m0p38" />
+    <origin xyz="0.62 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_6_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_6_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_6_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_6_0p38" />
+    <origin xyz="1.38 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_m1_7">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_m1_7_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_m1_7_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_m1_7" />
+    <origin xyz="2 -4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_7_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_7_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_7_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_7_m0p38" />
+    <origin xyz="1.62 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_7_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_7_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_7_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_7_0p38" />
+    <origin xyz="2.38 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_m1_8">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_m1_8_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_m1_8_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_m1_8" />
+    <origin xyz="3 -4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_8_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_8_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_8_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_8_m0p38" />
+    <origin xyz="2.62 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_8_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_8_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_8_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_8_0p38" />
+    <origin xyz="3.38 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_m1_9">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_m1_9_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_m1_9_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_m1_9" />
+    <origin xyz="4 -4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_9_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_9_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_9_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_9_m0p38" />
+    <origin xyz="3.62 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_m1_9_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_m1_9_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_m1_9_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_m1_9_0p38" />
+    <origin xyz="4.38 -4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m1p35_0">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m1p35_0_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m1p35_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m1p35_0" />
+    <origin xyz="-5.4 -1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m1p35_1">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m1p35_1_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m1p35_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m1p35_1" />
+    <origin xyz="-4.5 -1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m1p35_2">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m1p35_2_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m1p35_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m1p35_2" />
+    <origin xyz="-3.6 -1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m1p35_3">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m1p35_3_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m1p35_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m1p35_3" />
+    <origin xyz="-2.7 -1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m1p35_4">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m1p35_4_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m1p35_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m1p35_4" />
+    <origin xyz="-1.8 -1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m1p35_5">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m1p35_5_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m1p35_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m1p35_5" />
+    <origin xyz="-0.9 -1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m1p35_6">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m1p35_6_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m1p35_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m1p35_6" />
+    <origin xyz="0 -1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m1p35_7">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m1p35_7_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m1p35_7_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m1p35_7" />
+    <origin xyz="0.9 -1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m1p35_8">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m1p35_8_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m1p35_8_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m1p35_8" />
+    <origin xyz="1.8 -1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m1p35_9">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m1p35_9_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m1p35_9_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m1p35_9" />
+    <origin xyz="2.7 -1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m1p35_10">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m1p35_10_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m1p35_10_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m1p35_10" />
+    <origin xyz="3.6 -1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m1p35_11">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m1p35_11_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m1p35_11_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m1p35_11" />
+    <origin xyz="4.5 -1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m1p35_12">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m1p35_12_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m1p35_12_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m1p35_12" />
+    <origin xyz="5.4 -1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m3p65_0">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m3p65_0_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m3p65_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m3p65_0" />
+    <origin xyz="-5.4 -3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m3p65_1">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m3p65_1_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m3p65_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m3p65_1" />
+    <origin xyz="-4.5 -3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m3p65_2">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m3p65_2_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m3p65_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m3p65_2" />
+    <origin xyz="-3.6 -3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m3p65_3">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m3p65_3_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m3p65_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m3p65_3" />
+    <origin xyz="-2.7 -3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m3p65_4">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m3p65_4_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m3p65_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m3p65_4" />
+    <origin xyz="-1.8 -3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m3p65_5">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m3p65_5_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m3p65_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m3p65_5" />
+    <origin xyz="-0.9 -3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m3p65_6">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m3p65_6_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m3p65_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m3p65_6" />
+    <origin xyz="0 -3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m3p65_7">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m3p65_7_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m3p65_7_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m3p65_7" />
+    <origin xyz="0.9 -3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m3p65_8">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m3p65_8_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m3p65_8_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m3p65_8" />
+    <origin xyz="1.8 -3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m3p65_9">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m3p65_9_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m3p65_9_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m3p65_9" />
+    <origin xyz="2.7 -3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m3p65_10">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m3p65_10_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m3p65_10_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m3p65_10" />
+    <origin xyz="3.6 -3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m3p65_11">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m3p65_11_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m3p65_11_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m3p65_11" />
+    <origin xyz="4.5 -3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_m3p65_12">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_m3p65_12_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_m3p65_12_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_m3p65_12" />
+    <origin xyz="5.4 -3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="EndWall_1">
+    <visual>
+      <geometry>
+        <box size="0.16 12 2.4" />
+      </geometry>
+      <material name="EndWall_1_material">
+        <color rgba="0.67 0.71 0.73 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="0.16 12 2.4" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="EndWall_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="EndWall_1" />
+    <origin xyz="7 0 1.2" rpy="0 0 0" />
+  </joint>
+  <link name="SideWall_1">
+    <visual>
+      <geometry>
+        <box size="14 0.16 2.4" />
+      </geometry>
+      <material name="SideWall_1_material">
+        <color rgba="0.67 0.71 0.73 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="14 0.16 2.4" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="SideWall_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="SideWall_1" />
+    <origin xyz="0 6 1.2" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_1_0">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_1_0_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_1_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_1_0" />
+    <origin xyz="-5 4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_0_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_0_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_0_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_0_m0p38" />
+    <origin xyz="-5.38 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_0_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_0_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_0_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_0_0p38" />
+    <origin xyz="-4.62 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_1_1">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_1_1_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_1_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_1_1" />
+    <origin xyz="-4 4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_1_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_1_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_1_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_1_m0p38" />
+    <origin xyz="-4.38 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_1_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_1_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_1_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_1_0p38" />
+    <origin xyz="-3.62 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_1_2">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_1_2_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_1_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_1_2" />
+    <origin xyz="-3 4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_2_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_2_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_2_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_2_m0p38" />
+    <origin xyz="-3.38 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_2_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_2_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_2_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_2_0p38" />
+    <origin xyz="-2.62 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_1_3">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_1_3_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_1_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_1_3" />
+    <origin xyz="-2 4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_3_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_3_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_3_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_3_m0p38" />
+    <origin xyz="-2.38 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_3_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_3_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_3_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_3_0p38" />
+    <origin xyz="-1.62 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_1_4">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_1_4_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_1_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_1_4" />
+    <origin xyz="-1 4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_4_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_4_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_4_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_4_m0p38" />
+    <origin xyz="-1.38 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_4_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_4_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_4_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_4_0p38" />
+    <origin xyz="-0.62 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_1_5">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_1_5_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_1_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_1_5" />
+    <origin xyz="0 4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_5_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_5_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_5_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_5_m0p38" />
+    <origin xyz="-0.38 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_5_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_5_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_5_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_5_0p38" />
+    <origin xyz="0.38 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_1_6">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_1_6_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_1_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_1_6" />
+    <origin xyz="1 4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_6_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_6_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_6_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_6_m0p38" />
+    <origin xyz="0.62 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_6_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_6_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_6_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_6_0p38" />
+    <origin xyz="1.38 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_1_7">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_1_7_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_1_7_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_1_7" />
+    <origin xyz="2 4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_7_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_7_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_7_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_7_m0p38" />
+    <origin xyz="1.62 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_7_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_7_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_7_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_7_0p38" />
+    <origin xyz="2.38 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_1_8">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_1_8_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_1_8_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_1_8" />
+    <origin xyz="3 4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_8_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_8_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_8_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_8_m0p38" />
+    <origin xyz="2.62 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_8_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_8_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_8_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_8_0p38" />
+    <origin xyz="3.38 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Bay_1_9">
+    <visual>
+      <geometry>
+        <box size="0.76 0.76 0.004" />
+      </geometry>
+      <material name="Bay_1_9_material">
+        <color rgba="0.08 0.26 0.4 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Bay_1_9_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Bay_1_9" />
+    <origin xyz="4 4.5 0.003" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_9_m0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_9_m0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_9_m0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_9_m0p38" />
+    <origin xyz="3.62 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="BayLine_1_9_0p38">
+    <visual>
+      <geometry>
+        <box size="0.025 0.78 0.005" />
+      </geometry>
+      <material name="BayLine_1_9_0p38_material">
+        <color rgba="0.85 0.91 0.94 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="BayLine_1_9_0p38_fixed" type="fixed">
+    <parent link="world" />
+    <child link="BayLine_1_9_0p38" />
+    <origin xyz="4.38 4.5 0.005" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_1p35_0">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_1p35_0_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_1p35_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_1p35_0" />
+    <origin xyz="-5.4 1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_1p35_1">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_1p35_1_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_1p35_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_1p35_1" />
+    <origin xyz="-4.5 1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_1p35_2">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_1p35_2_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_1p35_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_1p35_2" />
+    <origin xyz="-3.6 1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_1p35_3">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_1p35_3_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_1p35_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_1p35_3" />
+    <origin xyz="-2.7 1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_1p35_4">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_1p35_4_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_1p35_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_1p35_4" />
+    <origin xyz="-1.8 1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_1p35_5">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_1p35_5_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_1p35_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_1p35_5" />
+    <origin xyz="-0.9 1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_1p35_6">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_1p35_6_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_1p35_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_1p35_6" />
+    <origin xyz="0 1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_1p35_7">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_1p35_7_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_1p35_7_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_1p35_7" />
+    <origin xyz="0.9 1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_1p35_8">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_1p35_8_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_1p35_8_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_1p35_8" />
+    <origin xyz="1.8 1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_1p35_9">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_1p35_9_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_1p35_9_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_1p35_9" />
+    <origin xyz="2.7 1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_1p35_10">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_1p35_10_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_1p35_10_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_1p35_10" />
+    <origin xyz="3.6 1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_1p35_11">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_1p35_11_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_1p35_11_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_1p35_11" />
+    <origin xyz="4.5 1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_1p35_12">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_1p35_12_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_1p35_12_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_1p35_12" />
+    <origin xyz="5.4 1.35 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_3p65_0">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_3p65_0_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_3p65_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_3p65_0" />
+    <origin xyz="-5.4 3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_3p65_1">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_3p65_1_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_3p65_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_3p65_1" />
+    <origin xyz="-4.5 3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_3p65_2">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_3p65_2_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_3p65_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_3p65_2" />
+    <origin xyz="-3.6 3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_3p65_3">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_3p65_3_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_3p65_3_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_3p65_3" />
+    <origin xyz="-2.7 3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_3p65_4">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_3p65_4_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_3p65_4_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_3p65_4" />
+    <origin xyz="-1.8 3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_3p65_5">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_3p65_5_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_3p65_5_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_3p65_5" />
+    <origin xyz="-0.9 3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_3p65_6">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_3p65_6_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_3p65_6_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_3p65_6" />
+    <origin xyz="0 3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_3p65_7">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_3p65_7_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_3p65_7_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_3p65_7" />
+    <origin xyz="0.9 3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_3p65_8">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_3p65_8_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_3p65_8_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_3p65_8" />
+    <origin xyz="1.8 3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_3p65_9">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_3p65_9_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_3p65_9_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_3p65_9" />
+    <origin xyz="2.7 3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_3p65_10">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_3p65_10_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_3p65_10_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_3p65_10" />
+    <origin xyz="3.6 3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_3p65_11">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_3p65_11_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_3p65_11_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_3p65_11" />
+    <origin xyz="4.5 3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Lane_3p65_12">
+    <visual>
+      <geometry>
+        <box size="0.42 0.028 0.004" />
+      </geometry>
+      <material name="Lane_3p65_12_material">
+        <color rgba="0.89 0.75 0.22 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Lane_3p65_12_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Lane_3p65_12" />
+    <origin xyz="5.4 3.65 0.004" rpy="0 0 0" />
+  </joint>
+  <link name="Charging_0">
+    <visual>
+      <geometry>
+        <box size="0.82 0.82 0.005" />
+      </geometry>
+      <material name="Charging_0_material">
+        <color rgba="0.08 0.58 0.42 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Charging_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Charging_0" />
+    <origin xyz="-5.5 -3.5 0.006" rpy="0 0 0" />
+  </joint>
+  <link name="Charging_1">
+    <visual>
+      <geometry>
+        <box size="0.82 0.82 0.005" />
+      </geometry>
+      <material name="Charging_1_material">
+        <color rgba="0.08 0.58 0.42 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Charging_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Charging_1" />
+    <origin xyz="-5.5 -4.5 0.006" rpy="0 0 0" />
+  </joint>
+  <link name="Charging_2">
+    <visual>
+      <geometry>
+        <box size="0.82 0.82 0.005" />
+      </geometry>
+      <material name="Charging_2_material">
+        <color rgba="0.08 0.58 0.42 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Charging_2_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Charging_2" />
+    <origin xyz="-5.5 4.5 0.006" rpy="0 0 0" />
+  </joint>
+  <link name="Dispatch_0">
+    <visual>
+      <geometry>
+        <box size="0.75 1 0.005" />
+      </geometry>
+      <material name="Dispatch_0_material">
+        <color rgba="0.98 0.64 0.1 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Dispatch_0_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Dispatch_0" />
+    <origin xyz="-5.7 0 0.006" rpy="0 0 0" />
+  </joint>
+  <link name="Dispatch_1">
+    <visual>
+      <geometry>
+        <box size="0.75 1 0.005" />
+      </geometry>
+      <material name="Dispatch_1_material">
+        <color rgba="0.98 0.64 0.1 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="Dispatch_1_fixed" type="fixed">
+    <parent link="world" />
+    <child link="Dispatch_1" />
+    <origin xyz="5.7 0 0.006" rpy="0 0 0" />
+  </joint>
+</robot>

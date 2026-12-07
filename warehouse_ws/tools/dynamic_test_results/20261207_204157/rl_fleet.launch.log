@@ -1,0 +1,1093 @@
+[INFO] [launch]: All log files can be found below /home/sbv/.ros/log/2026-12-07-21-12-16-523509-DESKTOP-0BJ96AD-2925
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: Spawning 5 isolated warehouse robots.
+[INFO] [gzserver-1]: process started with pid [2976]
+[INFO] [robot_state_publisher-2]: process started with pid [2978]
+[INFO] [spawn_entity.py-3]: process started with pid [2980]
+[INFO] [robot_state_publisher-4]: process started with pid [2982]
+[INFO] [spawn_entity.py-5]: process started with pid [2984]
+[INFO] [robot_state_publisher-6]: process started with pid [2986]
+[INFO] [spawn_entity.py-7]: process started with pid [2988]
+[INFO] [robot_state_publisher-8]: process started with pid [2990]
+[INFO] [spawn_entity.py-9]: process started with pid [2992]
+[INFO] [robot_state_publisher-10]: process started with pid [2994]
+[INFO] [spawn_entity.py-11]: process started with pid [2996]
+[INFO] [fleet_manager-12]: process started with pid [2998]
+[INFO] [status_simulator-13]: process started with pid [3000]
+[INFO] [status_simulator-14]: process started with pid [3002]
+[INFO] [status_simulator-15]: process started with pid [3004]
+[INFO] [status_simulator-16]: process started with pid [3006]
+[INFO] [status_simulator-17]: process started with pid [3008]
+[INFO] [warehouse_map_server-18]: process started with pid [3014]
+[INFO] [traffic_coordinator-19]: process started with pid [3020]
+[INFO] [onnx_policy_node-20]: process started with pid [3024]
+[INFO] [onnx_policy_node-21]: process started with pid [3026]
+[INFO] [onnx_policy_node-22]: process started with pid [3028]
+[INFO] [onnx_policy_node-23]: process started with pid [3030]
+[INFO] [onnx_policy_node-24]: process started with pid [3032]
+[robot_state_publisher-2] [INFO] [1796658155.418908730] [robot_1.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-2] [INFO] [1796658155.419051806] [robot_1.robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1796658155.419064990] [robot_1.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-2] [INFO] [1796658155.419073877] [robot_1.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-2] [INFO] [1796658155.419082984] [robot_1.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-2] [INFO] [1796658155.419090538] [robot_1.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-2] [INFO] [1796658155.419098082] [robot_1.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-4] [INFO] [1796658155.451079456] [robot_2.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-4] [INFO] [1796658155.451237960] [robot_2.robot_state_publisher]: got segment base_link
+[robot_state_publisher-4] [INFO] [1796658155.451251716] [robot_2.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-4] [INFO] [1796658155.451260813] [robot_2.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-4] [INFO] [1796658155.451269008] [robot_2.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-4] [INFO] [1796658155.451277444] [robot_2.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-4] [INFO] [1796658155.451285158] [robot_2.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-6] [INFO] [1796658155.484876414] [robot_3.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-8] [INFO] [1796658155.484890761] [robot_4.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-8] [INFO] [1796658155.485032164] [robot_4.robot_state_publisher]: got segment base_link
+[robot_state_publisher-8] [INFO] [1796658155.485045579] [robot_4.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-6] [INFO] [1796658155.485032905] [robot_3.robot_state_publisher]: got segment base_link
+[robot_state_publisher-6] [INFO] [1796658155.485046601] [robot_3.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-6] [INFO] [1796658155.485055668] [robot_3.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-6] [INFO] [1796658155.485063663] [robot_3.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-6] [INFO] [1796658155.485071537] [robot_3.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-6] [INFO] [1796658155.485079011] [robot_3.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-8] [INFO] [1796658155.485054907] [robot_4.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-8] [INFO] [1796658155.485063222] [robot_4.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-8] [INFO] [1796658155.485071397] [robot_4.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-8] [INFO] [1796658155.485079482] [robot_4.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-10] [INFO] [1796658155.505880611] [robot_5.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-10] [INFO] [1796658155.506026272] [robot_5.robot_state_publisher]: got segment base_link
+[robot_state_publisher-10] [INFO] [1796658155.506039787] [robot_5.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-10] [INFO] [1796658155.506048874] [robot_5.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-10] [INFO] [1796658155.506056778] [robot_5.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-10] [INFO] [1796658155.506064372] [robot_5.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-10] [INFO] [1796658155.506071856] [robot_5.robot_state_publisher]: got segment right_wheel_link
+[gzserver-1] Gazebo multi-robot simulator, version 11.10.2
+[gzserver-1] Copyright (C) 2012 Open Source Robotics Foundation.
+[gzserver-1] Released under the Apache 2 License.
+[gzserver-1] http://gazebosim.org
+[gzserver-1] 
+[gzserver-1] [1;33m[Wrn] [gazebo_ros_init.cpp:178] [0m[1;33m
+[gzserver-1] #     # ####### ####### ###  #####  #######
+[gzserver-1] ##    # #     #    #     #  #     # #
+[gzserver-1] # #   # #     #    #     #  #       #
+[gzserver-1] #  #  # #     #    #     #  #       #####
+[gzserver-1] #   # # #     #    #     #  #       #
+[gzserver-1] #    ## #     #    #     #  #     # #
+[gzserver-1] #     # #######    #    ###  #####  #######
+[gzserver-1] 
+[gzserver-1] This version of Gazebo, now called Gazebo classic, reaches end-of-life
+[gzserver-1] in January 2025. Users are highly encouraged to migrate to the new Gazebo
+[gzserver-1] using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration?utm_source=gazebo_ros_pkgs&utm_medium=cli)
+[gzserver-1] 
+[gzserver-1] [0m[1;33m
+[spawn_entity.py-7] [INFO] [1796658159.116143213] [spawn_robot_3]: Spawn Entity started
+[spawn_entity.py-7] [INFO] [1796658159.116911000] [spawn_robot_3]: Loading entity published on topic /robot_3/robot_description
+[spawn_entity.py-7] [INFO] [1796658159.128666494] [spawn_robot_3]: Waiting for entity xml on /robot_3/robot_description
+[spawn_entity.py-7] [INFO] [1796658159.132334514] [spawn_robot_3]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-7] [INFO] [1796658159.133000352] [spawn_robot_3]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1796658159.195310807] [spawn_robot_1]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1796658159.196031937] [spawn_robot_1]: Loading entity published on topic /robot_1/robot_description
+[spawn_entity.py-11] [INFO] [1796658159.196462618] [spawn_robot_5]: Spawn Entity started
+[spawn_entity.py-9] [INFO] [1796658159.196909038] [spawn_robot_4]: Spawn Entity started
+[spawn_entity.py-9] [INFO] [1796658159.197635499] [spawn_robot_4]: Loading entity published on topic /robot_4/robot_description
+[spawn_entity.py-11] [INFO] [1796658159.197204998] [spawn_robot_5]: Loading entity published on topic /robot_5/robot_description
+[spawn_entity.py-3] [INFO] [1796658159.204569367] [spawn_robot_1]: Waiting for entity xml on /robot_1/robot_description
+[spawn_entity.py-11] [INFO] [1796658159.205113359] [spawn_robot_5]: Waiting for entity xml on /robot_5/robot_description
+[spawn_entity.py-9] [INFO] [1796658159.207171846] [spawn_robot_4]: Waiting for entity xml on /robot_4/robot_description
+[spawn_entity.py-11] [INFO] [1796658159.207581858] [spawn_robot_5]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-11] [INFO] [1796658159.208171003] [spawn_robot_5]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1796658159.208609047] [spawn_robot_1]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1796658159.209226996] [spawn_robot_1]: Waiting for service /spawn_entity
+[spawn_entity.py-9] [INFO] [1796658159.209796831] [spawn_robot_4]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-9] [INFO] [1796658159.210501251] [spawn_robot_4]: Waiting for service /spawn_entity
+[spawn_entity.py-5] [INFO] [1796658159.238854654] [spawn_robot_2]: Spawn Entity started
+[spawn_entity.py-5] [INFO] [1796658159.239691409] [spawn_robot_2]: Loading entity published on topic /robot_2/robot_description
+[spawn_entity.py-5] [INFO] [1796658159.248283122] [spawn_robot_2]: Waiting for entity xml on /robot_2/robot_description
+[spawn_entity.py-5] [INFO] [1796658159.250759486] [spawn_robot_2]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-5] [INFO] [1796658159.251387844] [spawn_robot_2]: Waiting for service /spawn_entity
+[spawn_entity.py-7] [INFO] [1796658160.416968302] [spawn_robot_3]: Calling service /spawn_entity
+[spawn_entity.py-11] [INFO] [1796658160.481310124] [spawn_robot_5]: Calling service /spawn_entity
+[spawn_entity.py-3] [INFO] [1796658160.481520636] [spawn_robot_1]: Calling service /spawn_entity
+[spawn_entity.py-9] [INFO] [1796658160.483799903] [spawn_robot_4]: Calling service /spawn_entity
+[spawn_entity.py-5] [INFO] [1796658160.536970006] [spawn_robot_2]: Calling service /spawn_entity
+[onnx_policy_node-20] [INFO] [1796658160.668837680] [robot_1.onnx_policy_node]: Loaded validated policy warehouse_policy.onnx with CPUExecutionProvider.
+[onnx_policy_node-23] [INFO] [1796658160.668879948] [robot_4.onnx_policy_node]: Loaded validated policy warehouse_policy.onnx with CPUExecutionProvider.
+[onnx_policy_node-21] [INFO] [1796658160.670371341] [robot_2.onnx_policy_node]: Loaded validated policy warehouse_policy.onnx with CPUExecutionProvider.
+[onnx_policy_node-20] [WARN] [1796658160.723389052] [robot_1.onnx_policy_node]: Motion inhibited: waiting for fresh odometry, LiDAR, and goal data.
+[onnx_policy_node-21] [WARN] [1796658160.723419479] [robot_2.onnx_policy_node]: Motion inhibited: waiting for fresh odometry, LiDAR, and goal data.
+[onnx_policy_node-23] [WARN] [1796658160.724404119] [robot_4.onnx_policy_node]: Motion inhibited: waiting for fresh odometry, LiDAR, and goal data.
+[spawn_entity.py-7] [INFO] [1796658160.861775935] [spawn_robot_3]: Spawn status: SpawnEntity: Successfully spawned entity [robot_3]
+[onnx_policy_node-22] [INFO] [1796658160.926232561] [robot_3.onnx_policy_node]: Loaded validated policy warehouse_policy.onnx with CPUExecutionProvider.
+[onnx_policy_node-22] [WARN] [1796658160.972387578] [robot_3.onnx_policy_node]: Motion inhibited: waiting for fresh odometry, LiDAR, and goal data.
+[gzserver-1] [0m[1;33m[0m[1;33m[0m[INFO] [1796658160.986893890] [robot_3.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796658160.987465873] [robot_3.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796658160.988863883] [robot_3.differential_drive]: Subscribed to [/robot_3/cmd_vel]
+[gzserver-1] [INFO] [1796658160.991938915] [robot_3.differential_drive]: Advertise odometry on [/robot_3/odom]
+[gzserver-1] [INFO] [1796658160.996978548] [robot_3.differential_drive]: Publishing odom transforms between [robot_3/odom] and [robot_3/base_footprint]
+[gzserver-1] [1;32m[Msg] [0m[1;32mWaiting for master.[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mConnected to gazebo master @ [0m[1;32mhttp://127.0.0.1:12033[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mPublicized address: [0m[1;32m10.255.255.254[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mLoading world file [[0m[1;32m/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_gazebo/share/warehouse_gazebo/worlds/warehouse.world[0m[1;32m][0m[1;32m
+[INFO] [spawn_entity.py-7]: process has finished cleanly [pid 2988]
+[onnx_policy_node-24] [INFO] [1796658161.185509548] [robot_5.onnx_policy_node]: Loaded validated policy warehouse_policy.onnx with CPUExecutionProvider.
+[onnx_policy_node-24] [WARN] [1796658161.227756987] [robot_5.onnx_policy_node]: Motion inhibited: waiting for fresh odometry, LiDAR, and goal data.
+[fleet_manager-12] [INFO] [1796658161.327054563] [fleet_manager]: Fleet manager ready for 5 robots; allocator=hungarian.
+[spawn_entity.py-11] [INFO] [1796658161.452139515] [spawn_robot_5]: Spawn status: SpawnEntity: Successfully spawned entity [robot_5]
+[gzserver-1] [INFO] [1796658161.458562646] [robot_5.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796658161.458898290] [robot_5.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796658161.459676317] [robot_5.differential_drive]: Subscribed to [/robot_5/cmd_vel]
+[gzserver-1] [INFO] [1796658161.461192565] [robot_5.differential_drive]: Advertise odometry on [/robot_5/odom]
+[gzserver-1] [INFO] [1796658161.465340497] [robot_5.differential_drive]: Publishing odom transforms between [robot_5/odom] and [robot_5/base_footprint]
+[INFO] [spawn_entity.py-11]: process has finished cleanly [pid 2996]
+[spawn_entity.py-3] [INFO] [1796658161.908520233] [spawn_robot_1]: Spawn status: SpawnEntity: Successfully spawned entity [robot_1]
+[gzserver-1] [INFO] [1796658162.015747570] [robot_1.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796658162.015835363] [robot_1.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796658162.016297562] [robot_1.differential_drive]: Subscribed to [/robot_1/cmd_vel]
+[gzserver-1] [INFO] [1796658162.017539912] [robot_1.differential_drive]: Advertise odometry on [/robot_1/odom]
+[gzserver-1] [INFO] [1796658162.021173445] [robot_1.differential_drive]: Publishing odom transforms between [robot_1/odom] and [robot_1/base_footprint]
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 2980]
+[spawn_entity.py-9] [INFO] [1796658162.453078132] [spawn_robot_4]: Spawn status: SpawnEntity: Successfully spawned entity [robot_4]
+[gzserver-1] [INFO] [1796658162.559304428] [robot_4.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796658162.559416957] [robot_4.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796658162.559909392] [robot_4.differential_drive]: Subscribed to [/robot_4/cmd_vel]
+[gzserver-1] [INFO] [1796658162.560412327] [robot_4.differential_drive]: Advertise odometry on [/robot_4/odom]
+[gzserver-1] [INFO] [1796658162.562081220] [robot_4.differential_drive]: Publishing odom transforms between [robot_4/odom] and [robot_4/base_footprint]
+[INFO] [spawn_entity.py-9]: process has finished cleanly [pid 2992]
+[spawn_entity.py-5] [INFO] [1796658163.024163004] [spawn_robot_2]: Spawn status: SpawnEntity: Successfully spawned entity [robot_2]
+[gzserver-1] [INFO] [1796658163.121929062] [robot_2.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796658163.122125798] [robot_2.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796658163.122573420] [robot_2.differential_drive]: Subscribed to [/robot_2/cmd_vel]
+[gzserver-1] [INFO] [1796658163.122995454] [robot_2.differential_drive]: Advertise odometry on [/robot_2/odom]
+[gzserver-1] [INFO] [1796658163.124480385] [robot_2.differential_drive]: Publishing odom transforms between [robot_2/odom] and [robot_2/base_footprint]
+[INFO] [spawn_entity.py-5]: process has finished cleanly [pid 2984]
+[gzserver-1] [INFO] [1796658186.852568525] [dyn_obs.dyn_obs_planar_move]: Subscribed to [/dyn_obs/cmd_vel]
+[gzserver-1] [INFO] [1796658186.853083833] [dyn_obs.dyn_obs_planar_move]: Advertise odometry on [/dyn_obs/odom]
+[onnx_policy_node-20] [INFO] [1796658190.110310011] [robot_1.onnx_policy_node]: Received task 'dyn_fleet_1': pickup=(4.00, 4.50), dropoff=(-4.00, -3.65).
+[fleet_manager-12] [INFO] [1796658190.110484787] [fleet_manager]: Assigned task dyn_fleet_1 to robot_1; cost=12.75.
+[onnx_policy_node-21] [INFO] [1796658190.162368797] [robot_2.onnx_policy_node]: Received task 'dyn_fleet_2': pickup=(3.00, 4.50), dropoff=(-3.00, -3.65).
+[onnx_policy_node-20] [INFO] [1796658190.166534982] [robot_1.onnx_policy_node]: Planned 79 waypoints to (4.00, 4.50).
+[fleet_manager-12] [INFO] [1796658190.175050972] [fleet_manager]: Assigned task dyn_fleet_2 to robot_2; cost=11.42.
+[onnx_policy_node-22] [INFO] [1796658190.223016607] [robot_3.onnx_policy_node]: Received task 'dyn_fleet_3': pickup=(2.00, 4.50), dropoff=(1.50, -3.65).
+[onnx_policy_node-21] [INFO] [1796658190.230982346] [robot_2.onnx_policy_node]: Planned 79 waypoints to (3.00, 4.50).
+[fleet_manager-12] [INFO] [1796658190.239598362] [fleet_manager]: Assigned task dyn_fleet_3 to robot_3; cost=10.31.
+[onnx_policy_node-22] [INFO] [1796658190.279842585] [robot_3.onnx_policy_node]: Planned 79 waypoints to (2.00, 4.50).
+[onnx_policy_node-23] [INFO] [1796658190.292114878] [robot_4.onnx_policy_node]: Received task 'dyn_fleet_4': pickup=(1.00, 4.50), dropoff=(2.50, -3.65).
+[fleet_manager-12] [INFO] [1796658190.306089246] [fleet_manager]: Assigned task dyn_fleet_4 to robot_4; cost=9.50.
+[onnx_policy_node-23] [INFO] [1796658190.347507297] [robot_4.onnx_policy_node]: Planned 79 waypoints to (1.00, 4.50).
+[onnx_policy_node-24] [INFO] [1796658190.355509496] [robot_5.onnx_policy_node]: Received task 'dyn_fleet_5': pickup=(0.00, 4.50), dropoff=(3.50, -3.65).
+[fleet_manager-12] [INFO] [1796658190.363781634] [fleet_manager]: Assigned task dyn_fleet_5 to robot_5; cost=9.07.
+[onnx_policy_node-24] [INFO] [1796658190.420201366] [robot_5.onnx_policy_node]: Planned 79 waypoints to (0.00, 4.50).
+[onnx_policy_node-24] [WARN] [1796658197.467711890] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658199.471180315] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658201.563656599] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658203.678861495] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658205.768617492] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658207.867845397] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658208.251175273] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658211.445341079] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658214.717420486] [robot_3.onnx_policy_node]: Safety shield hard stop: 
+[onnx_policy_node-21] [WARN] [1796658214.754723012] [robot_2.onnx_policy_node]: Safety shield hard stop: 
+[onnx_policy_node-23] [WARN] [1796658214.855942520] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658216.757251835] [robot_2.onnx_policy_node]: Safety shield hard stop: 
+[onnx_policy_node-22] [WARN] [1796658216.827806624] [robot_3.onnx_policy_node]: Safety shield hard stop: 
+[onnx_policy_node-23] [WARN] [1796658218.050909716] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658218.853701033] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658218.927064845] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658219.075370063] [robot_5.onnx_policy_node]: Safety shield hard stop: 
+[onnx_policy_node-23] [WARN] [1796658220.166786481] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658220.863740098] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658221.019467893] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658221.061513196] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658222.156054523] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658222.953162755] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658223.121856415] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658223.161025489] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658224.158957322] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658224.963195639] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658225.222419244] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658225.265133266] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658226.260833529] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658226.974658940] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658227.230320754] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658227.271350705] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658228.256447826] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658228.962292062] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658229.231005157] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658229.266765893] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658230.348906812] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658231.052684136] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658231.277401054] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658231.320688072] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658232.465813948] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658233.155742141] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658233.363341965] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658233.422230448] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658234.552842596] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658235.160055514] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658235.462268331] [robot_5.onnx_policy_node]: Safety shield hard stop: 
+[onnx_policy_node-22] [WARN] [1796658235.523835914] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658236.553656212] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658237.255066090] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658237.574279763] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658237.624478992] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658238.653041531] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658239.355723343] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658239.731801987] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658239.864992606] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658240.650255535] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658241.458361723] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658241.825542062] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658241.967366099] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658242.656347638] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658243.569627071] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658243.928783703] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658244.085532076] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658244.767145206] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658245.567517089] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658245.933994130] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658246.078846296] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658246.746591898] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658247.556297481] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658248.023590978] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658248.066270969] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658248.753472921] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658249.672054690] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658250.025021560] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658250.372650615] [robot_5.onnx_policy_node]: Safety shield hard stop: 
+[onnx_policy_node-23] [WARN] [1796658250.850945538] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658251.653980576] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658252.139057817] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658252.460230822] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658252.948616041] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658253.763703666] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658254.122205735] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658254.581119458] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658254.946302426] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658255.764906297] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658256.228603001] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658256.672070569] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658257.070290521] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658257.856239134] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658258.234827933] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658258.764770524] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658259.050392150] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658259.864821606] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658260.227517440] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658260.772971077] [robot_5.onnx_policy_node]: Safety shield hard stop: 
+[onnx_policy_node-23] [WARN] [1796658261.842676677] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658261.963260239] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658262.319920885] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658262.763546926] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658263.852674922] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658263.959980691] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658264.333299061] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658264.872249877] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658265.936672237] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658265.946568563] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658266.426445299] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658266.861570274] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658267.943150700] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658268.060468891] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658268.536228123] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658268.966115732] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658270.045283422] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658270.051091570] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658270.529119931] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658271.068936123] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658272.050913359] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658272.162581498] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658272.638230627] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658273.177675025] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658274.060543329] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658274.261554245] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658274.640544080] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658275.268843386] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658276.154778833] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658276.272575966] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658276.512579577] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658276.630292695] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658277.363599056] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658278.254435555] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658278.367562234] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658278.524333158] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658278.728624091] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658279.476462430] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658280.253238080] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658280.460160936] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658280.619657006] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658280.823909838] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658281.575836928] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658282.359095803] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658282.451195625] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658282.712089742] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658282.927552545] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658283.574435399] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658284.454878518] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658284.561090413] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658284.711464896] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658284.925601934] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658285.683548624] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658286.454259422] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658286.560294831] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658286.818414289] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658287.018531363] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658287.678381734] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658288.563266300] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658288.663017226] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658288.816658262] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658289.132499945] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658289.779637052] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658290.655193165] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658290.767973531] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658290.818047158] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658291.134866649] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658291.778286584] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658292.755733511] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658292.757248056] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658292.918611077] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658293.133927787] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658293.769183858] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658294.760178554] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658294.877868851] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658294.917556491] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658295.231855557] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658295.880674609] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658296.755203113] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658296.918492406] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658296.962022888] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658297.232867162] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658297.875169613] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658298.850903556] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658299.016912354] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658299.053776413] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658299.327014830] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658299.975845917] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658300.849815792] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658301.031105386] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658301.052153134] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658301.327753862] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658302.065024958] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658302.957435345] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658303.057775645] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658303.118777076] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658303.424919960] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658304.176308169] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658304.948776844] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658305.154472212] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658305.216645052] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658305.532906502] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658306.262159026] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658306.954986632] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658307.161654388] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658307.325774248] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658307.619542064] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658308.272510674] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658309.048218296] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658309.155525611] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658309.414151668] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658309.629507885] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658310.260311671] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658311.148580806] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658311.255262197] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658311.514624592] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658311.728719285] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658312.267889553] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658313.148977404] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658313.258744770] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658313.539072824] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658313.729177294] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658314.366681192] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658315.241845545] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658315.245132906] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658315.519951018] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658315.835115753] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658316.468997727] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658317.258734412] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658317.359439993] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658317.619680174] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658317.924674843] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658318.482318633] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658319.345474181] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658319.456962286] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658319.734483853] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658320.034173802] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658320.571611046] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658321.374535319] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658321.468873591] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658321.829687088] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658322.024096050] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658322.677720797] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658323.453071058] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658323.454580705] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658323.817732537] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658324.127874505] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658324.781252033] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658325.544954712] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658325.546062752] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658325.816133608] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658326.127443929] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658326.765811022] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658327.560184117] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658327.656962867] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658327.916314556] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658328.222923969] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658328.875998674] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658329.568262473] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658329.662299466] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658329.919936609] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658330.223757447] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658330.875500578] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658331.555519324] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658331.750651160] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658332.026538501] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658332.246976853] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658332.965917413] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658333.561261579] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658333.752494779] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658334.022193895] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658334.315347954] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658335.078006274] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658335.568931116] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658335.746077739] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658336.126722252] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658336.326602987] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658337.183296976] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658337.690984707] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658337.761757333] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658338.143340228] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658338.336597480] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658339.172078742] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658339.658142185] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658339.756655809] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658340.218548940] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658340.431237865] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658341.277665748] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658341.668173444] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658341.756212768] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658342.310459220] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658342.428403827] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658343.381912231] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658343.753517547] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658343.757284611] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658344.422660491] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658344.543447292] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658345.365989748] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658345.757291541] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658345.857059603] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658346.509607108] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658346.510467778] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658347.478139031] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658347.854392778] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658347.964965898] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658348.619992201] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658348.627672737] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658349.582872818] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658349.940987817] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658349.947690656] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658350.607307823] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658350.611716289] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658351.663786516] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658352.041418855] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658352.045119385] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658352.614609158] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658352.710821248] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658353.679185609] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658354.042031809] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658354.043099354] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658354.727343518] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658354.823715516] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658355.678038032] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658356.042641119] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658356.043425397] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658356.810245033] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658356.811126992] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658357.766890628] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658358.071547030] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658358.160052655] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658358.919684318] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658358.923134031] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658359.873769644] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658360.152167674] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658360.153409953] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658360.912453163] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658361.014556461] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658361.961508558] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658362.243307085] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658362.248990712] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658363.012888093] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658363.020739569] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658363.970446557] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658364.255863732] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658364.359784038] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658365.017220782] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658365.133851116] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658366.072186623] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658366.346870447] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658366.347984597] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658367.114569545] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658367.122881457] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658368.165691792] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658368.446763438] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658368.447407967] [robot_2.onnx_policy_node]: Safety shield hard stop: 
+[onnx_policy_node-20] [WARN] [1796658369.123660519] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658369.218829233] [robot_3.onnx_policy_node]: Safety shield hard stop: 
+[onnx_policy_node-24] [WARN] [1796658370.260644381] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658370.542513551] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658370.545765627] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658371.204092210] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658371.209330857] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658372.372123357] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658372.543592088] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658372.547754716] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658373.222318984] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658373.322781178] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658374.481952345] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658374.641577659] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658374.649462778] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658375.313050061] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658375.313643204] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658376.476498678] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658376.649848379] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658376.755758663] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658377.328583104] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658377.414790953] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658378.580147298] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658378.657977223] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658378.761297523] [robot_2.onnx_policy_node]: Safety shield hard stop: 
+[onnx_policy_node-20] [WARN] [1796658379.424830569] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658379.517685626] [robot_3.onnx_policy_node]: Safety shield hard stop: 
+[onnx_policy_node-24] [WARN] [1796658380.575976047] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658380.669553906] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658380.860162555] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658381.510611186] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658381.516366716] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658382.664760519] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658382.753120008] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658382.948425186] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658383.513183883] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658383.517090344] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658384.668153823] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658384.747048179] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658384.960404244] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658385.526662326] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658385.615104334] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658386.768062618] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658386.850210274] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658387.053869482] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658387.530879439] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658387.719956048] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658388.860658520] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658388.950980831] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658389.160342703] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658389.627449418] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658389.718321101] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658390.866023044] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658390.966551491] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658391.174167406] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658391.724299738] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658391.811519623] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658392.869359413] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658393.047691363] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658393.253140705] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658393.803362470] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658393.808698188] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658394.968792769] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658395.150899977] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658395.369694627] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658395.807591549] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658395.811592037] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658396.969015282] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658397.145916000] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658397.460630066] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658397.817669523] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658397.919621643] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658399.067286787] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658399.261301371] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658399.455748811] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658399.911701729] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658399.918221470] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658401.069802220] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658401.355460838] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658401.561857900] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658401.937381168] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658402.023255098] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658403.180369612] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658403.358366307] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658403.660416057] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658404.010442167] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658404.011647066] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658405.272356183] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658405.462908289] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658405.761220270] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658406.111632096] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658406.118333203] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658407.264823177] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658407.549342289] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658407.751184822] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658408.128564081] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658408.217862636] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658409.262221424] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658409.645656517] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658409.853134948] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658410.127950718] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658410.212618806] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658411.369355160] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658411.753570644] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658411.854956539] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658412.217912532] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658412.221918459] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658413.472633207] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658413.766470519] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658413.971240003] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658414.313139662] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658414.318372200] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658415.473054554] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658415.763496855] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658416.047733569] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658416.329383483] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658416.436465137] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658417.469369067] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658417.855515028] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658418.162016251] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658418.313833507] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658418.522702914] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658419.570957638] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658419.857825373] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658420.155396786] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658420.411818409] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658420.533749057] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658421.670060509] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658421.846585688] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658422.153555042] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658422.431507672] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658422.544666364] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658423.772627711] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658423.958191382] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658424.154932433] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658424.537066977] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658424.631583973] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658425.875351637] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658425.968697258] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658426.264056117] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658426.625502703] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658426.763959704] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658427.982898122] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658428.056523230] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658428.366994525] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658428.631921070] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658428.838199771] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658429.973053426] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658430.050876047] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658430.462696108] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658430.711206427] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658430.823565772] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658432.063402460] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658432.177067110] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658432.482586199] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658432.738303735] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658432.939798801] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658434.165932545] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658434.178166567] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658434.458592335] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658434.820225044] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658435.026866557] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658436.159818819] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658436.160489466] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658436.581482615] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658436.826969774] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658437.131008787] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658438.243792776] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658438.266802621] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658438.658893101] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658438.819162880] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658439.246733297] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658440.269725402] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658440.359405036] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658440.672332473] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658440.914777525] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658441.225760607] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658442.270180847] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658442.347622851] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658442.758867538] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658442.934048917] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658443.234036488] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658444.272644003] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658444.346437494] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658444.775935633] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658445.021092676] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658445.324573753] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658446.276345110] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658446.349950921] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658446.859777461] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658447.036509132] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658447.435176718] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658448.362821715] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658448.446875100] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658448.955840646] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658449.116928433] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658449.517777191] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658450.447425314] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658450.461702405] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658451.053695535] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658451.214002191] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658451.625746914] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658452.455870463] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658452.573678014] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658453.057787240] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658453.315561174] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658453.722792959] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658454.457205603] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658454.668770759] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658455.057362120] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658455.424509127] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658455.724467642] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658456.549777632] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658456.776127460] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658457.066778649] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658457.511564187] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658457.719559992] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658458.552346610] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658458.773309671] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658459.169441103] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658459.621946161] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658459.729364538] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658460.660526311] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658460.876061601] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658461.183011490] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658461.714869823] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658461.822387905] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658462.667074945] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658462.980179272] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658463.274363249] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658463.817703755] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658463.922147442] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658464.658784762] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658465.064243999] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658465.355768144] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658465.812419767] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658465.926828529] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658466.751585770] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658467.166488744] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658467.362763552] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658467.827637219] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658467.931800907] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658468.757832636] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658469.171390249] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658469.456431522] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658469.916443982] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658470.022556954] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658470.857579085] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658471.277412584] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658471.575215061] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658471.937956508] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658472.029379249] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658472.868202820] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658473.284720649] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658473.578273408] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658474.008226214] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658474.011716641] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658474.959867215] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658475.284064613] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658475.561460806] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658476.112232242] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658476.117706287] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658477.051505463] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658477.363871186] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658477.680510982] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658478.120261391] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658478.120955600] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658479.147734024] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658479.487846928] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658479.661021015] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658480.136490583] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658480.227761955] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658481.252371555] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658481.572496211] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658481.668174174] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658482.228187367] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658482.324560624] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658483.355391697] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658483.564125060] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658483.796578535] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658484.320534029] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658484.484271763] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658485.352205185] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658485.671200822] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658485.756007346] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658486.327275230] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658486.414291201] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658487.456031486] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658487.772077000] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658487.852345166] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658488.430709634] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658488.511072888] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658489.546314570] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658489.776896367] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658489.973243983] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658490.521929326] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658490.619522090] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658491.551544580] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658491.773967379] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658492.058553228] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658492.633109015] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658492.720354011] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658493.549805464] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658493.869295369] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658494.061022445] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658494.713764238] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658494.716204053] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658495.650777615] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658495.960698843] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658496.154189559] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658496.713429683] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658496.714160281] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658497.752659314] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658498.067807537] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658498.254459970] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658498.811684678] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658498.812482901] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658499.755464059] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658500.167832602] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658500.256593756] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658500.805835373] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658500.808026286] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658501.858493830] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658502.246106953] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658502.259021260] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658502.809077530] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658502.810263936] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658503.961462717] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658504.358094154] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658504.359071992] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658504.808194740] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658504.809164342] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658505.959976313] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658506.459759949] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658506.464877371] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658506.911656462] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658506.916997931] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658508.046078896] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658508.455383353] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658508.456164494] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-22] [WARN] [1796658508.928365825] [robot_3.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-20] [WARN] [1796658509.002651300] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-23] [WARN] [1796658510.049210367] [robot_4.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-21] [WARN] [1796658510.574160806] [robot_2.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-24] [WARN] [1796658510.583441310] [robot_5.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[robot_state_publisher-4] [INFO] [1796658510.751758426] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-8] [INFO] [1796658510.751800424] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-10] [INFO] [1796658510.751872749] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1796658510.753191850] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-6] [INFO] [1796658510.756034094] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [robot_state_publisher-8]: process has finished cleanly [pid 2990]
+[INFO] [robot_state_publisher-10]: process has finished cleanly [pid 2994]
+[INFO] [robot_state_publisher-4]: process has finished cleanly [pid 2982]
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 2978]
+[INFO] [robot_state_publisher-6]: process has finished cleanly [pid 2986]
+[INFO] [fleet_manager-12]: process has finished cleanly [pid 2998]
+[onnx_policy_node-22] Traceback (most recent call last):
+[onnx_policy_node-22]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node", line 33, in <module>
+[onnx_policy_node-23] Traceback (most recent call last):
+[onnx_policy_node-23]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node", line 33, in <module>
+[onnx_policy_node-21] Traceback (most recent call last):
+[onnx_policy_node-21]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node", line 33, in <module>
+[status_simulator-15] Traceback (most recent call last):
+[status_simulator-15]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[onnx_policy_node-24] Traceback (most recent call last):
+[onnx_policy_node-24]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node", line 33, in <module>
+[status_simulator-13] Traceback (most recent call last):
+[status_simulator-13]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[onnx_policy_node-20] Traceback (most recent call last):
+[onnx_policy_node-20]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node", line 33, in <module>
+[status_simulator-16] Traceback (most recent call last):
+[status_simulator-16]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-17] Traceback (most recent call last):
+[status_simulator-17]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[onnx_policy_node-22]     sys.exit(load_entry_point('warehouse-rl', 'console_scripts', 'onnx_policy_node')())
+[onnx_policy_node-22]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_rl/warehouse_rl/onnx_policy_node.py", line 493, in main
+[onnx_policy_node-21]     sys.exit(load_entry_point('warehouse-rl', 'console_scripts', 'onnx_policy_node')())
+[onnx_policy_node-21]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_rl/warehouse_rl/onnx_policy_node.py", line 493, in main
+[onnx_policy_node-23]     sys.exit(load_entry_point('warehouse-rl', 'console_scripts', 'onnx_policy_node')())
+[onnx_policy_node-23]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_rl/warehouse_rl/onnx_policy_node.py", line 493, in main
+[status_simulator-15]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-15]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[status_simulator-13]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-13]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[onnx_policy_node-20]     sys.exit(load_entry_point('warehouse-rl', 'console_scripts', 'onnx_policy_node')())
+[onnx_policy_node-20]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_rl/warehouse_rl/onnx_policy_node.py", line 493, in main
+[status_simulator-16]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-16]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[onnx_policy_node-24]     sys.exit(load_entry_point('warehouse-rl', 'console_scripts', 'onnx_policy_node')())
+[onnx_policy_node-24]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_rl/warehouse_rl/onnx_policy_node.py", line 493, in main
+[status_simulator-17]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-17]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[traffic_coordinator-19] Traceback (most recent call last):
+[traffic_coordinator-19]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/traffic_coordinator", line 33, in <module>
+[status_simulator-15]     rclpy.spin(node)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-15]     executor.spin_once()
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-15]     self._spin_once_impl(timeout_sec)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-15]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-15]     return next(self._cb_iter)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-15]     raise ExternalShutdownException()
+[status_simulator-15] rclpy.executors.ExternalShutdownException
+[status_simulator-16]     rclpy.spin(node)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-16]     executor.spin_once()
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-16]     self._spin_once_impl(timeout_sec)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-16]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-16]     return next(self._cb_iter)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-17]     rclpy.spin(node)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-17]     executor.spin_once()
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-17]     self._spin_once_impl(timeout_sec)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-17]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-17]     return next(self._cb_iter)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[onnx_policy_node-23]     rclpy.spin(node)
+[onnx_policy_node-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[onnx_policy_node-23]     executor.spin_once()
+[onnx_policy_node-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[onnx_policy_node-23]     self._spin_once_impl(timeout_sec)
+[onnx_policy_node-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[onnx_policy_node-23]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[onnx_policy_node-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[onnx_policy_node-23]     return next(self._cb_iter)
+[onnx_policy_node-23]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[onnx_policy_node-23]     raise ExternalShutdownException()
+[onnx_policy_node-23] rclpy.executors.ExternalShutdownException
+[status_simulator-17]     raise ExternalShutdownException()
+[status_simulator-17] rclpy.executors.ExternalShutdownException
+[status_simulator-16]     raise ExternalShutdownException()
+[status_simulator-16] rclpy.executors.ExternalShutdownException
+[onnx_policy_node-20]     rclpy.spin(node)
+[onnx_policy_node-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[onnx_policy_node-20]     executor.spin_once()
+[onnx_policy_node-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[onnx_policy_node-20]     self._spin_once_impl(timeout_sec)
+[onnx_policy_node-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[onnx_policy_node-20]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[onnx_policy_node-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[onnx_policy_node-20]     return next(self._cb_iter)
+[onnx_policy_node-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[onnx_policy_node-20]     raise ExternalShutdownException()
+[onnx_policy_node-20] rclpy.executors.ExternalShutdownException
+[onnx_policy_node-24]     rclpy.spin(node)
+[onnx_policy_node-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[onnx_policy_node-24]     executor.spin_once()
+[onnx_policy_node-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[onnx_policy_node-24]     self._spin_once_impl(timeout_sec)
+[onnx_policy_node-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[onnx_policy_node-24]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[onnx_policy_node-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[onnx_policy_node-24]     return next(self._cb_iter)
+[onnx_policy_node-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[onnx_policy_node-24]     raise ExternalShutdownException()
+[onnx_policy_node-24] rclpy.executors.ExternalShutdownException
+[onnx_policy_node-22]     rclpy.spin(node)
+[onnx_policy_node-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[onnx_policy_node-22]     executor.spin_once()
+[onnx_policy_node-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[onnx_policy_node-22]     self._spin_once_impl(timeout_sec)
+[onnx_policy_node-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[onnx_policy_node-22]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[onnx_policy_node-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[onnx_policy_node-22]     return next(self._cb_iter)
+[onnx_policy_node-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[onnx_policy_node-22]     raise ExternalShutdownException()
+[onnx_policy_node-22] rclpy.executors.ExternalShutdownException
+[status_simulator-13]     rclpy.spin(node)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-13]     executor.spin_once()
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-13]     self._spin_once_impl(timeout_sec)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-13]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-13]     return next(self._cb_iter)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[onnx_policy_node-21]     rclpy.spin(node)
+[onnx_policy_node-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[onnx_policy_node-21]     executor.spin_once()
+[onnx_policy_node-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-13]     raise ExternalShutdownException()
+[status_simulator-13] rclpy.executors.ExternalShutdownException
+[onnx_policy_node-21]     self._spin_once_impl(timeout_sec)
+[onnx_policy_node-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[onnx_policy_node-21]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[onnx_policy_node-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[onnx_policy_node-21]     return next(self._cb_iter)
+[onnx_policy_node-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[onnx_policy_node-21]     raise ExternalShutdownException()
+[onnx_policy_node-21] rclpy.executors.ExternalShutdownException
+[traffic_coordinator-19]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'traffic_coordinator')())
+[traffic_coordinator-19]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/traffic_coordinator_node.py", line 49, in main
+[traffic_coordinator-19]     rclpy.spin(node)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[traffic_coordinator-19]     executor.spin_once()
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[traffic_coordinator-19]     self._spin_once_impl(timeout_sec)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[traffic_coordinator-19]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[traffic_coordinator-19]     return next(self._cb_iter)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[traffic_coordinator-19]     raise ExternalShutdownException()
+[traffic_coordinator-19] rclpy.executors.ExternalShutdownException
+[status_simulator-14] Traceback (most recent call last):
+[status_simulator-14]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-14]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-14]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[status_simulator-14]     rclpy.spin(node)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-14]     executor.spin_once()
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[ERROR] [status_simulator-13]: process has died [pid 3000, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_1 --params-file /tmp/launch_params_uv65c7r6'].
+[ERROR] [status_simulator-17]: process has died [pid 3008, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_5 --params-file /tmp/launch_params_91jjadmj'].
+[status_simulator-14]     self._spin_once_impl(timeout_sec)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-14]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-14]     return next(self._cb_iter)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-14]     raise ExternalShutdownException()
+[status_simulator-14] rclpy.executors.ExternalShutdownException
+[warehouse_map_server-18] Traceback (most recent call last):
+[warehouse_map_server-18]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/warehouse_map_server", line 33, in <module>
+[ERROR] [status_simulator-15]: process has died [pid 3004, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_3 --params-file /tmp/launch_params_vkv1074x'].
+[ERROR] [status_simulator-16]: process has died [pid 3006, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_4 --params-file /tmp/launch_params_k7annig5'].
+[ERROR] [traffic_coordinator-19]: process has died [pid 3020, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/traffic_coordinator --ros-args --params-file /tmp/launch_params_ubg80ksg'].
+[warehouse_map_server-18]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'warehouse_map_server')())
+[warehouse_map_server-18]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/map_server.py", line 35, in main
+[ERROR] [onnx_policy_node-22]: process has died [pid 3028, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node --ros-args -r __node:=onnx_policy_node -r __ns:=/robot_3 --params-file /tmp/launch_params_15k7va7q'].
+[warehouse_map_server-18]     rclpy.spin(node)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[warehouse_map_server-18]     executor.spin_once()
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[warehouse_map_server-18]     self._spin_once_impl(timeout_sec)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[warehouse_map_server-18]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[warehouse_map_server-18]     return next(self._cb_iter)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[warehouse_map_server-18]     raise ExternalShutdownException()
+[warehouse_map_server-18] rclpy.executors.ExternalShutdownException
+[ERROR] [onnx_policy_node-21]: process has died [pid 3026, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node --ros-args -r __node:=onnx_policy_node -r __ns:=/robot_2 --params-file /tmp/launch_params_5k_exgdl'].
+[ERROR] [status_simulator-14]: process has died [pid 3002, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_2 --params-file /tmp/launch_params_xad17cbj'].
+[ERROR] [onnx_policy_node-20]: process has died [pid 3024, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node --ros-args -r __node:=onnx_policy_node -r __ns:=/robot_1 --params-file /tmp/launch_params_wkfguhi5'].
+[ERROR] [onnx_policy_node-24]: process has died [pid 3032, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node --ros-args -r __node:=onnx_policy_node -r __ns:=/robot_5 --params-file /tmp/launch_params_99msj005'].
+[ERROR] [onnx_policy_node-23]: process has died [pid 3030, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node --ros-args -r __node:=onnx_policy_node -r __ns:=/robot_4 --params-file /tmp/launch_params_wopv37xc'].
+[INFO] [gzserver-1]: process has finished cleanly [pid 2976]
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;36m[0m[1;32m[0m
+[gzserver-1] [1;33m[0m[1;31m[0m
+[ERROR] [warehouse_map_server-18]: process has died [pid 3014, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/warehouse_map_server --ros-args'].

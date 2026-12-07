@@ -1,0 +1,75 @@
+{
+ "scenario": "crossing",
+ "controller": "rl",
+ "verdict": "FAIL_TASK",
+ "tasks_total": 1,
+ "tasks_succeeded": 0,
+ "task_results": {},
+ "assignments": {
+  "dyn_crossing_1": {
+   "robot": "robot_1",
+   "accepted": true,
+   "message": "Task assigned."
+  }
+ },
+ "duration_s": 150.0,
+ "min_gap_robot_obstacle": -0.029,
+ "min_gap_robot_robot": null,
+ "contacts": {
+  "robot_caused": 0,
+  "obstacle_hit": 2,
+  "robot_robot": 0
+ },
+ "events": [
+  {
+   "t": 39.59,
+   "pair": "robot_1-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.001,
+   "robot_speed": -0.002,
+   "robot": [
+    -0.5,
+    -4.9,
+    0.15
+   ],
+   "obstacle": [
+    0.0,
+    -4.59
+   ]
+  },
+  {
+   "t": 44.75,
+   "pair": "robot_1-dyn_obs",
+   "kind": "obstacle_hit",
+   "penetration": 0.009,
+   "robot_speed": 0.196,
+   "robot": [
+    0.21,
+    -4.88,
+    0.04
+   ],
+   "obstacle": [
+    0.0,
+    -4.42
+   ]
+  }
+ ],
+ "obstacle": {
+  "radius": 0.25,
+  "speed": 0.5,
+  "path": [
+   [
+    0.0,
+    -5.3
+   ],
+   [
+    0.0,
+    -3.2
+   ]
+  ]
+ },
+ "footprint_half_extents": [
+  0.29,
+  0.23
+ ]
+}

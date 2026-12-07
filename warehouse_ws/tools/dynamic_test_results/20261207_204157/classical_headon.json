@@ -1,0 +1,49 @@
+{
+ "scenario": "headon",
+ "controller": "classical",
+ "verdict": "PASS",
+ "tasks_total": 1,
+ "tasks_succeeded": 1,
+ "task_results": {
+  "dyn_headon_1": {
+   "robot": "robot_1",
+   "outcome": 0,
+   "message": "Pickup and drop-off goals reached.",
+   "t": 65.35
+  }
+ },
+ "assignments": {
+  "dyn_headon_1": {
+   "robot": "robot_1",
+   "accepted": true,
+   "message": "Task assigned."
+  }
+ },
+ "duration_s": 68.4,
+ "min_gap_robot_obstacle": 0.351,
+ "min_gap_robot_robot": null,
+ "contacts": {
+  "robot_caused": 0,
+  "obstacle_hit": 0,
+  "robot_robot": 0
+ },
+ "events": [],
+ "obstacle": {
+  "radius": 0.25,
+  "speed": 0.35,
+  "path": [
+   [
+    4.0,
+    -1.05
+   ],
+   [
+    -4.8,
+    -1.05
+   ]
+  ]
+ },
+ "footprint_half_extents": [
+  0.29,
+  0.23
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "scenario": "headon",
+ "controller": "rl",
+ "verdict": "FAIL_TASK",
+ "tasks_total": 1,
+ "tasks_succeeded": 0,
+ "task_results": {},
+ "assignments": {
+  "dyn_headon_1": {
+   "robot": "robot_1",
+   "accepted": true,
+   "message": "Task assigned."
+  }
+ },
+ "duration_s": 220.0,
+ "min_gap_robot_obstacle": 7.083,
+ "min_gap_robot_robot": null,
+ "contacts": {
+  "robot_caused": 0,
+  "obstacle_hit": 0,
+  "robot_robot": 0
+ },
+ "events": [],
+ "obstacle": {
+  "radius": 0.25,
+  "speed": 0.35,
+  "path": [
+   [
+    4.0,
+    -1.05
+   ],
+   [
+    -4.8,
+    -1.05
+   ]
+  ]
+ },
+ "footprint_half_extents": [
+  0.29,
+  0.23
+ ]
+}

@@ -1,0 +1,1013 @@
+[INFO] [launch]: All log files can be found below /home/sbv/.ros/log/2026-12-07-21-21-47-385641-DESKTOP-0BJ96AD-5970
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: Spawning 5 isolated warehouse robots.
+[INFO] [gzserver-1]: process started with pid [6018]
+[INFO] [robot_state_publisher-2]: process started with pid [6020]
+[INFO] [spawn_entity.py-3]: process started with pid [6022]
+[INFO] [robot_state_publisher-4]: process started with pid [6024]
+[INFO] [spawn_entity.py-5]: process started with pid [6026]
+[INFO] [robot_state_publisher-6]: process started with pid [6028]
+[INFO] [spawn_entity.py-7]: process started with pid [6030]
+[INFO] [robot_state_publisher-8]: process started with pid [6032]
+[INFO] [spawn_entity.py-9]: process started with pid [6034]
+[INFO] [robot_state_publisher-10]: process started with pid [6036]
+[INFO] [spawn_entity.py-11]: process started with pid [6038]
+[INFO] [fleet_manager-12]: process started with pid [6040]
+[INFO] [status_simulator-13]: process started with pid [6042]
+[INFO] [status_simulator-14]: process started with pid [6044]
+[INFO] [status_simulator-15]: process started with pid [6046]
+[INFO] [status_simulator-16]: process started with pid [6048]
+[INFO] [status_simulator-17]: process started with pid [6050]
+[INFO] [warehouse_map_server-18]: process started with pid [6052]
+[INFO] [traffic_coordinator-19]: process started with pid [6062]
+[INFO] [navigation_controller-20]: process started with pid [6066]
+[INFO] [navigation_controller-21]: process started with pid [6068]
+[INFO] [navigation_controller-22]: process started with pid [6070]
+[INFO] [navigation_controller-23]: process started with pid [6072]
+[INFO] [navigation_controller-24]: process started with pid [6074]
+[robot_state_publisher-6] [INFO] [1796658725.676323484] [robot_3.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-6] [INFO] [1796658725.676490284] [robot_3.robot_state_publisher]: got segment base_link
+[robot_state_publisher-6] [INFO] [1796658725.676508899] [robot_3.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-6] [INFO] [1796658725.676527022] [robot_3.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-6] [INFO] [1796658725.676535238] [robot_3.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-6] [INFO] [1796658725.676542992] [robot_3.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-6] [INFO] [1796658725.676550426] [robot_3.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-4] [INFO] [1796658725.725275346] [robot_2.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-4] [INFO] [1796658725.725430264] [robot_2.robot_state_publisher]: got segment base_link
+[robot_state_publisher-4] [INFO] [1796658725.725444079] [robot_2.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-4] [INFO] [1796658725.725453106] [robot_2.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-4] [INFO] [1796658725.725460820] [robot_2.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-4] [INFO] [1796658725.725468635] [robot_2.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-4] [INFO] [1796658725.725476049] [robot_2.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-2] [INFO] [1796658725.726538013] [robot_1.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-2] [INFO] [1796658725.726641505] [robot_1.robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1796658725.726658978] [robot_1.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-2] [INFO] [1796658725.726672803] [robot_1.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-2] [INFO] [1796658725.726685507] [robot_1.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-2] [INFO] [1796658725.726693752] [robot_1.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-2] [INFO] [1796658725.726701427] [robot_1.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-10] [INFO] [1796658725.758694770] [robot_5.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-8] [INFO] [1796658725.758743201] [robot_4.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-8] [INFO] [1796658725.758870417] [robot_4.robot_state_publisher]: got segment base_link
+[robot_state_publisher-8] [INFO] [1796658725.758889603] [robot_4.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-8] [INFO] [1796658725.758902527] [robot_4.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-10] [INFO] [1796658725.758872440] [robot_5.robot_state_publisher]: got segment base_link
+[robot_state_publisher-10] [INFO] [1796658725.758893530] [robot_5.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-10] [INFO] [1796658725.758903178] [robot_5.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-10] [INFO] [1796658725.758913887] [robot_5.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-10] [INFO] [1796658725.758928334] [robot_5.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-10] [INFO] [1796658725.758944364] [robot_5.robot_state_publisher]: got segment right_wheel_link
+[robot_state_publisher-8] [INFO] [1796658725.758913658] [robot_4.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-8] [INFO] [1796658725.758928395] [robot_4.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-8] [INFO] [1796658725.758943363] [robot_4.robot_state_publisher]: got segment right_wheel_link
+[gzserver-1] Gazebo multi-robot simulator, version 11.10.2
+[gzserver-1] Copyright (C) 2012 Open Source Robotics Foundation.
+[gzserver-1] Released under the Apache 2 License.
+[gzserver-1] http://gazebosim.org
+[gzserver-1] 
+[gzserver-1] [1;33m[Wrn] [gazebo_ros_init.cpp:178] [0m[1;33m
+[gzserver-1] #     # ####### ####### ###  #####  #######
+[gzserver-1] ##    # #     #    #     #  #     # #
+[gzserver-1] # #   # #     #    #     #  #       #
+[gzserver-1] #  #  # #     #    #     #  #       #####
+[gzserver-1] #   # # #     #    #     #  #       #
+[gzserver-1] #    ## #     #    #     #  #     # #
+[gzserver-1] #     # #######    #    ###  #####  #######
+[gzserver-1] 
+[gzserver-1] This version of Gazebo, now called Gazebo classic, reaches end-of-life
+[gzserver-1] in January 2025. Users are highly encouraged to migrate to the new Gazebo
+[gzserver-1] using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration?utm_source=gazebo_ros_pkgs&utm_medium=cli)
+[gzserver-1] 
+[gzserver-1] [0m[1;33m
+[spawn_entity.py-5] [INFO] [1796658730.665580117] [spawn_robot_2]: Spawn Entity started
+[spawn_entity.py-5] [INFO] [1796658730.666507772] [spawn_robot_2]: Loading entity published on topic /robot_2/robot_description
+[spawn_entity.py-7] [INFO] [1796658730.675370186] [spawn_robot_3]: Spawn Entity started
+[spawn_entity.py-7] [INFO] [1796658730.676202854] [spawn_robot_3]: Loading entity published on topic /robot_3/robot_description
+[spawn_entity.py-5] [INFO] [1796658730.686100905] [spawn_robot_2]: Waiting for entity xml on /robot_2/robot_description
+[spawn_entity.py-7] [INFO] [1796658730.690484841] [spawn_robot_3]: Waiting for entity xml on /robot_3/robot_description
+[spawn_entity.py-5] [INFO] [1796658730.694493866] [spawn_robot_2]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-5] [INFO] [1796658730.695396584] [spawn_robot_2]: Waiting for service /spawn_entity
+[spawn_entity.py-7] [INFO] [1796658730.704528191] [spawn_robot_3]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-7] [INFO] [1796658730.705293303] [spawn_robot_3]: Waiting for service /spawn_entity
+[spawn_entity.py-11] [INFO] [1796658730.775868993] [spawn_robot_5]: Spawn Entity started
+[spawn_entity.py-11] [INFO] [1796658730.776569345] [spawn_robot_5]: Loading entity published on topic /robot_5/robot_description
+[spawn_entity.py-11] [INFO] [1796658730.798460089] [spawn_robot_5]: Waiting for entity xml on /robot_5/robot_description
+[spawn_entity.py-11] [INFO] [1796658730.816618826] [spawn_robot_5]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-11] [INFO] [1796658730.817348232] [spawn_robot_5]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1796658730.848836709] [spawn_robot_1]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1796658730.849455379] [spawn_robot_1]: Loading entity published on topic /robot_1/robot_description
+[spawn_entity.py-3] [INFO] [1796658730.881019634] [spawn_robot_1]: Waiting for entity xml on /robot_1/robot_description
+[spawn_entity.py-3] [INFO] [1796658730.886369049] [spawn_robot_1]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1796658730.887159569] [spawn_robot_1]: Waiting for service /spawn_entity
+[spawn_entity.py-9] [INFO] [1796658730.911256445] [spawn_robot_4]: Spawn Entity started
+[spawn_entity.py-9] [INFO] [1796658730.912280027] [spawn_robot_4]: Loading entity published on topic /robot_4/robot_description
+[spawn_entity.py-9] [INFO] [1796658730.932586828] [spawn_robot_4]: Waiting for entity xml on /robot_4/robot_description
+[spawn_entity.py-9] [INFO] [1796658730.938869458] [spawn_robot_4]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-9] [INFO] [1796658730.939593434] [spawn_robot_4]: Waiting for service /spawn_entity
+[spawn_entity.py-5] [INFO] [1796658731.234217841] [spawn_robot_2]: Calling service /spawn_entity
+[spawn_entity.py-9] [INFO] [1796658731.238165324] [spawn_robot_4]: Calling service /spawn_entity
+[spawn_entity.py-7] [INFO] [1796658731.253833450] [spawn_robot_3]: Calling service /spawn_entity
+[spawn_entity.py-11] [INFO] [1796658731.388320940] [spawn_robot_5]: Calling service /spawn_entity
+[gzserver-1] [1;32m[Msg] [0m[1;32mWaiting for master.[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mConnected to gazebo master @ [0m[1;32mhttp://127.0.0.1:12658[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mPublicized address: [0m[1;32m10.255.255.254[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mLoading world file [[0m[1;32m/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_gazebo/share/warehouse_gazebo/worlds/warehouse.world[0m[1;32m][0m[1;32m
+[spawn_entity.py-3] [INFO] [1796658731.449506623] [spawn_robot_1]: Calling service /spawn_entity
+[spawn_entity.py-5] [INFO] [1796658731.941166422] [spawn_robot_2]: Spawn status: SpawnEntity: Successfully spawned entity [robot_2]
+[gzserver-1] [0m[1;33m[0m[1;33m[0m[INFO] [1796658732.084376798] [robot_2.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796658732.085024552] [robot_2.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796658732.087617251] [robot_2.differential_drive]: Subscribed to [/robot_2/cmd_vel]
+[gzserver-1] [INFO] [1796658732.091805817] [robot_2.differential_drive]: Advertise odometry on [/robot_2/odom]
+[gzserver-1] [INFO] [1796658732.097365282] [robot_2.differential_drive]: Publishing odom transforms between [robot_2/odom] and [robot_2/base_footprint]
+[INFO] [spawn_entity.py-5]: process has finished cleanly [pid 6026]
+[spawn_entity.py-9] [INFO] [1796658732.570130565] [spawn_robot_4]: Spawn status: SpawnEntity: Successfully spawned entity [robot_4]
+[gzserver-1] [INFO] [1796658732.679100981] [robot_4.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796658732.679190738] [robot_4.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796658732.680109746] [robot_4.differential_drive]: Subscribed to [/robot_4/cmd_vel]
+[gzserver-1] [INFO] [1796658732.681098475] [robot_4.differential_drive]: Advertise odometry on [/robot_4/odom]
+[gzserver-1] [INFO] [1796658732.683269740] [robot_4.differential_drive]: Publishing odom transforms between [robot_4/odom] and [robot_4/base_footprint]
+[INFO] [spawn_entity.py-9]: process has finished cleanly [pid 6034]
+[fleet_manager-12] [INFO] [1796658733.102878566] [fleet_manager]: Fleet manager ready for 5 robots; allocator=hungarian.
+[spawn_entity.py-7] [INFO] [1796658733.142959275] [spawn_robot_3]: Spawn status: SpawnEntity: Successfully spawned entity [robot_3]
+[gzserver-1] [INFO] [1796658733.247426164] [robot_3.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796658733.247510912] [robot_3.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796658733.247975235] [robot_3.differential_drive]: Subscribed to [/robot_3/cmd_vel]
+[gzserver-1] [INFO] [1796658733.248391238] [robot_3.differential_drive]: Advertise odometry on [/robot_3/odom]
+[gzserver-1] [INFO] [1796658733.249336916] [robot_3.differential_drive]: Publishing odom transforms between [robot_3/odom] and [robot_3/base_footprint]
+[INFO] [spawn_entity.py-7]: process has finished cleanly [pid 6030]
+[spawn_entity.py-11] [INFO] [1796658733.679060489] [spawn_robot_5]: Spawn status: SpawnEntity: Successfully spawned entity [robot_5]
+[gzserver-1] [INFO] [1796658733.780460421] [robot_5.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796658733.780537655] [robot_5.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796658733.780982211] [robot_5.differential_drive]: Subscribed to [/robot_5/cmd_vel]
+[gzserver-1] [INFO] [1796658733.781487551] [robot_5.differential_drive]: Advertise odometry on [/robot_5/odom]
+[gzserver-1] [INFO] [1796658733.783436924] [robot_5.differential_drive]: Publishing odom transforms between [robot_5/odom] and [robot_5/base_footprint]
+[INFO] [spawn_entity.py-11]: process has finished cleanly [pid 6038]
+[spawn_entity.py-3] [INFO] [1796658734.198859427] [spawn_robot_1]: Spawn status: SpawnEntity: Successfully spawned entity [robot_1]
+[gzserver-1] [INFO] [1796658734.304222005] [robot_1.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796658734.304307023] [robot_1.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796658734.304730451] [robot_1.differential_drive]: Subscribed to [/robot_1/cmd_vel]
+[gzserver-1] [INFO] [1796658734.305296152] [robot_1.differential_drive]: Advertise odometry on [/robot_1/odom]
+[gzserver-1] [INFO] [1796658734.307359818] [robot_1.differential_drive]: Publishing odom transforms between [robot_1/odom] and [robot_1/base_footprint]
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 6022]
+[gzserver-1] [INFO] [1796658753.025603391] [dyn_obs.dyn_obs_planar_move]: Subscribed to [/dyn_obs/cmd_vel]
+[gzserver-1] [INFO] [1796658753.026815695] [dyn_obs.dyn_obs_planar_move]: Advertise odometry on [/dyn_obs/odom]
+[fleet_manager-12] [INFO] [1796658756.195411748] [fleet_manager]: Assigned task dyn_fleet_1 to robot_1; cost=12.74.
+[fleet_manager-12] [INFO] [1796658756.251001911] [fleet_manager]: Assigned task dyn_fleet_2 to robot_2; cost=11.42.
+[fleet_manager-12] [INFO] [1796658756.302934081] [fleet_manager]: Assigned task dyn_fleet_3 to robot_3; cost=10.31.
+[fleet_manager-12] [INFO] [1796658756.356389344] [fleet_manager]: Assigned task dyn_fleet_4 to robot_4; cost=9.50.
+[fleet_manager-12] [INFO] [1796658756.413897920] [fleet_manager]: Assigned task dyn_fleet_5 to robot_5; cost=9.07.
+[traffic_coordinator-19] [INFO] [1796658821.736931183] [traffic_coordinator]: robot_2 yielding to robot_1.
+[traffic_coordinator-19] [INFO] [1796658821.788363515] [traffic_coordinator]: robot_3 yielding to robot_1.
+[traffic_coordinator-19] [INFO] [1796658821.832848602] [traffic_coordinator]: robot_4 yielding to robot_1.
+[traffic_coordinator-19] [INFO] [1796658821.884380240] [traffic_coordinator]: robot_5 yielding to robot_1.
+[traffic_coordinator-19] [INFO] [1796658821.942518236] [traffic_coordinator]: robot_1 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658822.628455765] [traffic_coordinator]: robot_2 yielding to robot_1.
+[traffic_coordinator-19] [INFO] [1796658822.685009196] [traffic_coordinator]: robot_3 yielding to robot_1.
+[traffic_coordinator-19] [INFO] [1796658822.739834065] [traffic_coordinator]: robot_4 yielding to robot_1.
+[traffic_coordinator-19] [INFO] [1796658822.794618490] [traffic_coordinator]: robot_5 yielding to robot_1.
+[traffic_coordinator-19] [INFO] [1796658823.629746400] [traffic_coordinator]: robot_1 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658824.625960358] [traffic_coordinator]: robot_2 yielding to robot_1.
+[traffic_coordinator-19] [INFO] [1796658824.675104696] [traffic_coordinator]: robot_3 yielding to robot_1.
+[traffic_coordinator-19] [INFO] [1796658824.720119037] [traffic_coordinator]: robot_4 yielding to robot_1.
+[traffic_coordinator-19] [INFO] [1796658824.770045770] [traffic_coordinator]: robot_5 yielding to robot_1.
+[traffic_coordinator-19] [INFO] [1796658825.630356807] [traffic_coordinator]: robot_1 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658826.268460511] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658826.317178868] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658826.362869937] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658826.622920958] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658826.670075316] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658827.471028386] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658827.518042064] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658827.568166634] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658827.623267216] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658827.675570918] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658827.739155921] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658827.794155033] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658827.845114226] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658827.896075081] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658827.952780045] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658828.633077428] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658828.684736051] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658828.734398241] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658829.622674453] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658829.678760996] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658830.624755215] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658830.671975788] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658830.719539017] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658831.628190887] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658831.674033237] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658832.627930288] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658832.690472332] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658832.742324986] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658833.632569358] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658833.694365214] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658834.620152372] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658834.679253100] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658834.729329451] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658835.619330743] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658835.669046023] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658836.624080621] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658836.673030749] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658836.724190824] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658837.626611935] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658837.681161611] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658838.633504235] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658838.690746808] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658838.741775349] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658839.631086147] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658839.683458827] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658840.634836507] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658840.692413471] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658840.757219566] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658841.621690406] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658841.672954767] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658842.623892772] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658842.679709684] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658842.733147404] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658843.626184963] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658843.672054023] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658844.626718035] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658844.679969678] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658844.730645182] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658845.626955386] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658845.677762957] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658846.623977921] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658846.674500752] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658846.718325593] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658847.625511332] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658847.679450714] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658848.640972826] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658848.700013923] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658848.753270617] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658849.632180038] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658849.695200702] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658850.636384648] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658850.689004247] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658850.743448819] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658851.626820612] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658851.682456508] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658852.623255269] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658852.679368992] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658852.732548542] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658853.632497913] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658853.683737858] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658854.629220064] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658854.682797645] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658854.738278581] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658855.624785303] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658855.685968413] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658856.630637758] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658856.677715835] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658856.732027438] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658857.630838633] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658857.684450868] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658858.634169035] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658858.693912967] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658858.761822540] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658859.633952542] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658859.709022996] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658860.626352865] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658860.682635083] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658860.739477301] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658861.638941226] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658861.698943199] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658862.625709479] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658862.671629303] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658862.721293258] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658863.629355869] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658863.683978941] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658864.638821574] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658864.697732230] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658864.753398471] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658865.623843704] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658865.678603549] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658866.630271370] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658866.688326661] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658866.743075477] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658867.624281521] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658867.678972257] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658868.621067721] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658868.673766596] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658868.725885223] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658869.628620868] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658869.681874895] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658870.630352925] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658870.683068150] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658870.733361493] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658871.631832750] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658871.690419131] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658872.622776451] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658872.671706120] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658872.722982010] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658873.624654944] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658873.670062736] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658874.622099747] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658874.673962967] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658874.725280844] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658875.623975675] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658875.673549309] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658876.631754666] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658876.696867408] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658876.770910960] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658877.636881858] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658877.703471556] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658878.631630859] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658878.692787813] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658878.757543252] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658879.652563031] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658879.717566328] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658880.625835017] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658880.683422227] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658880.735173139] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658881.622272983] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658881.676785901] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658882.639823875] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658882.699554252] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658882.763483133] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658883.633565377] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658883.716105545] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658884.626484308] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658884.682883272] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658884.730232662] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658885.632772543] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658885.685668544] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658886.636424557] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658886.691975315] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658886.744289815] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658887.629447713] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658887.686615336] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658888.627813922] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658888.680423230] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658888.730212757] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658889.639695217] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658889.706338566] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658890.629141560] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658890.683664356] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658890.742216164] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658891.626980754] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658891.686172100] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658892.629276793] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658892.680549348] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658892.733086855] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658893.633649682] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658893.692946285] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658894.628588154] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658894.682981590] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658894.734649781] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658895.625279564] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658895.678036228] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658896.626220083] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658896.679033562] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658896.731325832] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658897.633039102] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658897.697317074] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658898.628528911] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658898.683977019] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658898.737486263] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658899.632825645] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658899.694533599] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658900.631834657] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658900.686390686] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658900.746694599] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658901.622332918] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658901.674047595] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658902.622749328] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658902.671254087] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658902.724883222] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658903.625003202] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658903.675092106] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658904.627506420] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658904.675178913] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658904.741074652] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658905.626784667] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658905.682128581] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658906.633115652] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658906.691017341] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658906.741115803] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658907.636339180] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658907.691943038] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658908.628280384] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658908.687192342] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658908.744795206] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658909.623823115] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658909.678000189] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658910.634370537] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658910.689371745] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658910.751377553] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658911.629517171] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658911.684537354] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658912.630533687] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658912.684649679] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658912.739041572] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658913.628213119] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658913.684357721] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658914.631942754] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658914.684865897] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658914.733575468] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658915.623854030] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658915.677547936] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658916.626289408] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658916.681449821] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658916.731975498] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658917.630967676] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658917.699079436] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658918.633332694] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658918.691757546] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658918.752213233] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658919.625000287] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658919.680947072] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658920.616808952] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658920.673812431] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658920.726928444] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658921.630927724] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658921.680329794] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658922.630864334] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658922.689396635] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658922.740075728] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658923.626845381] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658923.681680820] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658924.627367058] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658924.679082227] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658924.728231626] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658925.628584439] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658925.684570086] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658926.631724955] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658926.686263733] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658926.754338123] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658927.634892731] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658927.688880576] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658928.636445605] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658928.699313017] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658928.753225692] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658929.626185853] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658929.682150330] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658930.626556397] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658930.681451064] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658930.739208965] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658931.621671361] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658931.672205973] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658932.627508056] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658932.686027151] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658932.744236563] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658933.633558709] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658933.687117443] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658934.631745833] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658934.684821069] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658934.732253854] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658935.625374242] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658935.673523391] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658936.623350525] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658936.673671801] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658936.735050914] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658937.624433623] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658937.678083837] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658938.627286592] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658938.674512024] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658938.728589752] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658939.633514657] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658939.686408455] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658940.626546909] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658940.683633151] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658940.739585435] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658941.628569906] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658941.680898643] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658942.625942627] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658942.674344425] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658942.724356217] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658943.636750564] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658943.687970612] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658944.624080046] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658944.675350847] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658944.723418054] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658945.625224161] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658945.686877583] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658946.630540545] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658946.684426878] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658946.742276760] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658947.631455728] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658947.686236363] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658948.624666306] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658948.675370384] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658948.725271310] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658949.622185496] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658949.676847623] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658950.624073358] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658950.674682109] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658950.724455486] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658951.636002526] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658951.692461811] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658952.629030656] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658952.682819898] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658952.728923605] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658953.627055126] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658953.673033179] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658954.632097373] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658954.697664130] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658954.759468323] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658955.621766231] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658955.679935726] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658956.626000023] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658956.676486418] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658956.725020521] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658957.621265394] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658957.682137435] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658958.638540952] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658958.706673930] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658958.771727410] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658959.625478964] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658959.679396996] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658960.628787767] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658960.675784332] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658960.734603706] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658961.617186813] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658961.667186871] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658962.636698223] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658962.685103268] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658962.741767685] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658963.625098319] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658963.685278815] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658964.631541959] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658964.680047259] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658964.728829656] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658965.621548983] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658965.670983119] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658966.625545892] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658966.676922039] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658966.727876984] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658967.621355874] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658967.676958718] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658968.629497268] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658968.682426593] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658968.732685713] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658969.622664297] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658969.677869302] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658970.630681280] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658970.684549810] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658970.732955034] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658971.624322118] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658971.674063106] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658972.621219410] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658972.679440071] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658972.731769040] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658973.630187080] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658973.698485095] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658974.630582165] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658974.680624874] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658974.730502234] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658975.624363725] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658975.674374835] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658976.627949622] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658976.677300263] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658976.721839921] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658977.624202587] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658977.675625300] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658978.620705106] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658978.679504192] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658978.728707491] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658979.625028213] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658979.677851029] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658980.616915865] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658980.675921444] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658980.728691843] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658981.623422531] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658981.682892965] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658982.631891305] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658982.694971961] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658982.746532101] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658983.636232797] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658983.700686956] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658984.631914922] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658984.688724169] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658984.741035745] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658985.629232955] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658985.683595462] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658986.638497680] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658986.708402491] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658986.764039037] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658987.619768716] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658987.669355255] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658988.624748747] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658988.676162442] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658988.722448827] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658989.630807582] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658989.688686647] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658990.624674435] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658990.670417368] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658990.719776925] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658991.620487111] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658991.664042751] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658992.628733515] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658992.690627684] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658992.744938717] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658993.626303352] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658993.686167789] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658994.617898678] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658994.659468876] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658994.705381968] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658995.621860742] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658995.667284995] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658996.615977956] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658996.659155843] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658996.708600729] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658997.620597803] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658997.661649628] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658998.626427198] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658998.675594951] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658998.722823829] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796658999.619974914] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796658999.666600730] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659000.618785622] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659000.665029619] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659000.711066371] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659001.625962525] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659001.676722105] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659002.627591425] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659002.676630848] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659002.730512352] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659003.628968057] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659003.688028228] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659004.625815368] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659004.679317957] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659004.728668729] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659005.623795305] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659005.671734924] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659006.618112562] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659006.671975002] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659006.717444168] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659007.619667895] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659007.662605396] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659008.621862969] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659008.681271788] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659008.731460839] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659009.619102840] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659009.667020869] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659010.617953326] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659010.670542057] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659010.718718747] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659011.622578106] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659011.673858637] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659012.617572524] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659012.660412653] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659012.703630004] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659013.624846699] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659013.678506672] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659014.619709933] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659014.662750495] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659014.709567367] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659015.628110613] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659015.671520972] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659016.621851098] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659016.666159116] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659016.714837659] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659017.623329961] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659017.675161324] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659018.617940204] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659018.665409448] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659018.711218126] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659019.615422387] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659019.662344343] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659020.626989241] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659020.677859488] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659020.729145509] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659021.626677836] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659021.681094034] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659022.620766990] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659022.673568077] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659022.722856013] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659023.622843884] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659023.662448919] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659024.620168954] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659024.671454704] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659024.723211558] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659025.636140740] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659025.687437348] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659026.628498327] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659026.678505309] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659026.727035896] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659027.623775130] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659027.676991249] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659028.620172228] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659028.674176229] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659028.722344223] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659029.625217140] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659029.674831583] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659030.640626382] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659030.696929818] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659030.755501172] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659031.619366553] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659031.668794780] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659032.615097132] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659032.658645759] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659032.708627865] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659033.621558789] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659033.665733900] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659034.617467427] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659034.666665485] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659034.716523631] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659035.621963279] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659035.666680627] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659036.626632874] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659036.672369017] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659036.725407123] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659037.625976447] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659037.679843636] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659038.635265279] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659038.683111525] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659038.734153039] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659039.626779818] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659039.683638849] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659040.620153674] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659040.666844642] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659040.713962083] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659041.619191781] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659041.666852290] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659042.620537907] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659042.667565691] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659042.714145412] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659043.619903401] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659043.665677795] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659044.618210398] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659044.668032376] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659044.710506224] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659045.625452945] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659045.674393586] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659046.622265163] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659046.667983313] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659046.713855138] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659047.643375151] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659047.716747830] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659048.619354150] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659048.672969018] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659048.722628654] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659049.630072367] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659049.680343211] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659050.624761537] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659050.679593891] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659050.743878856] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659051.643129166] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659051.708065391] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659052.616558244] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659052.678747904] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659052.733238040] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659053.624717767] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659053.677788623] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659054.626688252] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659054.671336043] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659054.718207024] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659055.624255343] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659055.680987327] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659056.620956094] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659056.665362514] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659056.717836763] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659057.637347508] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659057.708485182] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659058.644079758] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659058.715258157] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659058.783859731] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659059.634284901] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659059.680893948] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659060.627878326] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659060.682853554] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659060.738514526] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659061.624844279] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659061.672558910] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659062.626531507] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659062.682197882] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659062.738575267] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659063.624644534] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659063.676073039] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659064.620560846] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659064.669169769] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659064.718900178] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659065.623069584] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659065.670198996] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659066.623022258] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659066.674027927] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659066.720354928] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659067.633276035] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659067.682312833] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659068.627387550] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659068.676661690] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659068.726903429] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659069.627225843] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659069.685533878] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659070.627144386] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659070.681551789] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659070.729903442] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659071.617277477] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659071.666535326] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659072.630879496] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659072.686228369] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659072.744019742] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659073.624215581] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659073.681733016] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659074.620863543] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659074.665754966] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659074.716146694] [traffic_coordinator]: robot_5 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659075.620434408] [traffic_coordinator]: robot_1 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659075.670297472] [traffic_coordinator]: robot_2 yielding to robot_3.
+[traffic_coordinator-19] [INFO] [1796659076.615333418] [traffic_coordinator]: robot_3 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659076.663177430] [traffic_coordinator]: robot_4 yielding to robot_2.
+[traffic_coordinator-19] [INFO] [1796659076.709637658] [traffic_coordinator]: robot_5 yielding to robot_2.
+[robot_state_publisher-2] [INFO] [1796659076.806452006] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-6] [INFO] [1796659076.806902763] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-10] [INFO] [1796659076.807223800] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-4] [INFO] [1796659076.807731254] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-8] [INFO] [1796659076.811255705] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 6020]
+[INFO] [robot_state_publisher-6]: process has finished cleanly [pid 6028]
+[INFO] [robot_state_publisher-10]: process has finished cleanly [pid 6036]
+[INFO] [robot_state_publisher-4]: process has finished cleanly [pid 6024]
+[INFO] [robot_state_publisher-8]: process has finished cleanly [pid 6032]
+[INFO] [fleet_manager-12]: process has finished cleanly [pid 6040]
+[INFO] [navigation_controller-23]: process has finished cleanly [pid 6072]
+[status_simulator-15] Traceback (most recent call last):
+[status_simulator-15]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-17] Traceback (most recent call last):
+[status_simulator-17]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-13] Traceback (most recent call last):
+[status_simulator-13]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-14] Traceback (most recent call last):
+[status_simulator-14]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-16] Traceback (most recent call last):
+[status_simulator-16]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[status_simulator-17]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-17]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[status_simulator-15]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-15]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[status_simulator-13]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-13]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[status_simulator-14]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-14]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[status_simulator-16]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-16]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[traffic_coordinator-19] Traceback (most recent call last):
+[traffic_coordinator-19]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/traffic_coordinator", line 33, in <module>
+[status_simulator-17]     rclpy.spin(node)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-17]     executor.spin_once()
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-17]     self._spin_once_impl(timeout_sec)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-15]     rclpy.spin(node)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-15]     executor.spin_once()
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-15]     self._spin_once_impl(timeout_sec)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-13]     rclpy.spin(node)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-13]     executor.spin_once()
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-13]     self._spin_once_impl(timeout_sec)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-16]     rclpy.spin(node)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-16]     executor.spin_once()
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-16]     self._spin_once_impl(timeout_sec)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-17]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-15]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-15]     return next(self._cb_iter)
+[status_simulator-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-15]     raise ExternalShutdownException()
+[status_simulator-15] rclpy.executors.ExternalShutdownException
+[status_simulator-13]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-13]     return next(self._cb_iter)
+[status_simulator-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-13]     raise ExternalShutdownException()
+[status_simulator-13] rclpy.executors.ExternalShutdownException
+[status_simulator-16]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-16]     return next(self._cb_iter)
+[status_simulator-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-16]     raise ExternalShutdownException()
+[status_simulator-16] rclpy.executors.ExternalShutdownException
+[status_simulator-17]     return next(self._cb_iter)
+[status_simulator-17]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[status_simulator-17]     raise ExternalShutdownException()
+[status_simulator-17] rclpy.executors.ExternalShutdownException
+[status_simulator-14]     rclpy.spin(node)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-14]     executor.spin_once()
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-14]     self._spin_once_impl(timeout_sec)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-14]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-14]     return next(self._cb_iter)
+[status_simulator-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 653, in _wait_for_ready_callbacks
+[traffic_coordinator-19]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'traffic_coordinator')())
+[traffic_coordinator-19]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/traffic_coordinator_node.py", line 49, in main
+[status_simulator-14]     wait_set = _rclpy.WaitSet(
+[status_simulator-14] rclpy._rclpy_pybind11.RCLError: failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130
+[traffic_coordinator-19]     rclpy.spin(node)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[traffic_coordinator-19]     executor.spin_once()
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[traffic_coordinator-19]     self._spin_once_impl(timeout_sec)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[traffic_coordinator-19]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[traffic_coordinator-19]     return next(self._cb_iter)
+[traffic_coordinator-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[traffic_coordinator-19]     raise ExternalShutdownException()
+[traffic_coordinator-19] rclpy.executors.ExternalShutdownException
+[warehouse_map_server-18] Traceback (most recent call last):
+[warehouse_map_server-18]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/warehouse_map_server", line 33, in <module>
+[navigation_controller-21] Traceback (most recent call last):
+[navigation_controller-21]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller", line 33, in <module>
+[warehouse_map_server-18]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'warehouse_map_server')())
+[warehouse_map_server-18]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/map_server.py", line 35, in main
+[navigation_controller-21]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'navigation_controller')())
+[navigation_controller-21]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/navigation_controller_node.py", line 173, in main
+[navigation_controller-21]     rclpy.spin(node)
+[navigation_controller-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[navigation_controller-21]     executor.spin_once()
+[navigation_controller-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[navigation_controller-21]     self._spin_once_impl(timeout_sec)
+[navigation_controller-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[navigation_controller-21]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[navigation_controller-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[navigation_controller-21]     return next(self._cb_iter)
+[navigation_controller-21]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[navigation_controller-21]     raise ExternalShutdownException()
+[navigation_controller-21] rclpy.executors.ExternalShutdownException
+[warehouse_map_server-18]     rclpy.spin(node)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[warehouse_map_server-18]     executor.spin_once()
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[warehouse_map_server-18]     self._spin_once_impl(timeout_sec)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[warehouse_map_server-18]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[warehouse_map_server-18]     return next(self._cb_iter)
+[warehouse_map_server-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[warehouse_map_server-18]     raise ExternalShutdownException()
+[warehouse_map_server-18] rclpy.executors.ExternalShutdownException
+[navigation_controller-24] Traceback (most recent call last):
+[navigation_controller-24]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller", line 33, in <module>
+[navigation_controller-20] Traceback (most recent call last):
+[navigation_controller-20]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller", line 33, in <module>
+[ERROR] [status_simulator-15]: process has died [pid 6046, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_3 --params-file /tmp/launch_params_hqgqscku'].
+[navigation_controller-20]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'navigation_controller')())
+[navigation_controller-20]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/navigation_controller_node.py", line 173, in main
+[ERROR] [status_simulator-16]: process has died [pid 6048, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_4 --params-file /tmp/launch_params_gnmzg36f'].
+[ERROR] [status_simulator-14]: process has died [pid 6044, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_2 --params-file /tmp/launch_params_wuk7t0cv'].
+[ERROR] [status_simulator-17]: process has died [pid 6050, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_5 --params-file /tmp/launch_params_ome3bqmc'].
+[navigation_controller-24]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'navigation_controller')())
+[navigation_controller-24]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/navigation_controller_node.py", line 173, in main
+[ERROR] [traffic_coordinator-19]: process has died [pid 6062, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/traffic_coordinator --ros-args --params-file /tmp/launch_params_2rvxe1gn'].
+[navigation_controller-20]     rclpy.spin(node)
+[navigation_controller-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[navigation_controller-20]     executor.spin_once()
+[navigation_controller-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[navigation_controller-20]     self._spin_once_impl(timeout_sec)
+[navigation_controller-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[navigation_controller-20]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[navigation_controller-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[navigation_controller-20]     return next(self._cb_iter)
+[navigation_controller-20]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[navigation_controller-20]     raise ExternalShutdownException()
+[navigation_controller-20] rclpy.executors.ExternalShutdownException
+[navigation_controller-24]     rclpy.spin(node)
+[navigation_controller-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[navigation_controller-24]     executor.spin_once()
+[navigation_controller-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[navigation_controller-24]     self._spin_once_impl(timeout_sec)
+[navigation_controller-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[navigation_controller-24]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[navigation_controller-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[navigation_controller-24]     return next(self._cb_iter)
+[navigation_controller-24]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[navigation_controller-24]     raise ExternalShutdownException()
+[navigation_controller-24] rclpy.executors.ExternalShutdownException
+[ERROR] [status_simulator-13]: process has died [pid 6042, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_1 --params-file /tmp/launch_params_nq9xv9qb'].
+[ERROR] [warehouse_map_server-18]: process has died [pid 6052, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/warehouse_map_server --ros-args'].
+[ERROR] [navigation_controller-21]: process has died [pid 6068, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller --ros-args -r __node:=navigation_controller -r __ns:=/robot_2 --params-file /tmp/launch_params_remckxuc'].
+[ERROR] [navigation_controller-20]: process has died [pid 6066, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller --ros-args -r __node:=navigation_controller -r __ns:=/robot_1 --params-file /tmp/launch_params_ion55ap1'].
+[ERROR] [navigation_controller-24]: process has died [pid 6074, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller --ros-args -r __node:=navigation_controller -r __ns:=/robot_5 --params-file /tmp/launch_params_rsf8yqca'].
+[navigation_controller-22] Traceback (most recent call last):
+[navigation_controller-22]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller", line 33, in <module>
+[navigation_controller-22]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'navigation_controller')())
+[navigation_controller-22]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/navigation_controller_node.py", line 173, in main
+[navigation_controller-22]     rclpy.spin(node)
+[navigation_controller-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[navigation_controller-22]     executor.spin_once()
+[navigation_controller-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[navigation_controller-22]     self._spin_once_impl(timeout_sec)
+[navigation_controller-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[navigation_controller-22]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[navigation_controller-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[navigation_controller-22]     return next(self._cb_iter)
+[navigation_controller-22]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[navigation_controller-22]     raise ExternalShutdownException()
+[navigation_controller-22] rclpy.executors.ExternalShutdownException
+[ERROR] [navigation_controller-22]: process has died [pid 6070, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/navigation_controller --ros-args -r __node:=navigation_controller -r __ns:=/robot_3 --params-file /tmp/launch_params_kjadjcl6'].
+[INFO] [gzserver-1]: process has finished cleanly [pid 6018]
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;36m[0m[1;32m[0m
+[gzserver-1] [1;33m[0m[1;31m[0m

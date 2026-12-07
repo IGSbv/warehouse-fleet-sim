@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<!-- Person-sized moving obstacle for tools/run_dynamic_obstacle_tests.sh.
+     Driven by /dyn_obs/cmd_vel through the planar-move plugin; it is blind
+     (it never avoids robots). Radius 0.25 m, height 1.7 m. -->
+<sdf version="1.6">
+  <model name="dyn_obs">
+    <static>false</static>
+    <link name="body">
+      <pose>0 0 0 0 0 0</pose>
+      <inertial>
+        <mass>70.0</mass>
+        <inertia><ixx>50.0</ixx><iyy>50.0</iyy><izz>2.2</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia>
+      </inertial>
+      <collision name="collision">
+        <geometry><cylinder><radius>0.25</radius><length>1.7</length></cylinder></geometry>
+        <surface><friction><ode><mu>0.0</mu><mu2>0.0</mu2></ode></friction></surface>
+      </collision>
+      <visual name="visual">
+        <geometry><cylinder><radius>0.25</radius><length>1.7</length></cylinder></geometry>
+        <material><ambient>0.9 0.1 0.1 1</ambient><diffuse>0.9 0.1 0.1 1</diffuse></material>
+      </visual>
+    </link>
+    <plugin name="dyn_obs_planar_move" filename="libgazebo_ros_planar_move.so">
+      <ros><namespace>/dyn_obs</namespace></ros>
+      <update_rate>50</update_rate>
+      <publish_rate>25</publish_rate>
+      <publish_odom>true</publish_odom>
+      <publish_odom_tf>false</publish_odom_tf>
+      <odometry_frame>dyn_obs/odom</odometry_frame>
+      <robot_base_frame>dyn_obs/body</robot_base_frame>
+    </plugin>
+  </model>
+</sdf>

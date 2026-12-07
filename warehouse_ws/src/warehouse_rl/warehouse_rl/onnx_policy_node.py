@@ -1,0 +1,499 @@
+"""Safety-bounded ONNX local planner for a namespaced warehouse robot.
+
+The learned policy follows short A* waypoints. Independent LiDAR guards,
+traffic permission, input freshness checks, and task-result reporting remain
+active if the policy emits an unsafe or non-finite action.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+from math import atan2, cos, isclose, pi, sin, sqrt
+from pathlib import Path
+from time import monotonic
+
+import numpy as np
+import rclpy
+from geometry_msgs.msg import PoseStamped, Twist
+from nav_msgs.msg import Odometry, Path as PathMessage
+from rclpy.node import Node
+from rclpy.qos import DurabilityPolicy, QoSProfile, ReliabilityPolicy, qos_profile_sensor_data
+from sensor_msgs.msg import LaserScan
+from std_msgs.msg import Bool
+from warehouse_interfaces.msg import RobotStatus, Task, TaskResult
+from warehouse_navigation.grid_map import WarehouseGridMap
+
+from . import safety_shield
+from .environment import EnvironmentConfig, observation_size
+from .safety_shield import LidarSafetyShieldConfig, apply_lidar_safety_shield
+
+
+BASE_OBSERVATION_SIZE = 41
+TEMPORAL_LIDAR_BINS = 36
+TEMPORAL_OBSERVATION_SIZE = BASE_OBSERVATION_SIZE + TEMPORAL_LIDAR_BINS
+
+
+def _yaw(quaternion) -> float:
+    return atan2(2.0 * (quaternion.w * quaternion.z + quaternion.x * quaternion.y),
+                 1.0 - 2.0 * (quaternion.y ** 2 + quaternion.z ** 2))
+
+
+def _sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open('rb') as model_file:
+        for block in iter(lambda: model_file.read(1024 * 1024), b''):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+class OnnxPolicyNode(Node):
+    def __init__(self) -> None:
+        super().__init__('onnx_policy_node')
+        self.declare_parameter('model_path', '')
+        self.declare_parameter('robot_id', 'robot_1')
+        self.declare_parameter('control_rate_hz', 10.0)
+        self.declare_parameter('data_timeout_s', 0.75)
+        self.declare_parameter('stop_distance', 0.42)
+        self.declare_parameter('slow_distance', 0.85)
+        self.declare_parameter('safety_turn_speed', 0.65)
+        self.declare_parameter('robot_radius', 0.29)
+        self.declare_parameter('collision_envelope_margin', 0.10)
+        # These defaults are the static-warehouse production values recorded
+        # in the composed-controller certificate. Launch files also pass them
+        # explicitly so configuration drift fails visibly at the gate.
+        self.declare_parameter('enable_ttc', False)
+        self.declare_parameter('ttc_threshold', 0.80)
+        self.declare_parameter('min_closing_speed', 0.05)
+        self.declare_parameter('max_plausible_speed', 3.0)
+        self.declare_parameter('history_length', 3)
+        self.declare_parameter('provider', 'cpu')
+        self.declare_parameter('require_validation', True)
+        self.robot_id = str(self.get_parameter('robot_id').value)
+        self.config = EnvironmentConfig()
+        model_path = Path(str(self.get_parameter('model_path').value))
+        if not model_path.is_file():
+            raise ValueError(f'model_path does not exist: {model_path}')
+        if bool(self.get_parameter('require_validation').value):
+            self._verify_validation(model_path)
+        try:
+            import onnxruntime as ort
+        except ModuleNotFoundError as error:
+            raise RuntimeError('Install ONNX Runtime: python3 -m pip install --user onnxruntime.') from error
+        provider = str(self.get_parameter('provider').value).lower()
+        available = ort.get_available_providers()
+        providers = (['CUDAExecutionProvider', 'CPUExecutionProvider']
+                     if provider == 'cuda' and 'CUDAExecutionProvider' in available
+                     else ['CPUExecutionProvider'])
+        self.session = ort.InferenceSession(str(model_path), providers=providers)
+        model_input, model_output = self.session.get_inputs()[0], self.session.get_outputs()[0]
+        input_size = model_input.shape[-1]
+        output_size = model_output.shape[-1]
+        if input_size not in (TEMPORAL_OBSERVATION_SIZE, str(TEMPORAL_OBSERVATION_SIZE)) or output_size not in (2, '2'):
+            raise ValueError(f'Policy contract mismatch: input={model_input.shape}, output={model_output.shape}')
+        self.input_name = model_input.name
+        self.grid = WarehouseGridMap()
+        self.pose: tuple[float, float, float] | None = None
+        self.velocity = np.zeros(2, dtype=np.float32)
+        self.battery = 1.0
+        self.goal: PoseStamped | None = None
+        self.dropoff_goal: PoseStamped | None = None
+        self.pending_goal: PoseStamped | None = None
+        self.waypoints: list[PoseStamped] = []
+        self.waypoint_index = 0
+        self.active_task_id = ''
+        self.ranges: np.ndarray | None = None
+        self.scan_angles: np.ndarray | None = None
+        self.history_length = int(self.get_parameter('history_length').value)
+        self.lidar_history = np.zeros((self.history_length, TEMPORAL_LIDAR_BINS), dtype=np.float32)
+        self.history_index = 0
+        self.history_primed = False
+        self.shield_previous_scan_at = 0.0
+        # The 77-input policy appends one normalized temporal channel per
+        # resampled LiDAR ray.  The first valid control cycle uses zero deltas;
+        # later cycles use current_scan - previous_scan.
+        self.previous_lidar_bins: np.ndarray | None = None
+        self.last_odom_at = 0.0
+        self.last_scan_at = 0.0
+        self.traffic_permitted = True
+        self._watchdog_announced = False
+        self._last_shield_log_at = 0.0
+
+        assignment_qos = QoSProfile(
+            depth=1, reliability=ReliabilityPolicy.RELIABLE,
+            durability=DurabilityPolicy.TRANSIENT_LOCAL,
+        )
+        self.command_publisher = self.create_publisher(Twist, 'cmd_vel', 10)
+        self.path_publisher = self.create_publisher(PathMessage, 'global_path', 10)
+        self.result_publisher = self.create_publisher(TaskResult, 'task_result', 10)
+        self.create_subscription(Odometry, 'odom', self._on_odom, qos_profile_sensor_data)
+        self.create_subscription(LaserScan, 'scan', self._on_scan, qos_profile_sensor_data)
+        self.create_subscription(RobotStatus, 'status', self._on_status, 10)
+        self.create_subscription(PoseStamped, 'navigation_goal', self._on_non_task_goal, assignment_qos)
+        self.create_subscription(PoseStamped, 'charging_goal', self._on_non_task_goal, assignment_qos)
+        self.create_subscription(Task, 'assigned_task', self._on_task, assignment_qos)
+        self.create_subscription(Bool, 'traffic_permitted', self._on_permission, 10)
+        self.create_timer(1.0 / float(self.get_parameter('control_rate_hz').value), self._control)
+        self.get_logger().info(
+            f'Loaded validated policy {model_path.name} with {self.session.get_providers()[0]}.')
+
+    def _verify_validation(self, model_path: Path) -> None:
+        validation_path = model_path.with_suffix('.validation.json')
+        if not validation_path.is_file():
+            raise ValueError(f'Missing policy validation report: {validation_path}')
+        report = json.loads(validation_path.read_text(encoding='utf-8'))
+        if report.get('status') != 'PASS' or report.get('model_sha256') != _sha256(model_path):
+            raise ValueError(f'Policy has no matching PASS validation: {validation_path}')
+        if report.get('observation_size') != TEMPORAL_OBSERVATION_SIZE or report.get('action_size') != 2:
+            raise ValueError(f'Validation report has an incompatible observation/action contract: {validation_path}')
+        certification_scope = report.get('certification_scope')
+        accepted_scopes = {
+            'onnx_plus_ros_safety_shield',
+            'onnx_plus_static_ros_safety_shield',
+        }
+        if certification_scope not in accepted_scopes:
+            raise ValueError('Policy must be certified as a composed ONNX plus ROS safety-shield controller.')
+        if report.get('schema_version') != 3:
+            raise ValueError('Policy requires the fault-attribution certification schema version 3.')
+        attribution = report.get('fault_attribution')
+        if not isinstance(attribution, dict) or not attribution.get('enabled') or not attribution.get('physical_contacts_retained'):
+            raise ValueError('Validation report has no auditable hard-stop fault attribution.')
+        thresholds = report.get('thresholds')
+        if (not isinstance(thresholds, dict)
+                or float(thresholds.get('min_clear_success', 0.0)) < 0.90
+                or float(thresholds.get('max_collision_rate', 1.0)) > 0.10
+                or (certification_scope == 'onnx_plus_ros_safety_shield'
+                    and float(thresholds.get('min_obstacle_success', 0.0)) < 0.20)):
+            raise ValueError('Validation report used weaker than approved acceptance thresholds.')
+        if certification_scope == 'onnx_plus_static_ros_safety_shield':
+            constraints = report.get('deployment_constraints')
+            if (not isinstance(constraints, dict)
+                    or not constraints.get('static_obstacles_only')
+                    or constraints.get('ttc_enabled')
+                    or constraints.get('dynamic_obstacle_stage_is_gating')
+                    or report.get('gating_stages') != ['clear']):
+                raise ValueError('Static-only certification constraints are missing or inconsistent.')
+        shield_report = report.get('safety_shield')
+        if not isinstance(shield_report, dict):
+            raise ValueError('Validation report has no safety-shield evidence.')
+        deployed_shield_source = Path(safety_shield.__file__).resolve()
+        if shield_report.get('source_sha256') != _sha256(deployed_shield_source):
+            raise ValueError('Certified and deployed safety-shield source hashes do not match.')
+        certified_parameters = shield_report.get('parameters')
+        expected_parameters = {
+            **self._shield_config().to_dict(),
+            'max_linear_speed': self.config.max_linear_speed,
+            'max_angular_speed': self.config.max_angular_speed,
+        }
+        if not isinstance(certified_parameters, dict) or set(certified_parameters) != set(expected_parameters):
+            raise ValueError('Certified safety-shield parameter contract is incomplete.')
+        mismatches = {
+            name: {'certified': certified_parameters[name], 'deployed': value}
+            for name, value in expected_parameters.items()
+            if not isclose(
+                float(certified_parameters[name]), float(value),
+                rel_tol=0.0, abs_tol=1.0e-9,
+            )
+        }
+        if mismatches:
+            raise ValueError(
+                'Certified and deployed safety-shield parameters do not match: '
+                f'{mismatches}')
+
+    def _shield_config(self) -> LidarSafetyShieldConfig:
+        stop_distance = float(self.get_parameter('stop_distance').value)
+        return LidarSafetyShieldConfig(
+            stop_distance=stop_distance,
+            slow_distance=max(stop_distance + 0.01, float(self.get_parameter('slow_distance').value)),
+            safety_turn_speed=float(self.get_parameter('safety_turn_speed').value),
+            robot_radius=float(self.get_parameter('robot_radius').value),
+            collision_envelope_margin=float(self.get_parameter('collision_envelope_margin').value),
+            enable_ttc=bool(self.get_parameter('enable_ttc').value),
+            ttc_threshold=float(self.get_parameter('ttc_threshold').value),
+            min_closing_speed=float(self.get_parameter('min_closing_speed').value),
+            max_plausible_speed=float(self.get_parameter('max_plausible_speed').value),
+            history_length=int(self.get_parameter('history_length').value),
+        )
+
+    def _on_odom(self, message: Odometry) -> None:
+        position = message.pose.pose.position
+        first_pose = self.pose is None
+        self.pose = (position.x, position.y, _yaw(message.pose.pose.orientation))
+        self.velocity[:] = (message.twist.twist.linear.x, message.twist.twist.angular.z)
+        self.last_odom_at = monotonic()
+        if first_pose and self.pending_goal is not None:
+            pending, self.pending_goal = self.pending_goal, None
+            self._plan_to(pending)
+
+    def _on_scan(self, message: LaserScan) -> None:
+        values = np.asarray(message.ranges, dtype=np.float32)
+        if values.size < self.config.lidar_bins or not np.isfinite(message.angle_increment):
+            self.ranges = None
+            self.previous_lidar_bins = None
+            self.lidar_history.fill(0.0)
+            self.history_primed = False
+            self.history_index = 0
+            self.shield_previous_scan_at = 0.0
+            return
+        maximum = float(message.range_max) if np.isfinite(message.range_max) else self.config.lidar_max_range
+        invalid = np.isnan(values) | (values < message.range_min)
+        values[np.isposinf(values)] = maximum
+        values[np.isneginf(values) | invalid] = 0.0
+        next_ranges = np.clip(values, 0.0, min(maximum, self.config.lidar_max_range))
+        next_angles = message.angle_min + np.arange(values.size, dtype=np.float32) * message.angle_increment
+        scan_time = monotonic()
+        same_scan_layout = (
+            self.ranges is not None
+            and self.scan_angles is not None
+            and self.ranges.shape == next_ranges.shape
+            and np.allclose(self.scan_angles, next_angles, rtol=0.0, atol=1.0e-6)
+        )
+        if same_scan_layout:
+            self.shield_previous_scan_at = self.last_scan_at
+        else:
+            self.history_primed = False
+            self.history_index = 0
+            self.shield_previous_scan_at = 0.0
+        self.ranges = next_ranges
+        self.scan_angles = next_angles
+        self.last_scan_at = scan_time
+
+    def _on_status(self, message: RobotStatus) -> None:
+        self.battery = float(np.clip(message.battery_percentage / 100.0, 0.0, 1.0))
+
+    def _on_permission(self, message: Bool) -> None:
+        self.traffic_permitted = bool(message.data)
+
+    def _on_non_task_goal(self, message: PoseStamped) -> None:
+        self.active_task_id = ''
+        self.dropoff_goal = None
+        self._plan_to(message)
+
+    def _on_task(self, task: Task) -> None:
+        self.active_task_id = task.task_id
+        self.dropoff_goal = task.dropoff_pose
+        self.get_logger().info(
+            f'Received task {task.task_id!r}: pickup=('
+            f'{task.pickup_pose.pose.position.x:.2f}, {task.pickup_pose.pose.position.y:.2f}), '
+            f'dropoff=({task.dropoff_pose.pose.position.x:.2f}, '
+            f'{task.dropoff_pose.pose.position.y:.2f}).')
+        self._plan_to(task.pickup_pose)
+
+    def _plan_to(self, final_goal: PoseStamped) -> None:
+        expected_frame = f'{self.robot_id}/odom'
+        if final_goal.header.frame_id not in ('', expected_frame):
+            self._fail_task(f'Goal frame {final_goal.header.frame_id!r} is not {expected_frame!r}.')
+            return
+        if self.pose is None:
+            self.pending_goal = final_goal
+            return
+        cells = self.grid.astar(
+            self.grid.world_to_cell(self.pose[0], self.pose[1]),
+            self.grid.world_to_cell(final_goal.pose.position.x, final_goal.pose.position.y),
+        )
+        if not cells:
+            self._fail_task('No collision-free A* route to goal.')
+            return
+        path = PathMessage()
+        path.header.stamp = self.get_clock().now().to_msg()
+        path.header.frame_id = expected_frame
+        self.waypoints = []
+        for cell in cells[1:]:
+            x_position, y_position = self.grid.cell_to_world(cell)
+            waypoint = PoseStamped()
+            waypoint.header = path.header
+            waypoint.pose.position.x = x_position
+            waypoint.pose.position.y = y_position
+            waypoint.pose.orientation.w = 1.0
+            self.waypoints.append(waypoint)
+            path.poses.append(waypoint)
+        exact_goal = PoseStamped()
+        exact_goal.header = path.header
+        exact_goal.pose = final_goal.pose
+        self.waypoints.append(exact_goal)
+        path.poses.append(exact_goal)
+        self.waypoint_index = 0
+        self.goal = self.waypoints[0]
+        self.path_publisher.publish(path)
+        self.get_logger().info(
+            f'Planned {len(self.waypoints)} waypoints to '
+            f'({final_goal.pose.position.x:.2f}, {final_goal.pose.position.y:.2f}).')
+
+    def _control(self) -> None:
+        timeout = float(self.get_parameter('data_timeout_s').value)
+        now = monotonic()
+        ready = (self.pose is not None and self.goal is not None and self.ranges is not None and
+                 now - self.last_odom_at <= timeout and now - self.last_scan_at <= timeout)
+        if not ready or not self.traffic_permitted:
+            # Do not compare a newly resumed scan with data captured before a
+            # watchdog or traffic stop; the elapsed interval is not one
+            # control period and would produce a misleading velocity cue.
+            self.previous_lidar_bins = None
+            self.history_primed = False
+            self.history_index = 0
+            self.shield_previous_scan_at = 0.0
+            self._stop()
+            if not ready and not self._watchdog_announced:
+                self.get_logger().warning('Motion inhibited: waiting for fresh odometry, LiDAR, and goal data.')
+                self._watchdog_announced = True
+            return
+        self._watchdog_announced = False
+        if self._at_goal():
+            self._advance_waypoint_or_mission()
+            return
+        state, front_clearance = self._observation()
+        action = np.asarray(self.session.run(None, {self.input_name: state[None, :]})[0][0], dtype=np.float32)
+        if action.shape != (2,) or not np.isfinite(action).all():
+            self.get_logger().error('Policy emitted an invalid action; stopping robot.')
+            self._stop()
+            return
+        command = Twist()
+        command.linear.x = float((np.clip(action[0], -1.0, 1.0) + 1.0) * 0.5 * self.config.max_linear_speed)
+        command.angular.z = float(np.clip(action[1], -1.0, 1.0) * self.config.max_angular_speed)
+        self._apply_lidar_safety(command, front_clearance)
+        self.command_publisher.publish(command)
+
+    def _advance_waypoint_or_mission(self) -> None:
+        self.waypoint_index += 1
+        if self.waypoint_index < len(self.waypoints):
+            self.goal = self.waypoints[self.waypoint_index]
+            return
+        if self.dropoff_goal is not None:
+            next_goal, self.dropoff_goal = self.dropoff_goal, None
+            self.get_logger().info(
+                f'Task {self.active_task_id!r} pickup reached; planning drop-off.')
+            self._plan_to(next_goal)
+            return
+        self.goal = None
+        self.waypoints = []
+        self._stop()
+        if self.active_task_id:
+            self.get_logger().info(
+                f'Task {self.active_task_id!r} drop-off reached; reporting success.')
+            self._publish_result(TaskResult.SUCCEEDED, 'Pickup and drop-off goals reached.')
+
+    def _apply_lidar_safety(self, command: Twist, front_clearance: float) -> None:
+        shield_config = self._shield_config()
+        shield_ranges, shield_angles = self._policy_scan(self.ranges)
+        
+        self.lidar_history[self.history_index] = shield_ranges
+        if not self.history_primed and self.history_index == self.history_length - 1:
+            self.history_primed = True
+            
+        shield_delta_time = (
+            self.last_scan_at - self.shield_previous_scan_at
+            if self.shield_previous_scan_at > 0.0 else None
+        )
+        
+        shielded = apply_lidar_safety_shield(
+            command.linear.x,
+            command.angular.z,
+            shield_ranges,
+            shield_angles,
+            self.config.max_linear_speed,
+            shield_config,
+            history_buffer=self.lidar_history if self.history_primed else None,
+            head_index=self.history_index,
+            delta_time_s=shield_delta_time,
+        )
+        
+        self.history_index = (self.history_index + 1) % self.history_length
+        if abs(shielded.front_clearance - front_clearance) > 1.0e-5:
+            raise RuntimeError('LiDAR safety shield and observation front-clearance calculations diverged.')
+        command.linear.x = shielded.linear_velocity
+        command.angular.z = shielded.angular_velocity
+        now = monotonic()
+        if shielded.hard_stopped and now - self._last_shield_log_at >= 2.0:
+            reasons = []
+            if shielded.ttc_emergency:
+                reasons.append(f'TTC={shielded.minimum_ttc:.3f}s')
+            if shielded.envelope_emergency:
+                reasons.append('footprint-envelope intrusion')
+            self.get_logger().warning(
+                'Safety shield hard stop: ' + ', '.join(reasons))
+            self._last_shield_log_at = now
+
+    def _policy_scan(self, ranges: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+        """Resample a dense ROS scan to the certified 36-ray shield contract."""
+        target_angles = np.linspace(
+            -pi, pi, self.config.lidar_bins, endpoint=False, dtype=np.float32
+        )
+        differences = np.abs(np.arctan2(
+            np.sin(self.scan_angles[:, None] - target_angles[None, :]),
+            np.cos(self.scan_angles[:, None] - target_angles[None, :]),
+        ))
+        return ranges[np.argmin(differences, axis=0)], target_angles
+
+    def _observation(self) -> tuple[np.ndarray, float]:
+        x_position, y_position, yaw = self.pose
+        delta_x = self.goal.pose.position.x - x_position
+        delta_y = self.goal.pose.position.y - y_position
+        goal_body = np.array([cos(yaw) * delta_x + sin(yaw) * delta_y,
+                              -sin(yaw) * delta_x + cos(yaw) * delta_y], dtype=np.float32)
+        bins, target_angles = self._policy_scan(self.ranges)
+        front = bins[np.abs(target_angles) <= 0.35]
+        front_clearance = float(np.min(front)) if front.size else 0.0
+        if self.previous_lidar_bins is None:
+            lidar_delta = np.zeros(self.config.lidar_bins, dtype=np.float32)
+        else:
+            lidar_delta = bins - self.previous_lidar_bins
+        self.previous_lidar_bins = bins.copy()
+
+        # Preserve the exact original 41-value prefix so a transferred actor
+        # can copy its old first-layer weights unchanged.  The 36 temporal
+        # values are normalized by the same maximum range as the scan bins.
+        base_state = np.concatenate((
+            goal_body / self.config.lidar_max_range,
+            bins / self.config.lidar_max_range,
+            np.array([
+                self.velocity[0] / self.config.max_linear_speed,
+                self.velocity[1] / self.config.max_angular_speed,
+            ], dtype=np.float32),
+            np.array([self.battery], dtype=np.float32),
+        ))
+        state = np.concatenate((
+            base_state,
+            lidar_delta / self.config.lidar_max_range,
+        )).astype(np.float32)
+        if state.size != observation_size(self.config) or not np.isfinite(state).all():
+            raise RuntimeError(f'Invalid policy observation with size {state.size}.')
+        return state, front_clearance
+
+    def _at_goal(self) -> bool:
+        x_position, y_position, _yaw_value = self.pose
+        return sqrt((self.goal.pose.position.x - x_position) ** 2 +
+                    (self.goal.pose.position.y - y_position) ** 2) <= self.config.goal_tolerance
+
+    def _fail_task(self, reason: str) -> None:
+        self.get_logger().error(reason)
+        self.goal = None
+        self.waypoints = []
+        self._stop()
+        if self.active_task_id:
+            self._publish_result(TaskResult.FAILED, reason)
+
+    def _publish_result(self, outcome: int, message: str) -> None:
+        result = TaskResult()
+        result.task_id = self.active_task_id
+        result.robot_id = self.robot_id
+        result.outcome = outcome
+        result.message = message
+        result.stamp = self.get_clock().now().to_msg()
+        self.result_publisher.publish(result)
+        self.active_task_id = ''
+
+    def _stop(self) -> None:
+        self.command_publisher.publish(Twist())
+
+
+def main(args=None) -> None:
+    rclpy.init(args=args)
+    node = OnnxPolicyNode()
+    try:
+        rclpy.spin(node)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        node.destroy_node()
+        if rclpy.ok():
+            rclpy.shutdown()

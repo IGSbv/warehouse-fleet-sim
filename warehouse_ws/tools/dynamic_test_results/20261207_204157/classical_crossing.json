@@ -1,0 +1,66 @@
+{
+ "scenario": "crossing",
+ "controller": "classical",
+ "verdict": "FAIL_COLLISION",
+ "tasks_total": 1,
+ "tasks_succeeded": 1,
+ "task_results": {
+  "dyn_crossing_1": {
+   "robot": "robot_1",
+   "outcome": 0,
+   "message": "Pickup and drop-off goals reached.",
+   "t": 34.71
+  }
+ },
+ "assignments": {
+  "dyn_crossing_1": {
+   "robot": "robot_1",
+   "accepted": true,
+   "message": "Task assigned."
+  }
+ },
+ "duration_s": 37.7,
+ "min_gap_robot_obstacle": -0.032,
+ "min_gap_robot_robot": null,
+ "contacts": {
+  "robot_caused": 1,
+  "obstacle_hit": 0,
+  "robot_robot": 0
+ },
+ "events": [
+  {
+   "t": 14.24,
+   "pair": "robot_1-dyn_obs",
+   "kind": "robot_caused",
+   "penetration": 0.012,
+   "robot_speed": 0.342,
+   "robot": [
+    -0.3,
+    -4.62,
+    0.0
+   ],
+   "obstacle": [
+    -0.0,
+    -4.16
+   ]
+  }
+ ],
+ "obstacle": {
+  "radius": 0.25,
+  "speed": 0.5,
+  "path": [
+   [
+    0.0,
+    -5.3
+   ],
+   [
+    0.0,
+    -3.2
+   ]
+  ]
+ },
+ "footprint_half_extents": [
+  0.29,
+  0.23
+ ]
+}

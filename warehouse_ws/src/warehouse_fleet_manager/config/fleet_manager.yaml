@@ -1,0 +1,11 @@
+fleet_manager:
+  ros__parameters:
+    allocation_period_s: 1.0
+    status_timeout_s: 5.0
+    low_battery_threshold: 20.0
+    charging_release_threshold: 80.0
+    distance_weight: 1.0
+    battery_weight: 0.25
+    priority_weight: 0.10
+    # [x1, y1, x2, y2, ...] corresponding to the green charging bays.
+    charging_dock_coordinates: [-5.5, -3.5, -5.5, -4.5, -5.5, 4.5]

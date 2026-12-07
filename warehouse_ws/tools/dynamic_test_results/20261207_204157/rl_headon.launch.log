@@ -1,0 +1,150 @@
+[INFO] [launch]: All log files can be found below /home/sbv/.ros/log/2026-12-07-21-07-54-422429-DESKTOP-0BJ96AD-1826
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: Spawning 1 isolated warehouse robots.
+[INFO] [gzserver-1]: process started with pid [1856]
+[INFO] [robot_state_publisher-2]: process started with pid [1858]
+[INFO] [spawn_entity.py-3]: process started with pid [1860]
+[INFO] [fleet_manager-4]: process started with pid [1862]
+[INFO] [status_simulator-5]: process started with pid [1864]
+[INFO] [warehouse_map_server-6]: process started with pid [1866]
+[INFO] [traffic_coordinator-7]: process started with pid [1868]
+[INFO] [onnx_policy_node-8]: process started with pid [1870]
+[robot_state_publisher-2] [INFO] [1796657884.888337319] [robot_1.robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-2] [INFO] [1796657884.888522473] [robot_1.robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1796657884.888541488] [robot_1.robot_state_publisher]: got segment front_caster_link
+[robot_state_publisher-2] [INFO] [1796657884.888555154] [robot_1.robot_state_publisher]: got segment laser_link
+[robot_state_publisher-2] [INFO] [1796657884.888567346] [robot_1.robot_state_publisher]: got segment left_wheel_link
+[robot_state_publisher-2] [INFO] [1796657884.888579609] [robot_1.robot_state_publisher]: got segment rear_caster_link
+[robot_state_publisher-2] [INFO] [1796657884.888590559] [robot_1.robot_state_publisher]: got segment right_wheel_link
+[gzserver-1] Gazebo multi-robot simulator, version 11.10.2
+[gzserver-1] Copyright (C) 2012 Open Source Robotics Foundation.
+[gzserver-1] Released under the Apache 2 License.
+[gzserver-1] http://gazebosim.org
+[gzserver-1] 
+[gzserver-1] [1;33m[Wrn] [gazebo_ros_init.cpp:178] [0m[1;33m
+[gzserver-1] #     # ####### ####### ###  #####  #######
+[gzserver-1] ##    # #     #    #     #  #     # #
+[gzserver-1] # #   # #     #    #     #  #       #
+[gzserver-1] #  #  # #     #    #     #  #       #####
+[gzserver-1] #   # # #     #    #     #  #       #
+[gzserver-1] #    ## #     #    #     #  #     # #
+[gzserver-1] #     # #######    #    ###  #####  #######
+[gzserver-1] 
+[gzserver-1] This version of Gazebo, now called Gazebo classic, reaches end-of-life
+[gzserver-1] in January 2025. Users are highly encouraged to migrate to the new Gazebo
+[gzserver-1] using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration?utm_source=gazebo_ros_pkgs&utm_medium=cli)
+[gzserver-1] 
+[gzserver-1] [0m[1;33m
+[spawn_entity.py-3] [INFO] [1796657887.703316775] [spawn_robot_1]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1796657887.704459890] [spawn_robot_1]: Loading entity published on topic /robot_1/robot_description
+[spawn_entity.py-3] [INFO] [1796657887.713864604] [spawn_robot_1]: Waiting for entity xml on /robot_1/robot_description
+[spawn_entity.py-3] [INFO] [1796657887.715917179] [spawn_robot_1]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-3] [INFO] [1796657887.716497548] [spawn_robot_1]: Waiting for service /spawn_entity
+[spawn_entity.py-3] [INFO] [1796657889.241887861] [spawn_robot_1]: Calling service /spawn_entity
+[onnx_policy_node-8] [INFO] [1796657889.271410633] [robot_1.onnx_policy_node]: Loaded validated policy warehouse_policy.onnx with CPUExecutionProvider.
+[onnx_policy_node-8] [WARN] [1796657889.310823311] [robot_1.onnx_policy_node]: Motion inhibited: waiting for fresh odometry, LiDAR, and goal data.
+[fleet_manager-4] [INFO] [1796657889.443454149] [fleet_manager]: Fleet manager ready for 1 robots; allocator=hungarian.
+[spawn_entity.py-3] [INFO] [1796657889.602203390] [spawn_robot_1]: Spawn status: SpawnEntity: Successfully spawned entity [robot_1]
+[gzserver-1] [0m[1;33m[0m[1;33m[0m[INFO] [1796657889.727037727] [robot_1.differential_drive]: Wheel pair 1 separation set to [0.420000m]
+[gzserver-1] [INFO] [1796657889.727569645] [robot_1.differential_drive]: Wheel pair 1 diameter set to [0.150000m]
+[gzserver-1] [INFO] [1796657889.728850757] [robot_1.differential_drive]: Subscribed to [/robot_1/cmd_vel]
+[gzserver-1] [INFO] [1796657889.730779382] [robot_1.differential_drive]: Advertise odometry on [/robot_1/odom]
+[gzserver-1] [INFO] [1796657889.733653454] [robot_1.differential_drive]: Publishing odom transforms between [robot_1/odom] and [robot_1/base_footprint]
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 1860]
+[gzserver-1] [1;32m[Msg] [0m[1;32mWaiting for master.[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mConnected to gazebo master @ [0m[1;32mhttp://127.0.0.1:12362[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mPublicized address: [0m[1;32m10.255.255.254[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mLoading world file [[0m[1;32m/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_gazebo/share/warehouse_gazebo/worlds/warehouse.world[0m[1;32m][0m[1;32m
+[gzserver-1] [INFO] [1796657907.425923707] [dyn_obs.dyn_obs_planar_move]: Subscribed to [/dyn_obs/cmd_vel]
+[gzserver-1] [INFO] [1796657907.426564599] [dyn_obs.dyn_obs_planar_move]: Advertise odometry on [/dyn_obs/odom]
+[fleet_manager-4] [INFO] [1796657910.182487867] [fleet_manager]: Assigned task dyn_headon_1 to robot_1; cost=10.02.
+[onnx_policy_node-8] [INFO] [1796657910.182591409] [robot_1.onnx_policy_node]: Received task 'dyn_headon_1': pickup=(4.50, -1.35), dropoff=(4.50, -4.50).
+[onnx_policy_node-8] [INFO] [1796657910.229943034] [robot_1.onnx_policy_node]: Planned 57 waypoints to (4.50, -1.35).
+[onnx_policy_node-8] [WARN] [1796658101.351807986] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-8] [WARN] [1796658103.447894788] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-8] [WARN] [1796658105.447515430] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-8] [WARN] [1796658107.541064369] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-8] [WARN] [1796658109.545691307] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-8] [WARN] [1796658111.640911343] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-8] [WARN] [1796658113.646472253] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-8] [WARN] [1796658115.744967892] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-8] [WARN] [1796658117.746241816] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-8] [WARN] [1796658119.846986677] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-8] [WARN] [1796658121.950574891] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-8] [WARN] [1796658124.045911352] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-8] [WARN] [1796658126.044403913] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[onnx_policy_node-8] [WARN] [1796658128.944789741] [robot_1.onnx_policy_node]: Safety shield hard stop: footprint-envelope intrusion
+[robot_state_publisher-2] [INFO] [1796658130.579614286] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 1858]
+[INFO] [fleet_manager-4]: process has finished cleanly [pid 1862]
+[status_simulator-5] Traceback (most recent call last):
+[status_simulator-5]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator", line 33, in <module>
+[onnx_policy_node-8] Traceback (most recent call last):
+[onnx_policy_node-8]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node", line 33, in <module>
+[status_simulator-5]     sys.exit(load_entry_point('warehouse-fleet-manager', 'console_scripts', 'status_simulator')())
+[status_simulator-5]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_fleet_manager/warehouse_fleet_manager/status_simulator_node.py", line 101, in main
+[onnx_policy_node-8]     sys.exit(load_entry_point('warehouse-rl', 'console_scripts', 'onnx_policy_node')())
+[onnx_policy_node-8]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_rl/warehouse_rl/onnx_policy_node.py", line 493, in main
+[status_simulator-5]     rclpy.spin(node)
+[status_simulator-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[status_simulator-5]     executor.spin_once()
+[status_simulator-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[status_simulator-5]     self._spin_once_impl(timeout_sec)
+[status_simulator-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[status_simulator-5]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[status_simulator-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-5]     return next(self._cb_iter)
+[status_simulator-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[onnx_policy_node-8]     rclpy.spin(node)
+[onnx_policy_node-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[onnx_policy_node-8]     executor.spin_once()
+[onnx_policy_node-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[onnx_policy_node-8]     self._spin_once_impl(timeout_sec)
+[onnx_policy_node-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[onnx_policy_node-8]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[onnx_policy_node-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[status_simulator-5]     raise ExternalShutdownException()
+[status_simulator-5] rclpy.executors.ExternalShutdownException
+[onnx_policy_node-8]     return next(self._cb_iter)
+[onnx_policy_node-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[onnx_policy_node-8]     raise ExternalShutdownException()
+[onnx_policy_node-8] rclpy.executors.ExternalShutdownException
+[traffic_coordinator-7] Traceback (most recent call last):
+[traffic_coordinator-7]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/traffic_coordinator", line 33, in <module>
+[warehouse_map_server-6] Traceback (most recent call last):
+[warehouse_map_server-6]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/warehouse_map_server", line 33, in <module>
+[traffic_coordinator-7]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'traffic_coordinator')())
+[traffic_coordinator-7]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/traffic_coordinator_node.py", line 49, in main
+[warehouse_map_server-6]     sys.exit(load_entry_point('warehouse-navigation', 'console_scripts', 'warehouse_map_server')())
+[warehouse_map_server-6]   File "/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/build/warehouse_navigation/warehouse_navigation/map_server.py", line 35, in main
+[traffic_coordinator-7]     rclpy.spin(node)
+[traffic_coordinator-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[traffic_coordinator-7]     executor.spin_once()
+[traffic_coordinator-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[traffic_coordinator-7]     self._spin_once_impl(timeout_sec)
+[traffic_coordinator-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[traffic_coordinator-7]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[traffic_coordinator-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[traffic_coordinator-7]     return next(self._cb_iter)
+[traffic_coordinator-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[traffic_coordinator-7]     raise ExternalShutdownException()
+[traffic_coordinator-7] rclpy.executors.ExternalShutdownException
+[warehouse_map_server-6]     rclpy.spin(node)
+[warehouse_map_server-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[warehouse_map_server-6]     executor.spin_once()
+[warehouse_map_server-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[warehouse_map_server-6]     self._spin_once_impl(timeout_sec)
+[warehouse_map_server-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[warehouse_map_server-6]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[warehouse_map_server-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[warehouse_map_server-6]     return next(self._cb_iter)
+[warehouse_map_server-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[warehouse_map_server-6]     raise ExternalShutdownException()
+[warehouse_map_server-6] rclpy.executors.ExternalShutdownException
+[ERROR] [status_simulator-5]: process has died [pid 1864, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_fleet_manager/lib/warehouse_fleet_manager/status_simulator --ros-args -r __node:=status_simulator -r __ns:=/robot_1 --params-file /tmp/launch_params_jr2q2w4g'].
+[INFO] [gzserver-1]: process has finished cleanly [pid 1856]
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;36m[0m[1;32m[0m
+[gzserver-1] [1;33m[0m[1;31m[0m
+[ERROR] [onnx_policy_node-8]: process has died [pid 1870, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_rl/lib/warehouse_rl/onnx_policy_node --ros-args -r __node:=onnx_policy_node -r __ns:=/robot_1 --params-file /tmp/launch_params_0wjxheeo'].
+[ERROR] [warehouse_map_server-6]: process has died [pid 1866, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/warehouse_map_server --ros-args'].
+[ERROR] [traffic_coordinator-7]: process has died [pid 1868, exit code 1, cmd '/mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/install/warehouse_navigation/lib/warehouse_navigation/traffic_coordinator --ros-args --params-file /tmp/launch_params_4oky1r4g'].

@@ -73,6 +73,10 @@ def _spawn_fleet(context, *_args, **_kwargs):
                     '-entity', namespace,
                     '-robot_namespace', namespace,
                     '-x', str(x_position), '-y', str(y_position), '-Y', str(yaw),
+                    # gzserver can take longer than the default 30 s to offer
+                    # /spawn_entity (GUI start on a loaded machine); without
+                    # this the robots silently never appear.
+                    '-timeout', '180',
                 ],
                 output='screen',
             ),

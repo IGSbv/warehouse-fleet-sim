@@ -29,7 +29,7 @@ class TrafficCoordinator(Node):
         self.declare_parameter('rate_hz', 2.0)
         # A robot told to give way is not told again for this long, and is
         # granted first while it steps aside.
-        self.declare_parameter('avoid_cooldown_s', 12.0)
+        self.declare_parameter('avoid_cooldown_s', 8.0)
         rate = float(self.get_parameter('rate_hz').value)
         self.table = TimeSpaceReservationTable(
             int(self.get_parameter('horizon_steps').value),

@@ -12,8 +12,9 @@ floor has, then runs rounds of delivery jobs and measures the job success rate.
                communication.  They shuttle along a lane and stop (scanner)
                when anything is within 1 m ahead; after 12 s they turn back.
   * jobs       rounds of 10 jobs (2 per robot, pickup -> drop-off) drawn at
-               random from 15 stations; a robot gets its 2nd job when the
-               1st finishes, then returns to its parking spot.
+               random from 15 stations; robots' first jobs are released
+               ``--stagger`` s apart, a robot gets its 2nd job when the 1st
+               finishes, then returns to its parking spot.
 
 A job succeeds when the robot reports success within ``--job-timeout`` s and,
 while it was on that job, it caused no contact: no robot-robot overlap and no
@@ -226,6 +227,7 @@ def run(args):
             self.jobs = {}                  # task_id -> record
             self.active = {}                # robot -> task_id
             self.queue = {r: deque() for r in ROBOTS}
+            self.release_at = {r: 0.0 for r in ROBOTS}
             self.round = 0
             self.round_jobs = []
             self.rounds = []
@@ -436,6 +438,11 @@ def run(args):
                                           assigned=None, finished=None, outcome=None, contacts=[], message='')
                     self.queue[r].append(tid)
                     self.round_jobs.append(tid)
+            # A warehouse system releases work continuously, not to the whole
+            # fleet in the same instant: stagger each robot's first job.
+            now = time.monotonic()
+            for i, r in enumerate(ROBOTS):
+                self.release_at[r] = now + args.stagger * i
             print(f'ROUND {self.round}: {len(self.round_jobs)} jobs queued', flush=True)
 
         def _assign(self, r, tid):
@@ -487,7 +494,7 @@ def run(args):
                 if now - job['assigned'] > args.job_timeout:
                     self._finish(tid, 'timeout', f'no result after {args.job_timeout:.0f} s')
             for r in ROBOTS:
-                if r not in self.active and self.queue[r]:
+                if r not in self.active and self.queue[r] and now >= self.release_at[r]:
                     self._assign(r, self.queue[r].popleft())
             finished = [t for t in self.round_jobs if self.jobs[t]['outcome'] is not None]
             if self.round_jobs and len(finished) == len(self.round_jobs) and self.next_round_at is None:
@@ -525,6 +532,13 @@ def run(args):
     rclpy.init()
     node = Floor()
     node.spawn_world()
+    deadline = time.monotonic() + 60.0
+    while len(node.robot) < len(ROBOTS) and time.monotonic() < deadline:
+        rclpy.spin_once(node, timeout_sec=0.2)
+    if len(node.robot) < len(ROBOTS):
+        print(f'ABORT: only {sorted(node.robot)} publish odometry; not starting jobs.', flush=True)
+        rclpy.try_shutdown()
+        sys.exit(2)
     node.next_round_at = time.monotonic() + 3.0
     node.started = True
     print('World ready: clutter, people and AGVs placed.', flush=True)
@@ -725,6 +739,7 @@ if __name__ == '__main__':
     parser.add_argument('--jobs', type=int, default=300, help='stop after this many jobs (run)')
     parser.add_argument('--job-timeout', type=float, default=300.0)
     parser.add_argument('--seed', type=int, default=1)
+    parser.add_argument('--stagger', type=float, default=8.0, help='s between robots\' first jobs of a round')
     parser.add_argument('--out', default='tools/floor_results/latest')
     parser.add_argument('--log', help='launch log to read coordination events from (watch)')
     parser.add_argument('--summary', help='summary.json written by run (watch)')

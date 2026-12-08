@@ -14,7 +14,7 @@ from std_msgs.msg import Bool
 from warehouse_interfaces.msg import Task, TaskResult
 
 from .dynamic_guard import DynamicGuard, PeerState, peer_agents, rear_clearance
-from .fleet_planning import PlanningContext, parked_peer_positions
+from .fleet_planning import PlanningContext, crowd_cells, parked_peer_positions
 from .grid_map import WarehouseGridMap
 
 
@@ -177,7 +177,8 @@ class NavigationController(Node):
                 self.get_logger().info(f'{self.robot_id}: traffic avoid: rerouted around {len(cells)} cells '
                                        f'({len(route)} waypoints).')
                 return
-        target = self.planning.step_aside_cell(now, self.pose, cells, self._parked_peers(now))
+        target = self.planning.step_aside_cell(now, self.pose, cells, self._parked_peers(now),
+                                               crowd=crowd_cells(self.grid, self.peers, now))
         if target is None:
             self.get_logger().warning(f'{self.robot_id}: traffic avoid: no route and no free spot to step aside.')
             return

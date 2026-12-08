@@ -136,17 +136,21 @@ class PlanningContext:
                    for x, y in waypoints[:lookahead])
 
     def step_aside_cell(self, now: float, pose, keep_out: set[Cell], parked_peers,
-                        max_distance: float = 3.0) -> tuple[float, float] | None:
-        """Nearby reachable free cell well away from ``keep_out`` (breadth-first)."""
+                        max_distance: float = 3.0, crowd: set[Cell] = frozenset()) -> tuple[float, float] | None:
+        """Nearby reachable free cell well away from ``keep_out`` (breadth-first).
+
+        ``crowd`` are cells near every other robot (not only those the order
+        names): the chosen spot should not park this robot next to a third one.
+        """
         grid = self.grid
         start = grid.world_to_cell(pose[0], pose[1])
         blocked = (self.blocked(now, pose, parked_peers) - keep_out) | set()
-        danger = inflate_cells(grid, keep_out, 0.5) | keep_out
+        danger = inflate_cells(grid, keep_out, 0.5) | keep_out | set(crowd)
         queue = deque([(start, 0.0)])
         seen = {start}
         best, best_score = None, -1e9
         fallback, fallback_score = None, -1e9   # best cell even if still near the keep-out area
-        keep_out_world = [grid.cell_to_world(c) for c in keep_out] or [(pose[0], pose[1])]
+        keep_out_world = [grid.cell_to_world(c) for c in set(keep_out) | set(crowd)] or [(pose[0], pose[1])]
         while queue:
             cell, travelled = queue.popleft()
             if travelled > max_distance:
@@ -176,3 +180,14 @@ def parked_peer_positions(peers, now: float, timeout_s: float = 1.0) -> list[tup
     """Fleet peers standing still with no route: obstacles for planning."""
     return [(p.x, p.y) for p in peers.values()
             if now - p.stamp <= timeout_s and abs(p.speed) < 0.05 and not p.path]
+
+
+def crowd_cells(grid: WarehouseGridMap, peers, now: float, timeout_s: float = 1.0) -> set[Cell]:
+    """Cells within 0.75 m of any fresh fleet peer and of its next few route points."""
+    centres = []
+    for p in peers.values():
+        if now - p.stamp > timeout_s:
+            continue
+        centres.append((p.x, p.y))
+        centres.extend(tuple(q) for q in p.path[1:6])
+    return cells_within(grid, centres, 0.75)

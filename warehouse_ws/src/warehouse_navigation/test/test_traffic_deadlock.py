@@ -97,3 +97,40 @@ class TrafficDeadlockTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class GuardLeavesCrampedSpotTest(unittest.TestCase):
+    def test_round22_standoff_is_resolved_by_stepping_aside(self):
+        """Measurement run 2, round 22: robot_1 0.5 m from its drop-off,
+        robot_4 stopped beside it.  The keep-out sent to robot_4 must contain
+        robot_4's own cell (so it steps aside rather than reroutes), and the
+        step-aside route must be one the guard lets it drive."""
+        from math import hypot
+        from warehouse_navigation.dynamic_guard import DynamicGuard, PeerState, peer_agents
+        from warehouse_navigation.fleet_planning import PlanningContext
+        from warehouse_navigation.grid_map import WarehouseGridMap
+        from warehouse_navigation.traffic import standoffs
+        grid = WarehouseGridMap()
+        r1, r4 = (-5.0, -3.8, -0.21), (-4.19, -4.31, -2.78)
+
+        def body_cells(x, y):
+            cx, cy = grid.world_to_cell(x, y)
+            return {(cx + dx, cy + dy) for dx in range(-2, 3) for dy in range(-2, 3)
+                    if hypot(grid.cell_to_world((cx + dx, cy + dy))[0] - x,
+                             grid.cell_to_world((cx + dx, cy + dy))[1] - y) <= 0.4}
+        paths = {'robot_1': [grid.world_to_cell(-4.62, -3.88), grid.world_to_cell(-4.5, -3.8)],
+                 'robot_4': [grid.world_to_cell(-4.38, -4.38)] * 4}
+        bodies = {'robot_1': body_cells(*r1[:2]), 'robot_4': body_cells(*r4[:2])}
+        orders = standoffs(paths, bodies, {'robot_1': r1[:2], 'robot_4': r4[:2]}, {'robot_1': 9.0, 'robot_4': 9.0})
+        self.assertEqual([o.robot_id for o in orders], ['robot_4'])
+        keep = set(orders[0].avoid_cells)
+        self.assertIn(grid.world_to_cell(*r4[:2]), keep)
+        context = PlanningContext(grid)
+        context.set_avoid(keep, 0.0)
+        aside = context.step_aside_cell(0.0, r4, keep, [])
+        self.assertIsNotNone(aside)
+        route = grid.astar(grid.world_to_cell(*r4[:2]), grid.world_to_cell(*aside), context.blocked(0.0, r4, []) - keep)
+        peers = {'robot_1': PeerState(x=r1[0], y=r1[1], yaw=r1[2], speed=0.0, stamp=0.0, path=[(-4.62, -3.88)])}
+        decision = DynamicGuard().filter(0.0, r4, 0.3, 0.0, [grid.cell_to_world(c) for c in route[1:]],
+                                         peer_agents('robot_4', peers, 0.0))
+        self.assertIn(decision.mode, ('go', 'slow', 'turn'))

@@ -154,8 +154,10 @@ class TimeSpaceReservationTable:
         def keep_out(others: Iterable[str]) -> frozenset:
             cells: set[Cell] = set()
             for other in others:
-                cells |= dilate(bodies.get(other, ()), 1)
-                cells |= dilate(robot_paths.get(other, [])[:8], 0)
+                # Body + 2 cells and route + 1 cell: a route outside this keeps
+                # a robot width plus the guard margin from the other robot.
+                cells |= dilate(bodies.get(other, ()), 2)
+                cells |= dilate(robot_paths.get(other, [])[:8], 1)
             return frozenset(cells)
 
         for robot in sorted(waits, key=robot_number):
@@ -205,7 +207,7 @@ def standoffs(robot_paths: Mapping[str, list[Cell]], bodies: Mapping[str, Iterab
             (ax, ay), (bx, by) = positions[a], positions[b]
             if ((ax - bx) ** 2 + (ay - by) ** 2) ** 0.5 > max_distance or b in orders:
                 continue
-            keep_out = dilate(bodies.get(a, ()), 1) | set(robot_paths.get(a, [])[:8])
+            keep_out = dilate(bodies.get(a, ()), 2) | dilate(robot_paths.get(a, [])[:8], 1)
             orders[b] = AvoidOrder(b, frozenset(keep_out), f'standoff with {a} (both stopped '
                                    f'{min(still_for[a], still_for[b]):.0f} s)', (a,))
     return list(orders.values())

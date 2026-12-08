@@ -475,47 +475,40 @@ class DynamicGuard:
         horizon = self.config.horizon_s if horizon is None else horizon
         return np.arange(0.0, horizon + 1e-9, self.config.step_s)
 
+    @staticmethod
+    def _gap(agent: Agent, pose, t: float) -> float:
+        """Clearance between our footprint at ``pose`` and ``agent`` at time ``t``."""
+        if agent.points is not None:
+            return float(np.min(_points_gap(agent.points, pose)))
+        if agent.half is not None:
+            return float(np.min(_points_gap(agent.outline_at(t), pose)))
+        ax, ay = agent.position_at(t)
+        return footprint_gap(ax, ay, pose) - agent.radius
+
     def _score(self, poses, headings, times, agents) -> _Outcome:
+        """Score a candidate motion against every agent.
+
+        ``fault_time`` is the first time our own motion makes the clearance to
+        an agent smaller than standing still would, while it is below the
+        margin (driving toward something).  Motions that keep or increase the
+        clearance - backing out, turning away, leaving a cramped spot - are
+        never faults, so a robot boxed in by neighbours can always get out.
+        ``any_time`` is the first time anything is inside the margin at all.
+        """
         fault_time, any_time, min_gap, fault_agent = inf, inf, inf, None
+        here = poses[0]
         for agent in agents:
             margin = self._margin(agent)
-            if agent.points is not None:
-                for (x, y, yaw), heading, t in zip(poses, headings, times):
-                    gaps = _points_gap(agent.points, (x, y, yaw))
-                    k = int(np.argmin(gaps))
-                    gap = float(gaps[k])
-                    min_gap = min(min_gap, gap)
-                    if gap >= margin:
-                        continue
-                    any_time = min(any_time, t)
-                    px, py = agent.points[k]
-                    if (heading is not None and t < fault_time
-                            and (heading[0] * (px - x) + heading[1] * (py - y)) > 0.0):
-                        fault_time, fault_agent = t, agent
-                continue
-            if agent.half is not None:
-                for (x, y, yaw), heading, t in zip(poses, headings, times):
-                    outline = agent.outline_at(t)
-                    gaps = _points_gap(outline, (x, y, yaw))
-                    gap = float(np.min(gaps))
-                    min_gap = min(min_gap, gap)
-                    if gap >= margin:
-                        continue
-                    any_time = min(any_time, t)
-                    ax, ay = agent.position_at(t)
-                    if (heading is not None and t < fault_time
-                            and (heading[0] * (ax - x) + heading[1] * (ay - y)) > 0.0):
-                        fault_time, fault_agent = t, agent
-                continue
-            for (x, y, yaw), heading, t in zip(poses, headings, times):
-                ax, ay = agent.position_at(t)
-                gap = footprint_gap(ax, ay, (x, y, yaw)) - agent.radius
+            for pose, heading, t in zip(poses, headings, times):
+                gap = self._gap(agent, pose, t)
                 min_gap = min(min_gap, gap)
                 if gap >= margin:
                     continue
                 any_time = min(any_time, t)
-                if (heading is not None and t < fault_time
-                        and (heading[0] * (ax - x) + heading[1] * (ay - y)) > 0.0):
+                if heading is None or t >= fault_time:
+                    continue
+                standing = self._gap(agent, here, t)
+                if gap < standing - 0.01 or (gap < 0.02 <= standing):
                     fault_time, fault_agent = t, agent
         return _Outcome(fault_time, any_time, min_gap, fault_agent)
 

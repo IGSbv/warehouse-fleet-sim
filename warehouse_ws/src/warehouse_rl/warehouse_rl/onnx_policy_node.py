@@ -157,6 +157,7 @@ class OnnxPolicyNode(Node):
         self.planning = PlanningContext(self.grid)
         self.home: tuple[float, float] | None = None
         self.evade: dict | None = None
+        self._last_avoid_at = -1e9
         self._last_layer_replan_at = -1e9
         self.pose: tuple[float, float, float] | None = None
         self.velocity = np.zeros(2, dtype=np.float32)
@@ -403,7 +404,14 @@ class OnnxPolicyNode(Node):
         cells = {self.grid.world_to_cell(p.pose.position.x, p.pose.position.y) for p in message.poses}
         self.planning.set_avoid(cells, now)
         resume = self.evade['resume'] if self.evade else (self.waypoints[-1] if self.waypoints else None)
-        if resume is not None and self.evade is None:
+        # A second order soon after the first means the reroute did not get
+        # this robot out of the way: step aside instead.
+        repeated = now - self._last_avoid_at < 30.0
+        self._last_avoid_at = now
+        # Standing inside the keep-out area: a reroute would start by sliding
+        # past the other robot (the guard stops that), so step aside first.
+        repeated = repeated or self.grid.world_to_cell(self.pose[0], self.pose[1]) in cells
+        if resume is not None and self.evade is None and not repeated:
             route = self.planning.plan(now, self.pose, (resume.pose.position.x, resume.pose.position.y),
                                       self._parked_peers(now))
             if route:

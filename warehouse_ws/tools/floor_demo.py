@@ -53,9 +53,12 @@ CLUTTER = {
 }
 
 # name: (rgb, speed m/s, [(x, y, dwell_s), ...]) walked back and forth.
-PEOPLE = {
+PEOPLE = {  # routes are loops (two points = back and forth)
     'ped_picker': ((0.9, 0.1, 0.1), 0.50, [(0.0, -5.4, 2.0), (0.0, -3.3, 2.0)]),
-    'ped_aisle': ((1.0, 0.55, 0.0), 0.35, [(4.0, -1.35, 3.0), (-4.5, -1.35, 3.0)]),
+    # Keeps right like the robots: east along the south half, west along the
+    # north half (clear of pallet_a), looping round the aisle.
+    'ped_aisle': ((1.0, 0.55, 0.0), 0.35, [(4.0, -1.75, 1.0), (4.0, -1.1, 3.0), (-4.5, -1.1, 1.0),
+                                           (-4.5, -1.75, 3.0)]),
     'ped_loiter': ((0.6, 0.2, 0.8), 0.30, [(-2.0, 1.35, 25.0), (1.0, 1.35, 25.0)]),
     # Works along the wall side of the east corridor (robots use the rack side).
     'ped_corridor': ((0.1, 0.7, 0.2), 0.40, [(6.55, 3.5, 4.0), (6.55, 0.6, 4.0)]),

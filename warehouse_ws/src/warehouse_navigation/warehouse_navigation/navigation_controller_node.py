@@ -60,6 +60,7 @@ class NavigationController(Node):
         self.planning = PlanningContext(self.grid)
         self.home: tuple[float, float] | None = None
         self.evade: dict | None = None
+        self._last_avoid_at = -1e9
         self._last_layer_replan_at = -1e9
         self.pose: tuple[float, float, float] | None = None
         self.goal: PoseStamped | None = None
@@ -161,7 +162,14 @@ class NavigationController(Node):
         cells = {self.grid.world_to_cell(p.pose.position.x, p.pose.position.y) for p in message.poses}
         self.planning.set_avoid(cells, now)
         resume = self.evade['resume'] if self.evade else self.goal
-        if resume is not None and self.evade is None:
+        # A second order soon after the first means the reroute did not get
+        # this robot out of the way: step aside instead.
+        repeated = now - self._last_avoid_at < 30.0
+        self._last_avoid_at = now
+        # Standing inside the keep-out area: a reroute would start by sliding
+        # past the other robot (the guard stops that), so step aside first.
+        repeated = repeated or self.grid.world_to_cell(self.pose[0], self.pose[1]) in cells
+        if resume is not None and self.evade is None and not repeated:
             route = self.planning.plan(now, self.pose, (resume.pose.position.x, resume.pose.position.y),
                                       self._parked_peers(now))
             if route:
@@ -201,7 +209,20 @@ class NavigationController(Node):
     def _on_permission(self, message):
         self.traffic_permitted = message.data
 
-    def _plan_to(self, goal, blocked=(), keep_on_failure=False):
+    def _detour_limit(self, stalled_s):
+        """Max route length (cells) worth taking to get round a blocker.
+
+        Temporary blockers (people, robots) usually clear, so a replan may not
+        send the robot on a long loop that brings it back to the same spot
+        (observed: a 25 m loop repeated six times around a person walking an
+        aisle).  After a long stall any detour is accepted.
+        """
+        if stalled_s >= 20.0:
+            return None
+        remaining = max(0, len(self.waypoints) - self.waypoint_index)
+        return int(1.5 * remaining + 8.0 / self.grid.spec.resolution)
+
+    def _plan_to(self, goal, blocked=(), keep_on_failure=False, max_cells=None):
         if self.pose is None:
             self.goal = goal
             return
@@ -215,7 +236,11 @@ class NavigationController(Node):
             cells = self.grid.astar(self.grid.world_to_cell(self.pose[0], self.pose[1]),
                                     self.grid.world_to_cell(*goal_xy), blocked)
         if not cells and keep_on_failure:
-            return
+            return False
+        if cells and max_cells is not None and len(cells) > max_cells and self.waypoints:
+            self.get_logger().info(f'{self.robot_id}: detour of {len(cells)} cells too long '
+                                   f'(limit {max_cells}); waiting instead.')
+            return False
         self.waypoints = [self.grid.cell_to_world(cell) for cell in cells]
         self.waypoint_index = 0
         if not cells:
@@ -223,6 +248,7 @@ class NavigationController(Node):
             self._publish_stop()
             return
         self._publish_path(self.waypoints)
+        return True
 
     def _publish_remaining_path(self):
         if self.pose is None:
@@ -234,9 +260,10 @@ class NavigationController(Node):
                                                self._parked_peers(now))):
             self._last_layer_replan_at = now
             before = len(self.waypoints) - self.waypoint_index
-            self._plan_to(self.goal, keep_on_failure=True)
-            self.get_logger().info(f'{self.robot_id}: replanned around obstacle seen by LiDAR '
-                                   f'({before} -> {len(self.waypoints) - self.waypoint_index} waypoints).')
+            stalled = self.guard.last_decision.stopped_for_s if self.guard.last_decision else 0.0
+            if self._plan_to(self.goal, keep_on_failure=True, max_cells=self._detour_limit(stalled)):
+                self.get_logger().info(f'{self.robot_id}: replanned around obstacle seen by LiDAR '
+                                       f'({before} -> {len(self.waypoints) - self.waypoint_index} waypoints).')
         if self.waypoints and self.waypoint_index < len(self.waypoints):
             self._publish_path([(self.pose[0], self.pose[1])] + self.waypoints[self.waypoint_index:])
         else:
@@ -363,10 +390,11 @@ class NavigationController(Node):
                     if hypot(cx - bx, cy - by) < 0.75:
                         blocked.add((x_index, y_index))
         before = len(self.waypoints) - self.waypoint_index
-        self._plan_to(self.goal, blocked, keep_on_failure=True)
-        self.get_logger().info(
-            f'{self.robot_id}: blocked for {decision.stopped_for_s:.1f}s; replanned around '
-            f'{len(decision.blockers)} stationary obstacle(s) ({before} -> {len(self.waypoints)} waypoints).')
+        if self._plan_to(self.goal, blocked, keep_on_failure=True,
+                         max_cells=self._detour_limit(decision.stopped_for_s)):
+            self.get_logger().info(
+                f'{self.robot_id}: blocked for {decision.stopped_for_s:.1f}s; replanned around '
+                f'{len(decision.blockers)} stationary obstacle(s) ({before} -> {len(self.waypoints)} waypoints).')
 
     def _publish_stop(self):
         self.cmd_publisher.publish(Twist())

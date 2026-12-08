@@ -14,7 +14,7 @@ from std_msgs.msg import Bool
 from warehouse_interfaces.msg import Task, TaskResult
 
 from .dynamic_guard import DynamicGuard, PeerState, peer_agents, rear_clearance
-from .fleet_planning import PlanningContext, crowd_cells, parked_peer_positions
+from .fleet_planning import PlanningContext, crowd_cells, parked_peer_positions, parking_spot
 from .grid_map import WarehouseGridMap
 
 
@@ -114,7 +114,7 @@ class NavigationController(Node):
         self.speed = message.twist.twist.linear.x
         if self.home is None:
             parking_y = float(self.get_parameter('parking_y').value)
-            self.home = (position.x, -parking_y if position.y < 0.0 else parking_y)
+            self.home = parking_spot(self.robot_id, (position.x, position.y), parking_y)
         # Fleet assignment can arrive while Gazebo is still bringing up odometry.
         # Plan as soon as the first pose establishes the map-frame start cell.
         if not had_pose and self.goal is not None and not self.waypoints:

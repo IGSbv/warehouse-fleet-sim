@@ -191,3 +191,19 @@ def crowd_cells(grid: WarehouseGridMap, peers, now: float, timeout_s: float = 1.
         centres.append((p.x, p.y))
         centres.extend(tuple(q) for q in p.path[1:6])
     return cells_within(grid, centres, 0.75)
+
+
+# Parking spots along the south wall for the first five robots, 1.4 m apart:
+# with 1 m spacing a robot could not drive in between two parked neighbours
+# while keeping the guard's 0.18 m margin, and was left standing in the lane
+# (measurement attempt 4).  x = -0.8 keeps 0.26 m from the person crossing at
+# x = 0; the south AGV lane starts at x = 1.
+SOUTH_PARKING_X = (-6.4, -5.0, -3.6, -2.2, -0.8)
+
+
+def parking_spot(robot_id: str, spawn_xy: tuple[float, float], parking_y: float) -> tuple[float, float]:
+    digits = ''.join(ch for ch in robot_id.rsplit('_', 1)[-1] if ch.isdigit())
+    number = int(digits) if digits else 0
+    if spawn_xy[1] < 0.0 and 1 <= number <= len(SOUTH_PARKING_X):
+        return (SOUTH_PARKING_X[number - 1], -parking_y)
+    return (spawn_xy[0], -parking_y if spawn_xy[1] < 0.0 else parking_y)

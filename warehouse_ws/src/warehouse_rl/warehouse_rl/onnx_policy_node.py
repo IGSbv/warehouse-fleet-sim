@@ -24,7 +24,7 @@ from sensor_msgs.msg import LaserScan
 from std_msgs.msg import Bool
 from warehouse_interfaces.msg import RobotStatus, Task, TaskResult
 from warehouse_navigation.dynamic_guard import DynamicGuard, PeerState, peer_agents, rear_clearance
-from warehouse_navigation.fleet_planning import PlanningContext, crowd_cells, parked_peer_positions
+from warehouse_navigation.fleet_planning import PlanningContext, crowd_cells, parked_peer_positions, parking_spot
 from warehouse_navigation.grid_map import WarehouseGridMap, static_clearance
 
 from . import safety_shield
@@ -329,7 +329,7 @@ class OnnxPolicyNode(Node):
         self.last_odom_at = monotonic()
         if self.home is None:
             parking_y = float(self.get_parameter('parking_y').value)
-            self.home = (position.x, -parking_y if position.y < 0.0 else parking_y)
+            self.home = parking_spot(self.robot_id, (position.x, position.y), parking_y)
         if first_pose and self.pending_goal is not None:
             pending, self.pending_goal = self.pending_goal, None
             self._plan_to(pending)

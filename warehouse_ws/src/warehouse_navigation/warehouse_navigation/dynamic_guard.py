@@ -508,14 +508,26 @@ class DynamicGuard:
         ax, ay = agent.position_at(t)
         return footprint_gap(ax, ay, pose) - agent.radius
 
+    @staticmethod
+    def _nearest(agent: Agent, pose, t: float) -> Point:
+        """Point of ``agent`` nearest to our footprint at ``pose`` (time ``t``)."""
+        if agent.points is not None:
+            pts = agent.points
+        elif agent.half is not None:
+            pts = agent.outline_at(t)
+        else:
+            return agent.position_at(t)
+        k = int(np.argmin(_points_gap(pts, pose)))
+        return float(pts[k][0]), float(pts[k][1])
+
     def _score(self, poses, headings, times, agents) -> _Outcome:
         """Score a candidate motion against every agent.
 
-        ``fault_time`` is the first time our own motion makes the clearance to
-        an agent smaller than standing still would, while it is below the
-        margin (driving toward something).  Motions that keep or increase the
-        clearance - backing out, turning away, leaving a cramped spot - are
-        never faults, so a robot boxed in by neighbours can always get out.
+        ``fault_time`` is the first time, with something inside the margin,
+        that our motion either heads toward it without opening the gap or
+        leaves less clearance than standing still would.  Motions that open
+        the gap - backing out, turning away, leaving a cramped spot - are never
+        faults, so a robot boxed in by neighbours can always get out.
         ``any_time`` is the first time anything is inside the margin at all.
         """
         fault_time, any_time, min_gap, fault_agent = inf, inf, inf, None
@@ -534,7 +546,13 @@ class DynamicGuard:
                 if heading is None or t >= fault_time:
                     continue
                 standing = self._gap(agent, here, t)
-                if gap < standing - 0.01 or (gap < 0.02 <= standing):
+                ax, ay = self._nearest(agent, pose, t)
+                toward = heading[0] * (ax - pose[0]) + heading[1] * (ay - pose[1]) > 0.0
+                # Fault: driving toward something inside the margin without
+                # opening the gap (the test's definition of robot-caused: a
+                # person turning back into the robot's path must find it
+                # stopped), or making the gap worse than standing still.
+                if (toward and gap <= standing + 0.01) or gap < standing - 0.01:
                     fault_time, fault_agent = t, agent
         return _Outcome(fault_time, any_time, min_gap, fault_agent, end_gap)
 

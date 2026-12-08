@@ -129,6 +129,7 @@ class OnnxPolicyNode(Node):
         self.declare_parameter('policy_min_straight_m', 1.40)
         self.declare_parameter('policy_enter_hold_s', 1.0)
         self.declare_parameter('tracker_speed', 0.30)
+        self.declare_parameter('tracker_lookahead_m', 0.6)
         self.declare_parameter('tracker_turn_gain', 2.0)
         self.robot_id = str(self.get_parameter('robot_id').value)
         self.config = EnvironmentConfig()
@@ -606,6 +607,11 @@ class OnnxPolicyNode(Node):
             if self._policy_active:
                 stage = 'policy'
             else:
+                # The tracker follows the clearance-weighted A* route closely:
+                # the policy's 1.5 m carrot cuts rack corners into the certified
+                # shield envelope, which then hard-stops the robot for good
+                # (RL headon, 2026-12-08 22:33).
+                bearing = self._carrot_bearing(float(self.get_parameter('tracker_lookahead_m').value))
                 self._track_route(command, bearing)
                 stage = 'tracker'
         else:
@@ -851,8 +857,8 @@ class OnnxPolicyNode(Node):
             self.waypoint_index += 1
         self.goal = self.waypoints[self.waypoint_index]
 
-    def _carrot_bearing(self) -> float:
-        carrot_x, carrot_y = self._carrot()
+    def _carrot_bearing(self, lookahead: float | None = None) -> float:
+        carrot_x, carrot_y = self._carrot(lookahead)
         x_position, y_position, yaw = self.pose
         heading = atan2(carrot_y - y_position, carrot_x - x_position)
         return atan2(sin(heading - yaw), cos(heading - yaw))
@@ -897,14 +903,15 @@ class OnnxPolicyNode(Node):
             i = j + 1
         return route
 
-    def _carrot(self) -> tuple[float, float]:
+    def _carrot(self, lookahead: float | None = None) -> tuple[float, float]:
         """Point ``goal_lookahead_m`` along the remaining route (or the goal).
 
         The carrot is not allowed past a sharp corner (> 50 degrees) until the
         robot is within 0.5 m of it; pure pursuit would otherwise cut the
         corner towards the rack end, which the policy treats as a wall ahead.
         """
-        lookahead = float(self.get_parameter('goal_lookahead_m').value)
+        if lookahead is None:
+            lookahead = float(self.get_parameter('goal_lookahead_m').value)
         x_position, y_position, _ = self.pose
         previous = (x_position, y_position)
         remaining = lookahead

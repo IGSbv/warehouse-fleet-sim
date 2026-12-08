@@ -171,3 +171,19 @@ class GuardTurnsTheOtherWayTest(unittest.TestCase):
         decision = guard.filter(0.0, pose, 0.0, 1.2, [(-2.62, -4.12), (-2.62, -4.37)], [])
         self.assertNotEqual(decision.mode, 'stop')
         self.assertTrue(abs(decision.angular) > 0.0 or decision.linear < 0.0)
+
+
+class GuardStopsForPersonTurningBackTest(unittest.TestCase):
+    def test_crossing_person_walking_into_route_stops_robot(self):
+        """Dynamic test 'classical crossing' (2026-12-08 22:44): the person
+        turned back south into the robot's path; the robot must be stopped
+        (not driving toward the person) when they meet."""
+        from warehouse_navigation.dynamic_guard import Agent, DynamicGuard
+        pose = (-0.26, -4.16, 0.46)
+        person = Agent(0.0, -3.40, vx=0.0, vy=-0.5, radius=0.25, ident='obstacle_1')
+        guard = DynamicGuard()
+        guard.obstacles = [person]
+        path = [(x, -4.12) for x in (0.0, 0.25, 0.5, 0.75, 1.0, 1.25)]
+        decision = guard.filter(0.0, pose, 0.43, 0.2, path, [])
+        self.assertIn(decision.mode, ('stop', 'reverse', 'turn'))
+        self.assertLessEqual(decision.linear, 0.0)

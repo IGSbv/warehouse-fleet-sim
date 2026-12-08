@@ -14,6 +14,7 @@ from std_msgs.msg import Bool
 from warehouse_interfaces.msg import Task, TaskResult
 
 from .dynamic_guard import DynamicGuard, PeerState, peer_agents, rear_clearance
+from .fleet_planning import PlanningContext, parked_peer_positions
 from .grid_map import WarehouseGridMap
 
 
@@ -30,7 +31,7 @@ class NavigationController(Node):
     def __init__(self):
         super().__init__('navigation_controller')
         self.declare_parameter('robot_id', 'robot_1')
-        self.declare_parameter('max_linear_speed', 0.35)
+        self.declare_parameter('max_linear_speed', 0.50)
         self.declare_parameter('max_angular_speed', 1.2)
         self.declare_parameter('waypoint_tolerance', 0.18)
         self.declare_parameter('stop_distance', 0.40)
@@ -40,6 +41,12 @@ class NavigationController(Node):
         self.declare_parameter('robot_count', 1)
         self.declare_parameter('robot_prefix', 'robot')
         self.declare_parameter('blocked_replan_s', 6.0)
+        # After a task the robot drives to a parking spot by the nearest end
+        # wall (same x as its spawn bay) instead of standing in a lane.
+        self.declare_parameter('park_after_task', True)
+        self.declare_parameter('parking_y', 5.375)
+        # Seconds to wait at a step-aside spot before resuming the route.
+        self.declare_parameter('step_aside_hold_s', 5.0)
         self.robot_id = str(self.get_parameter('robot_id').value)
         self.guard_enabled = bool(self.get_parameter('enable_dynamic_guard').value)
         self.guard = DynamicGuard()
@@ -50,6 +57,10 @@ class NavigationController(Node):
         self._last_replan_at = -1e9
         self._last_guard_log_at = -1e9
         self.grid = WarehouseGridMap()
+        self.planning = PlanningContext(self.grid)
+        self.home: tuple[float, float] | None = None
+        self.evade: dict | None = None
+        self._last_layer_replan_at = -1e9
         self.pose: tuple[float, float, float] | None = None
         self.goal: PoseStamped | None = None
         self.dropoff_goal: PoseStamped | None = None
@@ -67,6 +78,7 @@ class NavigationController(Node):
         self.create_subscription(PoseStamped, 'charging_goal', self._on_goal, 10)
         self.create_subscription(Task, 'assigned_task', self._on_task, 10)
         self.create_subscription(Bool, 'traffic_permitted', self._on_permission, 10)
+        self.create_subscription(Path, 'traffic_avoid', self._on_avoid, 10)
         prefix = str(self.get_parameter('robot_prefix').value)
         for index in range(1, int(self.get_parameter('robot_count').value) + 1):
             peer_id = f'{prefix}_{index}'
@@ -99,6 +111,9 @@ class NavigationController(Node):
         position = message.pose.pose.position
         self.pose = (position.x, position.y, _yaw_from_quaternion(message.pose.pose.orientation))
         self.speed = message.twist.twist.linear.x
+        if self.home is None:
+            parking_y = float(self.get_parameter('parking_y').value)
+            self.home = (position.x, -parking_y if position.y < 0.0 else parking_y)
         # Fleet assignment can arrive while Gazebo is still bringing up odometry.
         # Plan as soon as the first pose establishes the map-frame start cell.
         if not had_pose and self.goal is not None and not self.waypoints:
@@ -121,15 +136,67 @@ class NavigationController(Node):
             now = monotonic()
             peers = [(p.x, p.y) for p in self.peers.values() if now - p.stamp <= 1.0]
             self.guard.on_scan(now, self.pose, ranges, self.scan_angles, peers)
+            self.planning.layer.update(now, self.pose, ranges, self.scan_angles,
+                                      self.guard.tracker.stationary_points(now, self.planning.layer.min_still_s))
 
     def _on_goal(self, message):
         self.dropoff_goal = None
+        self.evade = None
         self._plan_to(message)
 
     def _on_task(self, task):
         self.active_task_id = task.task_id
         self.dropoff_goal = task.dropoff_pose
+        self.evade = None
         self._plan_to(task.pickup_pose)
+
+    def _parked_peers(self, now):
+        return parked_peer_positions(self.peers, now)
+
+    def _on_avoid(self, message):
+        """Traffic coordinator: route around these cells, or step aside."""
+        if self.pose is None:
+            return
+        now = monotonic()
+        cells = {self.grid.world_to_cell(p.pose.position.x, p.pose.position.y) for p in message.poses}
+        self.planning.set_avoid(cells, now)
+        resume = self.evade['resume'] if self.evade else self.goal
+        if resume is not None and self.evade is None:
+            route = self.planning.plan(now, self.pose, (resume.pose.position.x, resume.pose.position.y),
+                                      self._parked_peers(now))
+            if route:
+                self._adopt_route(route)
+                self.get_logger().info(f'{self.robot_id}: traffic avoid: rerouted around {len(cells)} cells '
+                                       f'({len(route)} waypoints).')
+                return
+        target = self.planning.step_aside_cell(now, self.pose, cells, self._parked_peers(now))
+        if target is None:
+            self.get_logger().warning(f'{self.robot_id}: traffic avoid: no route and no free spot to step aside.')
+            return
+        start = self.grid.world_to_cell(self.pose[0], self.pose[1])
+        blocked = self.planning.blocked(now, self.pose, self._parked_peers(now)) - cells
+        route = self.grid.astar(start, self.grid.world_to_cell(*target), blocked)
+        if not route:
+            return
+        self.evade = {'resume': resume, 'target': target, 'hold_until': None}
+        self._adopt_route(route)
+        self.get_logger().info(f'{self.robot_id}: traffic avoid: stepping aside to '
+                               f'({target[0]:.2f}, {target[1]:.2f}) to let others pass.')
+
+    def _adopt_route(self, cells):
+        self.waypoints = [self.grid.cell_to_world(cell) for cell in cells]
+        self.waypoint_index = 0
+        self._publish_path(self.waypoints)
+
+    def _go_home(self):
+        if (not bool(self.get_parameter('park_after_task').value) or self.home is None or self.pose is None
+                or hypot(self.home[0] - self.pose[0], self.home[1] - self.pose[1]) < 0.3):
+            return
+        goal = PoseStamped()
+        goal.header.frame_id = f'{self.robot_id}/odom'
+        goal.pose.position.x, goal.pose.position.y = self.home
+        goal.pose.orientation.w = 1.0
+        self._plan_to(goal)
 
     def _on_permission(self, message):
         self.traffic_permitted = message.data
@@ -139,9 +206,14 @@ class NavigationController(Node):
             self.goal = goal
             return
         self.goal = goal
-        cells = self.grid.astar(self.grid.world_to_cell(self.pose[0], self.pose[1]),
-                                self.grid.world_to_cell(goal.pose.position.x, goal.pose.position.y),
-                                blocked)
+        now = monotonic()
+        goal_xy = (goal.pose.position.x, goal.pose.position.y)
+        cells = self.planning.plan(now, self.pose, goal_xy, self._parked_peers(now), blocked)
+        if not cells and not keep_on_failure:
+            # Dynamic obstacles may close every route for now: fall back to
+            # the static map and let the guard and coordinator handle it.
+            cells = self.grid.astar(self.grid.world_to_cell(self.pose[0], self.pose[1]),
+                                    self.grid.world_to_cell(*goal_xy), blocked)
         if not cells and keep_on_failure:
             return
         self.waypoints = [self.grid.cell_to_world(cell) for cell in cells]
@@ -155,6 +227,16 @@ class NavigationController(Node):
     def _publish_remaining_path(self):
         if self.pose is None:
             return
+        now = monotonic()
+        if (self.waypoints and self.waypoint_index < len(self.waypoints) and self.evade is None
+                and self.goal is not None and now - self._last_layer_replan_at > 2.0
+                and self.planning.route_blocked(now, self.pose, self.waypoints[self.waypoint_index:],
+                                               self._parked_peers(now))):
+            self._last_layer_replan_at = now
+            before = len(self.waypoints) - self.waypoint_index
+            self._plan_to(self.goal, keep_on_failure=True)
+            self.get_logger().info(f'{self.robot_id}: replanned around obstacle seen by LiDAR '
+                                   f'({before} -> {len(self.waypoints) - self.waypoint_index} waypoints).')
         if self.waypoints and self.waypoint_index < len(self.waypoints):
             self._publish_path([(self.pose[0], self.pose[1])] + self.waypoints[self.waypoint_index:])
         else:
@@ -174,7 +256,27 @@ class NavigationController(Node):
             path.poses.append(waypoint)
         self.path_publisher.publish(path)
 
+    def _hold_aside(self):
+        """At the step-aside spot: wait, then resume the interrupted route."""
+        now = monotonic()
+        if self.evade['hold_until'] is None:
+            self.evade['hold_until'] = now + float(self.get_parameter('step_aside_hold_s').value)
+        if now < self.evade['hold_until']:
+            return
+        resume, self.evade = self.evade['resume'], None
+        if resume is not None:
+            self._plan_to(resume)
+            self.get_logger().info(f'{self.robot_id}: resuming route after stepping aside.')
+        else:
+            self.waypoints, self.waypoint_index = [], 0
+            self._go_home()
+
     def _control_step(self):
+        if (self.evade is not None and self.evade['hold_until'] is not None
+                and self.waypoint_index >= len(self.waypoints)):
+            self._publish_guarded(Twist())
+            self._hold_aside()
+            return
         if self.pose is None or not self.waypoints or self.waypoint_index >= len(self.waypoints):
             self._publish_guarded(Twist())
             return
@@ -184,12 +286,18 @@ class NavigationController(Node):
         if distance < float(self.get_parameter('waypoint_tolerance').value):
             self.waypoint_index += 1
             if self.waypoint_index >= len(self.waypoints):
+                if self.evade is not None:
+                    self._hold_aside()
+                    return
                 if self.dropoff_goal is not None:
                     next_goal, self.dropoff_goal = self.dropoff_goal, None
                     self._plan_to(next_goal)
                 else:
                     self._publish_stop()
+                    had_task = bool(self.active_task_id)
                     self._publish_task_success()
+                    if had_task:
+                        self._go_home()
                 return
             return
         if not self.traffic_permitted:
@@ -242,6 +350,7 @@ class NavigationController(Node):
     def _replan_if_blocked(self, decision, now):
         """Route around a stalled obstacle after waiting for it to clear."""
         if (decision.mode not in ('stop', 'turn') or not decision.blockers or self.goal is None
+                or self.evade is not None
                 or decision.stopped_for_s < float(self.get_parameter('blocked_replan_s').value)
                 or now - self._last_replan_at < 8.0):
             return

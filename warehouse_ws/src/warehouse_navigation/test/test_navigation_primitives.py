@@ -24,6 +24,15 @@ class NavigationPrimitivesTest(unittest.TestCase):
         self.assertTrue(result['robot_1'].allowed)
         self.assertFalse(result['robot_2'].allowed)
 
+    def test_grant_is_sticky_then_hands_over(self):
+        table = TimeSpaceReservationTable(max_grant_hold=4)
+        paths = {'robot_1': [(1, 1), (2, 1)], 'robot_2': [(2, 1), (1, 1)]}
+        winners = [next(r for r, d in table.arbitrate(paths).items() if d.allowed) for _ in range(6)]
+        # The first grant persists instead of alternating every cycle, then
+        # the waiting robot gets its turn once the hold limit is reached.
+        self.assertEqual(winners[:4], ['robot_1'] * 4)
+        self.assertEqual(winners[4], 'robot_2')
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -125,12 +125,15 @@ class WarehouseGridMap:
         return [100 if (x, y) in self.occupied else 0
                 for y in range(self.spec.height) for x in range(self.spec.width)]
 
-    def astar(self, start: Cell, goal: Cell, blocked: Iterable[Cell] = ()) -> list[Cell]:
+    def astar(self, start: Cell, goal: Cell, blocked: Iterable[Cell] = (),
+              extra_cost: dict[Cell, float] | None = None) -> list[Cell]:
         """Clearance-weighted 4-connected A*.
 
         ``blocked`` adds temporary obstacles (for example a stalled robot) for
         this query only; the start and goal cells are never blocked by it.
+        ``extra_cost`` adds a per-cell cost (e.g. near a pallet seen by LiDAR).
         """
+        extra_cost = extra_cost or {}
         if not self.is_free(start) or not self.is_free(goal):
             return []
         temporary = set(blocked) - {start, goal}
@@ -145,7 +148,7 @@ class WarehouseGridMap:
                              (current[0], current[1] + 1), (current[0], current[1] - 1)):
                 if not self.is_free(neighbor) or neighbor in temporary:
                     continue
-                candidate_cost = cost_so_far[current] + self.step_cost[neighbor]
+                candidate_cost = cost_so_far[current] + self.step_cost[neighbor] + extra_cost.get(neighbor, 0.0)
                 if self.traffic_rules:
                     candidate_cost += traffic_penalty(*self.cell_to_world(current),
                                                       neighbor[0] - current[0], neighbor[1] - current[1])

@@ -16,6 +16,10 @@ MODEL_PATH=${MODEL_PATH:-/mnt/c/IsaacSim_RL/warehouse_rl/logs/2026-09-14_18-53-0
 CONTROLLERS=${CONTROLLERS:-"rl classical"}
 SCENARIOS=${SCENARIOS:-"crossing headon fleet"}
 GUI=${GUI:-false}
+# Optional: fixed ROS domain (so watch windows can attach) and a symlink that
+# always points at the running test's launch log.
+DOMAIN=${DOMAIN:-}
+LOG_LINK=${LOG_LINK:-}
 out_dir="$workspace/tools/dynamic_test_results/$(date +%Y%m%d_%H%M%S)"
 mkdir -p "$out_dir"
 source /opt/ros/humble/setup.bash
@@ -41,13 +45,14 @@ for controller in $CONTROLLERS; do
   for scenario in $SCENARIOS; do
     name="${controller}_${scenario}"
     robots=1; [[ $scenario == fleet ]] && robots=5
-    export ROS_DOMAIN_ID=$((100 + RANDOM % 100))
+    export ROS_DOMAIN_ID=${DOMAIN:-$((100 + RANDOM % 100))}
     export GAZEBO_MASTER_URI="http://127.0.0.1:$((12000 + RANDOM % 1000))"
     echo "[$(date +%T)] START $name (robots=$robots)" | tee -a "$out_dir/STATUS.txt"
     extra=()
     [[ $controller == rl ]] && extra=(model_path:="$MODEL_PATH" provider:=cpu)
     setsid ros2 launch warehouse_gazebo system.launch.py robot_count:=$robots \
       controller:=$controller gui:=$GUI "${extra[@]}" > "$out_dir/$name.launch.log" 2>&1 &
+    [[ -n $LOG_LINK ]] && ln -sfn "$out_dir/$name.launch.log" "$LOG_LINK"
     lp=$!
     ready=0
     for _ in $(seq 1 120); do

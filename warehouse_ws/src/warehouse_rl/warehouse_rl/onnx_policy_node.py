@@ -24,6 +24,7 @@ from sensor_msgs.msg import LaserScan
 from std_msgs.msg import Bool
 from warehouse_interfaces.msg import RobotStatus, Task, TaskResult
 from warehouse_navigation.dynamic_guard import DynamicGuard, PeerState, peer_agents, rear_clearance
+from warehouse_navigation.fleet_planning import PlanningContext, parked_peer_positions
 from warehouse_navigation.grid_map import WarehouseGridMap, static_clearance
 
 from . import safety_shield
@@ -79,6 +80,11 @@ class OnnxPolicyNode(Node):
         self.declare_parameter('robot_count', 1)
         self.declare_parameter('robot_prefix', 'robot')
         self.declare_parameter('blocked_replan_s', 6.0)
+        # Same fleet behaviour as the classical controller: park by the end
+        # wall after a task, and step aside when the traffic coordinator says so.
+        self.declare_parameter('park_after_task', True)
+        self.declare_parameter('parking_y', 5.375)
+        self.declare_parameter('step_aside_hold_s', 5.0)
         # The policy was trained to reach goals 1.8-3.1 m ahead; feeding it the
         # next 0.25 m grid cell gives almost no steering signal.  Track the A*
         # route with a pure-pursuit carrot this far ahead instead.
@@ -104,6 +110,26 @@ class OnnxPolicyNode(Node):
         # goal a proportional go-to-goal law docks the robot instead.
         self.declare_parameter('terminal_approach_m', 1.2)
         self.declare_parameter('terminal_speed', 0.2)
+        # Training-envelope gate.  The certified policy only saw straight lane
+        # goals 1.8-3.1 m ahead with open space in front of it.  Outside that
+        # envelope (corners, rack faces close ahead, route bearing off-axis,
+        # goal close) a hand-written pure-pursuit route tracker drives instead.
+        # Hysteresis: the policy takes over only after the envelope has held
+        # for policy_enter_hold_s, and hands back as soon as the looser exit
+        # limits are crossed.  Both paths go through the certified shield and
+        # the dynamic guard.  Set enable_envelope_gate false to restore the
+        # previous policy-everywhere behaviour.
+        self.declare_parameter('enable_envelope_gate', True)
+        self.declare_parameter('policy_enter_bearing_rad', 0.30)
+        self.declare_parameter('policy_exit_bearing_rad', 0.60)
+        self.declare_parameter('policy_enter_front_m', 1.80)
+        self.declare_parameter('policy_exit_front_m', 1.30)
+        self.declare_parameter('policy_enter_goal_m', 2.20)
+        self.declare_parameter('policy_exit_goal_m', 1.60)
+        self.declare_parameter('policy_min_straight_m', 1.40)
+        self.declare_parameter('policy_enter_hold_s', 1.0)
+        self.declare_parameter('tracker_speed', 0.30)
+        self.declare_parameter('tracker_turn_gain', 2.0)
         self.robot_id = str(self.get_parameter('robot_id').value)
         self.config = EnvironmentConfig()
         model_path = Path(str(self.get_parameter('model_path').value))
@@ -128,6 +154,10 @@ class OnnxPolicyNode(Node):
             raise ValueError(f'Policy contract mismatch: input={model_input.shape}, output={model_output.shape}')
         self.input_name = model_input.name
         self.grid = WarehouseGridMap()
+        self.planning = PlanningContext(self.grid)
+        self.home: tuple[float, float] | None = None
+        self.evade: dict | None = None
+        self._last_layer_replan_at = -1e9
         self.pose: tuple[float, float, float] | None = None
         self.velocity = np.zeros(2, dtype=np.float32)
         self.battery = 1.0
@@ -155,12 +185,21 @@ class OnnxPolicyNode(Node):
         self._last_shield_log_at = 0.0
         self.guard_enabled = bool(self.get_parameter('enable_dynamic_guard').value)
         self._aligning = False
+        self._policy_active = False
+        self._envelope_since: float | None = None
         self._debug = os.environ.get('WAREHOUSE_RL_DEBUG', '') == '1'
         self._last_debug_at = 0.0
         self.guard = DynamicGuard()
         self.peers: dict[str, PeerState] = {}
         self._last_replan_at = -1e9
         self._last_guard_log_at = -1e9
+        # Per-stage time/distance accounting (logged as STAGE_STATS lines) so
+        # fleet runs can be broken down into align / policy / dock / guard /
+        # traffic time without a debugger.
+        self._stats: dict[str, float] = {}
+        self._stats_last_at: float | None = None
+        self._stats_stage = ''
+        self._stats_logged_at = 0.0
 
         assignment_qos = QoSProfile(
             depth=1, reliability=ReliabilityPolicy.RELIABLE,
@@ -176,6 +215,7 @@ class OnnxPolicyNode(Node):
         self.create_subscription(PoseStamped, 'charging_goal', self._on_non_task_goal, assignment_qos)
         self.create_subscription(Task, 'assigned_task', self._on_task, assignment_qos)
         self.create_subscription(Bool, 'traffic_permitted', self._on_permission, 10)
+        self.create_subscription(PathMessage, 'traffic_avoid', self._on_avoid, 10)
         prefix = str(self.get_parameter('robot_prefix').value)
         for index in range(1, int(self.get_parameter('robot_count').value) + 1):
             peer_id = f'{prefix}_{index}'
@@ -286,6 +326,9 @@ class OnnxPolicyNode(Node):
         self.pose = (position.x, position.y, _yaw(message.pose.pose.orientation))
         self.velocity[:] = (message.twist.twist.linear.x, message.twist.twist.angular.z)
         self.last_odom_at = monotonic()
+        if self.home is None:
+            parking_y = float(self.get_parameter('parking_y').value)
+            self.home = (position.x, -parking_y if position.y < 0.0 else parking_y)
         if first_pose and self.pending_goal is not None:
             pending, self.pending_goal = self.pending_goal, None
             self._plan_to(pending)
@@ -327,6 +370,8 @@ class OnnxPolicyNode(Node):
                                     np.inf, next_ranges)
             peers = [(p.x, p.y) for p in self.peers.values() if scan_time - p.stamp <= 1.0]
             self.guard.on_scan(scan_time, self.pose, guard_ranges, next_angles, peers)
+            self.planning.layer.update(scan_time, self.pose, guard_ranges, next_angles,
+                                      self.guard.tracker.stationary_points(scan_time, self.planning.layer.min_still_s))
 
     def _on_status(self, message: RobotStatus) -> None:
         self.battery = float(np.clip(message.battery_percentage / 100.0, 0.0, 1.0))
@@ -337,11 +382,74 @@ class OnnxPolicyNode(Node):
     def _on_non_task_goal(self, message: PoseStamped) -> None:
         self.active_task_id = ''
         self.dropoff_goal = None
+        self.evade = None
         self._plan_to(message)
+
+    def _parked_peers(self, now: float):
+        return parked_peer_positions(self.peers, now)
+
+    def _pose_goal(self, x: float, y: float) -> PoseStamped:
+        goal = PoseStamped()
+        goal.header.frame_id = f'{self.robot_id}/odom'
+        goal.pose.position.x, goal.pose.position.y = x, y
+        goal.pose.orientation.w = 1.0
+        return goal
+
+    def _on_avoid(self, message: PathMessage) -> None:
+        """Traffic coordinator: route around these cells, or step aside."""
+        if self.pose is None:
+            return
+        now = monotonic()
+        cells = {self.grid.world_to_cell(p.pose.position.x, p.pose.position.y) for p in message.poses}
+        self.planning.set_avoid(cells, now)
+        resume = self.evade['resume'] if self.evade else (self.waypoints[-1] if self.waypoints else None)
+        if resume is not None and self.evade is None:
+            route = self.planning.plan(now, self.pose, (resume.pose.position.x, resume.pose.position.y),
+                                      self._parked_peers(now))
+            if route:
+                self._plan_to(resume, keep_on_failure=True)
+                self.get_logger().info(f'{self.robot_id}: traffic avoid: rerouted around {len(cells)} cells '
+                                       f'({len(route)} waypoints).')
+                return
+        target = self.planning.step_aside_cell(now, self.pose, cells, self._parked_peers(now))
+        if target is None:
+            self.get_logger().warning(f'{self.robot_id}: traffic avoid: no route and no free spot to step aside.')
+            return
+        blocked = self.planning.blocked(now, self.pose, self._parked_peers(now)) - cells
+        dropoff = self.dropoff_goal
+        self._plan_to(self._pose_goal(*target), blocked, keep_on_failure=True, use_context=False)
+        self.dropoff_goal = dropoff
+        self.evade = {'resume': resume, 'hold_until': None}
+        self.get_logger().info(f'{self.robot_id}: traffic avoid: stepping aside to '
+                               f'({target[0]:.2f}, {target[1]:.2f}) to let others pass.')
+
+    def _go_home(self) -> None:
+        if (not bool(self.get_parameter('park_after_task').value) or self.home is None or self.pose is None
+                or hypot(self.home[0] - self.pose[0], self.home[1] - self.pose[1]) < 0.3):
+            return
+        self._plan_to(self._pose_goal(*self.home), keep_on_failure=True)
+
+    def _hold_aside(self, now: float) -> bool:
+        """While stepping aside: True when this control cycle is consumed."""
+        if self.evade is None or self.evade['hold_until'] is None:
+            return False
+        if now < self.evade['hold_until']:
+            stop = Twist()
+            self._apply_dynamic_guard(stop)
+            self.command_publisher.publish(stop)
+            return True
+        resume, self.evade = self.evade['resume'], None
+        if resume is not None:
+            self._plan_to(resume)
+            self.get_logger().info(f'{self.robot_id}: resuming route after stepping aside.')
+        else:
+            self._go_home()
+        return True
 
     def _on_task(self, task: Task) -> None:
         self.active_task_id = task.task_id
         self.dropoff_goal = task.dropoff_pose
+        self.evade = None
         self.get_logger().info(
             f'Received task {task.task_id!r}: pickup=('
             f'{task.pickup_pose.pose.position.x:.2f}, {task.pickup_pose.pose.position.y:.2f}), '
@@ -349,7 +457,8 @@ class OnnxPolicyNode(Node):
             f'{task.dropoff_pose.pose.position.y:.2f}).')
         self._plan_to(task.pickup_pose)
 
-    def _plan_to(self, final_goal: PoseStamped, blocked=(), keep_on_failure: bool = False) -> None:
+    def _plan_to(self, final_goal: PoseStamped, blocked=(), keep_on_failure: bool = False,
+                 use_context: bool = True) -> None:
         expected_frame = f'{self.robot_id}/odom'
         if final_goal.header.frame_id not in ('', expected_frame):
             self._fail_task(f'Goal frame {final_goal.header.frame_id!r} is not {expected_frame!r}.')
@@ -357,11 +466,17 @@ class OnnxPolicyNode(Node):
         if self.pose is None:
             self.pending_goal = final_goal
             return
-        cells = self.grid.astar(
-            self.grid.world_to_cell(self.pose[0], self.pose[1]),
-            self.grid.world_to_cell(final_goal.pose.position.x, final_goal.pose.position.y),
-            blocked,
-        )
+        goal_xy = (final_goal.pose.position.x, final_goal.pose.position.y)
+        cells = []
+        if use_context:
+            now = monotonic()
+            cells = self.planning.plan(now, self.pose, goal_xy, self._parked_peers(now), blocked)
+        if not cells and (not use_context or not keep_on_failure):
+            cells = self.grid.astar(
+                self.grid.world_to_cell(self.pose[0], self.pose[1]),
+                self.grid.world_to_cell(*goal_xy),
+                blocked,
+            )
         if not cells and keep_on_failure:
             return
         if not cells:
@@ -392,9 +507,35 @@ class OnnxPolicyNode(Node):
             f'Planned {len(self.waypoints)} waypoints to '
             f'({final_goal.pose.position.x:.2f}, {final_goal.pose.position.y:.2f}).')
 
+    def _account(self, now: float, stage: str, commanded: float = 0.0,
+                 shield_cut: bool = False, guard_cut: bool = False) -> None:
+        """Accumulate time and odometry distance per control stage."""
+        if self._stats_last_at is not None:
+            dt = min(0.5, now - self._stats_last_at)
+            st = self._stats
+            st[stage + '_t'] = st.get(stage + '_t', 0.0) + dt
+            st[stage + '_d'] = st.get(stage + '_d', 0.0) + abs(float(self.velocity[0])) * dt
+            st[stage + '_cmd'] = st.get(stage + '_cmd', 0.0) + commanded * dt
+            if shield_cut:
+                st[stage + '_shield_t'] = st.get(stage + '_shield_t', 0.0) + dt
+            if guard_cut:
+                st[stage + '_guard_t'] = st.get(stage + '_guard_t', 0.0) + dt
+            if stage != self._stats_stage:
+                st['switches'] = st.get('switches', 0.0) + 1.0
+        self._stats_last_at = now
+        self._stats_stage = stage
+        if now - self._stats_logged_at >= 10.0:
+            self._stats_logged_at = now
+            body = ' '.join(f'{k}={v:.1f}' for k, v in sorted(self._stats.items()))
+            self.get_logger().info(f'STAGE_STATS {body}')
+
     def _control(self) -> None:
         timeout = float(self.get_parameter('data_timeout_s').value)
         now = monotonic()
+        if self.pose is not None and self._hold_aside(now):
+            self._account(now, 'aside')
+            return
+        idle = self.goal is None
         ready = (self.pose is not None and self.goal is not None and self.ranges is not None and
                  now - self.last_odom_at <= timeout and now - self.last_scan_at <= timeout)
         if not ready or not self.traffic_permitted:
@@ -405,6 +546,7 @@ class OnnxPolicyNode(Node):
             self.history_primed = False
             self.history_index = 0
             self.shield_previous_scan_at = 0.0
+            self._account(now, 'idle' if idle else 'traffic' if ready else 'nodata')
             if ready:
                 # Holding for traffic: the guard may still back away slowly
                 # from a person walking into the robot.
@@ -434,32 +576,47 @@ class OnnxPolicyNode(Node):
         bearing = self._carrot_bearing()
         final = self.waypoints[-1].pose.position
         final_distance = hypot(final.x - self.pose[0], final.y - self.pose[1])
-        if final_distance <= float(self.get_parameter('terminal_approach_m').value):
+        terminal = final_distance <= float(self.get_parameter('terminal_approach_m').value)
+        gated = bool(self.get_parameter('enable_envelope_gate').value)
+        if terminal:
             # No shelf fits between two free cells this close, so dock
             # straight at the final goal.
             self.waypoint_index = len(self.waypoints) - 1
             self.goal = self.waypoints[-1]
             bearing = self._carrot_bearing()
             self._aligning = False
+            self._policy_active = False
+            self._envelope_since = None
             command.angular.z = float(np.clip(2.0 * bearing, -1.0, 1.0))
             command.linear.x = (0.0 if abs(bearing) > 0.6 else float(
                 self.get_parameter('terminal_speed').value
                 * max(0.0, cos(bearing)) * min(1.0, final_distance / 0.4 + 0.25)))
-        elif abs(bearing) > float(self.get_parameter('align_start_rad').value):
-            self._aligning = True
-        elif abs(bearing) < float(self.get_parameter('align_stop_rad').value):
-            self._aligning = False
-        if self._aligning:
-            command.linear.x = 0.0
-            command.angular.z = float(np.copysign(
-                float(self.get_parameter('align_turn_speed').value), bearing))
-        stage = ('dock' if final_distance <= float(self.get_parameter('terminal_approach_m').value)
-                 else 'align' if self._aligning else 'policy')
+            stage = 'dock'
+        elif gated:
+            self._update_envelope(now, bearing, front_clearance, final_distance)
+            if self._policy_active:
+                stage = 'policy'
+            else:
+                self._track_route(command, bearing)
+                stage = 'tracker'
+        else:
+            if abs(bearing) > float(self.get_parameter('align_start_rad').value):
+                self._aligning = True
+            elif abs(bearing) < float(self.get_parameter('align_stop_rad').value):
+                self._aligning = False
+            if self._aligning:
+                command.linear.x = 0.0
+                command.angular.z = float(np.copysign(
+                    float(self.get_parameter('align_turn_speed').value), bearing))
+            stage = 'align' if self._aligning else 'policy'
         before = (command.linear.x, command.angular.z)
         self._apply_lidar_safety(command, front_clearance)
         shielded = (command.linear.x, command.angular.z)
         self._apply_dynamic_guard(command)
         self.command_publisher.publish(command)
+        self._account(now, stage, before[0],
+                      shield_cut=shielded[0] < before[0] - 0.02,
+                      guard_cut=command.linear.x < shielded[0] - 0.02 or command.linear.x < 0.0)
         if self._debug and now - self._last_debug_at >= 1.0:
             self._last_debug_at = now
             self.get_logger().info(
@@ -468,6 +625,56 @@ class OnnxPolicyNode(Node):
                 f'front={front_clearance:.2f} cmd={before[0]:.2f},{before[1]:.2f} '
                 f'shield={shielded[0]:.2f},{shielded[1]:.2f} out={command.linear.x:.2f},{command.angular.z:.2f} '
                 f'permitted={self.traffic_permitted}')
+
+    def _straight_ahead(self) -> float:
+        """Route length ahead before the first corner sharper than 30 deg."""
+        previous = (self.pose[0], self.pose[1])
+        route = self._route_ahead()
+        length = 0.0
+        heading = None
+        for point in route:
+            segment = hypot(point[0] - previous[0], point[1] - previous[1])
+            if segment < 1e-6:
+                continue
+            direction = atan2(point[1] - previous[1], point[0] - previous[0])
+            if heading is not None and abs(atan2(sin(direction - heading), cos(direction - heading))) > 0.52:
+                break
+            heading = direction if heading is None else heading
+            length += segment
+            previous = point
+        return length
+
+    def _update_envelope(self, now: float, bearing: float, front: float, goal_distance: float) -> None:
+        """Hand the policy control only inside its training envelope."""
+        param = lambda name: float(self.get_parameter(name).value)  # noqa: E731
+        if self._policy_active:
+            if (abs(bearing) > param('policy_exit_bearing_rad') or front < param('policy_exit_front_m')
+                    or goal_distance < param('policy_exit_goal_m')
+                    or self._straight_ahead() < param('policy_min_straight_m') - 0.4):
+                self._policy_active = False
+                self._envelope_since = None
+            return
+        inside = (abs(bearing) <= param('policy_enter_bearing_rad') and front >= param('policy_enter_front_m')
+                  and goal_distance >= param('policy_enter_goal_m')
+                  and self._straight_ahead() >= param('policy_min_straight_m'))
+        if not inside:
+            self._envelope_since = None
+            return
+        if self._envelope_since is None:
+            self._envelope_since = now
+        if now - self._envelope_since >= param('policy_enter_hold_s'):
+            self._policy_active = True
+
+    def _track_route(self, command: Twist, bearing: float) -> None:
+        """Pure-pursuit route tracker used outside the policy envelope.
+
+        Turns in place when the carrot is more than ~35 deg off the heading,
+        otherwise drives at ``tracker_speed`` scaled by cos(bearing).
+        """
+        gain = float(self.get_parameter('tracker_turn_gain').value)
+        command.angular.z = float(np.clip(gain * bearing, -1.0, 1.0))
+        command.linear.x = (0.0 if abs(bearing) > 0.6 else float(
+            self.get_parameter('tracker_speed').value * max(0.0, cos(bearing))))
 
     def _apply_dynamic_guard(self, command: Twist) -> None:
         """Post-filter the shielded command against predicted moving obstacles."""
@@ -496,6 +703,7 @@ class OnnxPolicyNode(Node):
 
     def _replan_if_blocked(self, decision, now: float) -> None:
         if (decision.mode not in ('stop', 'turn') or not decision.blockers or not self.waypoints
+                or self.evade is not None
                 or decision.stopped_for_s < float(self.get_parameter('blocked_replan_s').value)
                 or now - self._last_replan_at < 8.0):
             return
@@ -521,6 +729,19 @@ class OnnxPolicyNode(Node):
         path = PathMessage()
         path.header.stamp = self.get_clock().now().to_msg()
         path.header.frame_id = f'{self.robot_id}/odom'
+        now = monotonic()
+        if (self.goal is not None and self.waypoints and self.evade is None
+                and now - self._last_layer_replan_at > 2.0
+                and self.planning.route_blocked(
+                    now, self.pose, [(w.pose.position.x, w.pose.position.y)
+                                     for w in self.waypoints[self.waypoint_index:]], self._parked_peers(now))):
+            self._last_layer_replan_at = now
+            before = len(self.waypoints) - self.waypoint_index
+            dropoff = self.dropoff_goal
+            self._plan_to(self.waypoints[-1], keep_on_failure=True)
+            self.dropoff_goal = dropoff
+            self.get_logger().info(f'{self.robot_id}: replanned around obstacle seen by LiDAR '
+                                   f'({before} -> {len(self.waypoints) - self.waypoint_index} waypoints).')
         if self.goal is not None and self.waypoints:
             current = PoseStamped()
             current.header = path.header
@@ -533,6 +754,12 @@ class OnnxPolicyNode(Node):
         self.waypoint_index += 1
         if self.waypoint_index < len(self.waypoints):
             self.goal = self.waypoints[self.waypoint_index]
+            return
+        if self.evade is not None:
+            self.goal = None
+            self.waypoints = []
+            self._stop()
+            self.evade['hold_until'] = monotonic() + float(self.get_parameter('step_aside_hold_s').value)
             return
         if self.dropoff_goal is not None:
             next_goal, self.dropoff_goal = self.dropoff_goal, None
@@ -547,6 +774,7 @@ class OnnxPolicyNode(Node):
             self.get_logger().info(
                 f'Task {self.active_task_id!r} drop-off reached; reporting success.')
             self._publish_result(TaskResult.SUCCEEDED, 'Pickup and drop-off goals reached.')
+            self._go_home()
 
     def _apply_lidar_safety(self, command: Twist, front_clearance: float) -> None:
         shield_config = self._shield_config()

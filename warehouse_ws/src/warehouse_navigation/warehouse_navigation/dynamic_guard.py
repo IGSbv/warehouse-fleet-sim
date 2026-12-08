@@ -41,7 +41,7 @@ class DynamicGuardConfig:
     horizon_s: float = 2.0
     step_s: float = 0.1
     obstacle_margin: float = 0.15     # required predicted gap to a person/unknown obstacle
-    robot_margin: float = 0.10        # required predicted gap to another fleet robot
+    robot_margin: float = 0.18        # required predicted gap to another fleet robot (rectangle to rectangle)
     min_planning_speed: float = 0.20  # speed assumed for "go" when the command is slower
     reverse_speed: float = 0.12
     rear_clearance_required: float = 0.70  # laser-measured range behind the robot
@@ -75,6 +75,14 @@ class Agent:
     is_robot: bool = False
     path: Sequence[Point] | None = None  # predicted along this path at ``speed``
     speed: float = 0.0
+    # LiDAR returns of a stationary obstacle (n, 2).  When set, clearance is
+    # measured to these points instead of the bounding circle, which bulges
+    # past the face of flat objects such as pallets and carts.
+    points: np.ndarray | None = None
+    # Fleet peers: footprint half extents and heading, so clearance is
+    # measured rectangle-to-rectangle instead of to a circumscribed circle.
+    half: tuple[float, float] | None = None
+    yaw: float = 0.0
 
     def __post_init__(self) -> None:
         self._track = None
@@ -86,6 +94,23 @@ class Agent:
             x, y, _ = self._track.pose_at(self.speed * t, 0.0)
             return x, y
         return self.x + self.vx * t, self.y + self.vy * t
+
+    def pose_at(self, t: float) -> tuple[float, float, float]:
+        if self._track is not None and self.speed * t > 1e-6:
+            return self._track.pose_at(self.speed * t, self.yaw)
+        x, y = self.position_at(t)
+        return x, y, self.yaw
+
+    def outline_at(self, t: float, per_side: int = 5) -> np.ndarray:
+        x, y, yaw = self.pose_at(t)
+        hx, hy = self.half
+        f = np.linspace(-1.0, 1.0, per_side)
+        local = np.concatenate([np.column_stack((f * hx, np.full_like(f, hy))),
+                                np.column_stack((f * hx, np.full_like(f, -hy))),
+                                np.column_stack((np.full_like(f, hx), f * hy)),
+                                np.column_stack((np.full_like(f, -hx), f * hy))])
+        c, s = cos(yaw), sin(yaw)
+        return np.column_stack((x + c * local[:, 0] - s * local[:, 1], y + s * local[:, 0] + c * local[:, 1]))
 
     @property
     def moving(self) -> bool:
@@ -114,6 +139,18 @@ def footprint_gap(px: float, py: float, pose: tuple[float, float, float],
     if ox <= 0.0 and oy <= 0.0:
         return max(ox, oy)
     return hypot(max(ox, 0.0), max(oy, 0.0))
+
+
+def _points_gap(points: np.ndarray, pose: tuple[float, float, float],
+                half: tuple[float, float] = (ROBOT_HALF_LENGTH, ROBOT_HALF_WIDTH)) -> np.ndarray:
+    """Vectorised ``footprint_gap`` for an (n, 2) array of points."""
+    x, y, yaw = pose
+    c, s = cos(yaw), sin(yaw)
+    dx, dy = points[:, 0] - x, points[:, 1] - y
+    ox = np.abs(c * dx + s * dy) - half[0]
+    oy = np.abs(-s * dx + c * dy) - half[1]
+    inside = (ox <= 0.0) & (oy <= 0.0)
+    return np.where(inside, np.maximum(ox, oy), np.hypot(np.maximum(ox, 0.0), np.maximum(oy, 0.0)))
 
 
 class _Polyline:
@@ -173,6 +210,9 @@ class _Track:
     vx: float = 0.0
     vy: float = 0.0
     hits: int = 1
+    born: float = 0.0
+    still_since: float | None = None      # when the track last started standing still
+    points: np.ndarray | None = None      # latest member returns, shape (n, 2), world frame
 
 
 class ObstacleTracker:
@@ -189,6 +229,10 @@ class ObstacleTracker:
     def extract(self, pose: tuple[float, float, float], ranges: np.ndarray, angles: np.ndarray,
                 peers: Sequence[Point] = ()) -> list[tuple[float, float, float]]:
         """Return (x, y, radius) world-frame clusters of non-static returns."""
+        return [cluster[:3] for cluster in self._clusters(pose, ranges, angles, peers)]
+
+    def _clusters(self, pose, ranges, angles, peers=()) -> list[tuple[float, float, float, np.ndarray]]:
+        """Clusters as (x, y, radius, member points)."""
         cfg = self.config
         x, y, yaw = pose
         lx, ly = x + LIDAR_OFFSET_X * cos(yaw), y + LIDAR_OFFSET_X * sin(yaw)
@@ -230,13 +274,13 @@ class ObstacleTracker:
             if norm > 1e-6:
                 cx += 0.5 * radius * dx / norm
                 cy += 0.5 * radius * dy / norm
-            result.append((cx, cy, radius))
+            result.append((cx, cy, radius, np.column_stack((px[members], py[members]))))
         return result
 
     def update(self, stamp: float, pose: tuple[float, float, float], ranges: np.ndarray,
                angles: np.ndarray, peers: Sequence[Point] = ()) -> list[Agent]:
         cfg = self.config
-        detections = self.extract(pose, ranges, angles, peers)
+        detections = self._clusters(pose, ranges, angles, peers)
         unmatched = set(range(len(detections)))
         for track in sorted(self.tracks, key=lambda t: -t.hits):
             dt = max(0.0, stamp - track.last_seen)
@@ -249,19 +293,38 @@ class ObstacleTracker:
             if best is None:
                 continue
             unmatched.discard(best)
-            track.x, track.y, track.radius = detections[best]
+            track.x, track.y, track.radius, track.points = detections[best]
             track.last_seen = stamp
             track.hits += 1
             track.history.append((stamp, track.x, track.y))
             while track.history and stamp - track.history[0][0] > cfg.velocity_window_s:
                 track.history.popleft()
             track.vx, track.vy = self._velocity(track.history)
+            if hypot(track.vx, track.vy) > 0.0 or self._spread(track.history) > 0.10:
+                track.still_since = None
+            elif track.still_since is None:
+                track.still_since = stamp
         for k in unmatched:
-            x, y, radius = detections[k]
-            self.tracks.append(_Track(self._next_id, x, y, radius, stamp, deque([(stamp, x, y)])))
+            x, y, radius, points = detections[k]
+            self.tracks.append(_Track(self._next_id, x, y, radius, stamp, deque([(stamp, x, y)]),
+                                      born=stamp, still_since=stamp, points=points))
             self._next_id += 1
         self.tracks = [t for t in self.tracks if stamp - t.last_seen <= cfg.track_timeout_s]
         return self.agents(stamp)
+
+    @staticmethod
+    def _spread(history: deque) -> float:
+        if len(history) < 2:
+            return 0.0
+        xs = [h[1] for h in history]
+        ys = [h[2] for h in history]
+        return hypot(max(xs) - min(xs), max(ys) - min(ys))
+
+    def stationary_points(self, stamp: float, min_still_s: float) -> list[np.ndarray]:
+        """Member returns (seen in this scan) of tracks standing still for ``min_still_s``."""
+        return [t.points for t in self.tracks
+                if t.points is not None and t.still_since is not None
+                and stamp - t.still_since >= min_still_s and stamp - t.last_seen <= 0.05]
 
     def _velocity(self, history: deque) -> tuple[float, float]:
         cfg = self.config
@@ -282,10 +345,16 @@ class ObstacleTracker:
         return vx, vy
 
     def agents(self, stamp: float) -> list[Agent]:
-        return [Agent(t.x + t.vx * max(0.0, stamp - t.last_seen),
-                      t.y + t.vy * max(0.0, stamp - t.last_seen),
-                      t.vx, t.vy, t.radius, ident=f'obstacle_{t.ident}')
-                for t in self.tracks if stamp - t.last_seen <= self.config.track_timeout_s]
+        agents = []
+        for t in self.tracks:
+            if stamp - t.last_seen > self.config.track_timeout_s:
+                continue
+            still = t.vx == 0.0 and t.vy == 0.0 and t.still_since is not None and stamp - t.still_since >= 0.5
+            agents.append(Agent(t.x + t.vx * max(0.0, stamp - t.last_seen),
+                                t.y + t.vy * max(0.0, stamp - t.last_seen),
+                                t.vx, t.vy, t.radius, ident=f'obstacle_{t.ident}',
+                                points=t.points if still and t.points is not None and len(t.points) >= 3 else None))
+        return agents
 
 
 # ------------------------------------------------------------------ decision
@@ -362,8 +431,7 @@ class DynamicGuard:
                 return GuardDecision(linear, angular, 'go')
             reason_agent = reverse.fault_agent
         elif abs(angular) > 0.05:
-            turn = self._evaluate_unicycle(pose, 0.0, angular, agents, cfg.turn_check_s)
-            if turn.any_time == inf:
+            if self._turn_ok(pose, angular, agents):
                 return GuardDecision(0.0, angular, 'go')
             reason_agent = None
         else:
@@ -385,11 +453,20 @@ class DynamicGuard:
             if reverse.fault_time == inf and reverse.any_time > stop.any_time + 0.2:
                 return GuardDecision(-cfg.reverse_speed, 0.0, 'reverse',
                                      reason + ' (backing away)', blockers)
-        if abs(angular) > 0.05 and stop.any_time == inf:
-            turn = self._evaluate_unicycle(pose, 0.0, angular, agents, cfg.turn_check_s)
-            if turn.any_time == inf:
-                return GuardDecision(0.0, angular, 'turn', reason, blockers)
+        if abs(angular) > 0.05 and self._turn_ok(pose, angular, agents):
+            return GuardDecision(0.0, angular, 'turn', reason, blockers)
         return GuardDecision(0.0, 0.0, 'stop', reason, blockers)
+
+    def _turn_ok(self, pose, angular, agents) -> bool:
+        """Turning in place is fine when it does not bring anything closer than
+        standing still would (a robot boxed in by neighbours must still be able
+        to rotate towards the way out)."""
+        horizon = self.config.turn_check_s
+        turn = self._evaluate_unicycle(pose, 0.0, angular, agents, horizon)
+        if turn.any_time == inf:
+            return True
+        hold = self._evaluate_unicycle(pose, 0.0, 0.0, agents, horizon)
+        return turn.min_gap >= min(hold.min_gap, 0.10) - 0.01 and turn.min_gap > 0.03
 
     def _margin(self, agent: Agent) -> float:
         return self.config.robot_margin if agent.is_robot else self.config.obstacle_margin
@@ -402,6 +479,34 @@ class DynamicGuard:
         fault_time, any_time, min_gap, fault_agent = inf, inf, inf, None
         for agent in agents:
             margin = self._margin(agent)
+            if agent.points is not None:
+                for (x, y, yaw), heading, t in zip(poses, headings, times):
+                    gaps = _points_gap(agent.points, (x, y, yaw))
+                    k = int(np.argmin(gaps))
+                    gap = float(gaps[k])
+                    min_gap = min(min_gap, gap)
+                    if gap >= margin:
+                        continue
+                    any_time = min(any_time, t)
+                    px, py = agent.points[k]
+                    if (heading is not None and t < fault_time
+                            and (heading[0] * (px - x) + heading[1] * (py - y)) > 0.0):
+                        fault_time, fault_agent = t, agent
+                continue
+            if agent.half is not None:
+                for (x, y, yaw), heading, t in zip(poses, headings, times):
+                    outline = agent.outline_at(t)
+                    gaps = _points_gap(outline, (x, y, yaw))
+                    gap = float(np.min(gaps))
+                    min_gap = min(min_gap, gap)
+                    if gap >= margin:
+                        continue
+                    any_time = min(any_time, t)
+                    ax, ay = agent.position_at(t)
+                    if (heading is not None and t < fault_time
+                            and (heading[0] * (ax - x) + heading[1] * (ay - y)) > 0.0):
+                        fault_time, fault_agent = t, agent
+                continue
             for (x, y, yaw), heading, t in zip(poses, headings, times):
                 ax, ay = agent.position_at(t)
                 gap = footprint_gap(ax, ay, (x, y, yaw)) - agent.radius
@@ -477,11 +582,12 @@ def peer_agents(own_id: str, peers: dict[str, PeerState], now: float,
         if robot_priority(peer_id) < own and state.path:
             agents.append(Agent(state.x, state.y, radius=ROBOT_CIRCUMRADIUS, ident=peer_id,
                                 is_robot=True, path=remaining_path((state.x, state.y), state.path),
-                                speed=speed))
+                                speed=speed, half=(ROBOT_HALF_LENGTH, ROBOT_HALF_WIDTH), yaw=state.yaw))
         else:
             agents.append(Agent(state.x, state.y, state.speed * cos(state.yaw),
                                 state.speed * sin(state.yaw), ROBOT_CIRCUMRADIUS,
-                                ident=peer_id, is_robot=True))
+                                ident=peer_id, is_robot=True, half=(ROBOT_HALF_LENGTH, ROBOT_HALF_WIDTH),
+                                yaw=state.yaw))
     return agents
 
 

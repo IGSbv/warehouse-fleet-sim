@@ -309,7 +309,13 @@ def run(args):
                                 # Like a real person: step sideways around it.
                                 person['detour'] = self._side_step(name, pose, ux, uy)
                             elif waited > 8.0:
-                                person['leg'] = (person['leg'] - 1) % len(route)
+                                previous = (person['leg'] - 1) % len(route)
+                                px, py, _ = route[previous]
+                                if math.hypot(px - pose[0], py - pose[1]) > 0.3:
+                                    person['leg'] = previous      # walk back the way they came
+                                else:
+                                    # Already at that end: wait a little, then try again.
+                                    person['dwell_until'] = now + 5.0
                                 person['blocked_since'] = None
                                 person['detour'] = None
                         else:
@@ -321,7 +327,7 @@ def run(args):
                 person['pub'].publish(cmd)
 
         def _free_spot(self, x, y, exclude):
-            if static_clearance(x, y) < PERSON_RADIUS + 0.1:
+            if static_clearance(x, y) < PERSON_RADIUS + 0.05:
                 return False
             for xmin, xmax, ymin, ymax, *_ in CLUTTER.values():
                 if xmin - 0.35 <= x <= xmax + 0.35 and ymin - 0.35 <= y <= ymax + 0.35:
@@ -332,8 +338,11 @@ def run(args):
             return all(math.hypot(tx - x, ty - y) > 0.75 for tx, ty in things)
 
         def _side_step(self, name, pose, ux, uy):
-            for offset in (0.6, -0.6, 0.4, -0.4):
-                x, y = pose[0] - uy * offset, pose[1] + ux * offset
+            # Sideways first, then sideways-and-back (a person makes room).
+            for side, back in ((0.6, 0.0), (-0.6, 0.0), (0.4, 0.0), (-0.4, 0.0),
+                               (0.6, 0.5), (-0.6, 0.5), (0.0, 0.8)):
+                x = pose[0] - uy * side - ux * back
+                y = pose[1] + ux * side - uy * back
                 if self._free_spot(x, y, name):
                     return (x, y)
             return None

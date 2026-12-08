@@ -364,6 +364,7 @@ class _Outcome:
     any_time: float        # first predicted conflict of any kind
     min_gap: float
     fault_agent: Agent | None = None
+    end_gap: float = inf   # clearance to the nearest agent at the end of the horizon
 
 
 class DynamicGuard:
@@ -440,7 +441,7 @@ class DynamicGuard:
             stop = self._evaluate_unicycle(pose, 0.0, 0.0, agents)
             if stop.any_time < inf and rear_clearance >= cfg.rear_clearance_required:
                 reverse = self._evaluate_unicycle(pose, -cfg.reverse_speed, 0.0, agents)
-                if reverse.fault_time == inf and reverse.any_time > stop.any_time + 0.2:
+                if reverse.fault_time == inf and self._backing_helps(stop, reverse):
                     return GuardDecision(-cfg.reverse_speed, 0.0, 'reverse', 'backing away')
             return GuardDecision(linear, angular, 'go')
 
@@ -450,12 +451,20 @@ class DynamicGuard:
         reason = f'yielding to {reason_agent.ident}' if reason_agent is not None else 'yielding'
         if stop.any_time < inf and rear_clearance >= cfg.rear_clearance_required:
             reverse = self._evaluate_unicycle(pose, -cfg.reverse_speed, 0.0, agents)
-            if reverse.fault_time == inf and reverse.any_time > stop.any_time + 0.2:
+            if reverse.fault_time == inf and self._backing_helps(stop, reverse):
                 return GuardDecision(-cfg.reverse_speed, 0.0, 'reverse',
                                      reason + ' (backing away)', blockers)
         if abs(angular) > 0.05 and self._turn_ok(pose, angular, agents):
             return GuardDecision(0.0, angular, 'turn', reason, blockers)
         return GuardDecision(0.0, 0.0, 'stop', reason, blockers)
+
+    @staticmethod
+    def _backing_helps(stop: _Outcome, reverse: _Outcome) -> bool:
+        """Backing away delays a conflict, or (already inside the margin, e.g. a
+        person standing next to the robot) opens up clearance; without the
+        second case a robot that can neither turn nor drive forward next to a
+        standing person stays frozen (measurement attempt 5)."""
+        return reverse.any_time > stop.any_time + 0.2 or reverse.end_gap > stop.end_gap + 0.04
 
     def _turn_ok(self, pose, angular, agents) -> bool:
         """Turning in place is fine when it does not bring anything closer than
@@ -496,12 +505,15 @@ class DynamicGuard:
         ``any_time`` is the first time anything is inside the margin at all.
         """
         fault_time, any_time, min_gap, fault_agent = inf, inf, inf, None
+        end_gap = inf
         here = poses[0]
         for agent in agents:
             margin = self._margin(agent)
             for pose, heading, t in zip(poses, headings, times):
                 gap = self._gap(agent, pose, t)
                 min_gap = min(min_gap, gap)
+                if t == times[-1]:
+                    end_gap = min(end_gap, gap)
                 if gap >= margin:
                     continue
                 any_time = min(any_time, t)
@@ -510,7 +522,7 @@ class DynamicGuard:
                 standing = self._gap(agent, here, t)
                 if gap < standing - 0.01 or (gap < 0.02 <= standing):
                     fault_time, fault_agent = t, agent
-        return _Outcome(fault_time, any_time, min_gap, fault_agent)
+        return _Outcome(fault_time, any_time, min_gap, fault_agent, end_gap)
 
     def _evaluate_path(self, pose, speed, path_ahead, agents) -> _Outcome:
         times = self._times()

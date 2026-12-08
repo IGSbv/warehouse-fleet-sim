@@ -134,3 +134,19 @@ class GuardLeavesCrampedSpotTest(unittest.TestCase):
         decision = DynamicGuard().filter(0.0, r4, 0.3, 0.0, [grid.cell_to_world(c) for c in route[1:]],
                                          peer_agents('robot_4', peers, 0.0))
         self.assertIn(decision.mode, ('go', 'slow', 'turn'))
+
+
+class GuardBacksAwayFromStandingPersonTest(unittest.TestCase):
+    def test_attempt5_round8_robot_is_not_frozen_next_to_person(self):
+        """Measurement attempt 5, round 8: robot_1 needed to turn round, a
+        person stood 0.6 m away; turning swept its corners into the margin and
+        forward motion closed in, so it stayed frozen for 600 s.  Backing away
+        opens clearance and must be allowed."""
+        from warehouse_navigation.dynamic_guard import Agent, DynamicGuard
+        pose = (0.10, -3.92, 0.91)
+        person = Agent(-0.02, -3.31, radius=0.25, ident='obstacle_1')
+        guard = DynamicGuard()
+        guard.obstacles = [person]
+        decision = guard.filter(0.0, pose, 0.0, 1.2, [(-0.12, -3.88), (-0.37, -3.88)], [])
+        self.assertIn(decision.mode, ('reverse', 'turn', 'go'))
+        self.assertTrue(decision.linear < 0.0 or abs(decision.angular) > 0.0)

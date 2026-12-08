@@ -128,7 +128,7 @@ class OnnxPolicyNode(Node):
         self.declare_parameter('policy_exit_goal_m', 1.60)
         self.declare_parameter('policy_min_straight_m', 1.40)
         self.declare_parameter('policy_enter_hold_s', 1.0)
-        self.declare_parameter('tracker_speed', 0.30)
+        self.declare_parameter('tracker_speed', 0.45)  # = policy max_linear_speed; shield certified for it
         self.declare_parameter('tracker_lookahead_m', 0.6)
         self.declare_parameter('tracker_turn_gain', 2.0)
         self.robot_id = str(self.get_parameter('robot_id').value)

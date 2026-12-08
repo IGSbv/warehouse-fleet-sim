@@ -150,3 +150,24 @@ class GuardBacksAwayFromStandingPersonTest(unittest.TestCase):
         decision = guard.filter(0.0, pose, 0.0, 1.2, [(-0.12, -3.88), (-0.37, -3.88)], [])
         self.assertIn(decision.mode, ('reverse', 'turn', 'go'))
         self.assertTrue(decision.linear < 0.0 or abs(decision.angular) > 0.0)
+
+
+class GuardTurnsTheOtherWayTest(unittest.TestCase):
+    def test_attempt6_round28_robot_turns_away_from_bin(self):
+        """Measurement attempt 6, round 28: robot_2 faced west 0.16 m below
+        bin_e and had to turn south; the short turn swung a corner into the
+        bin, so it stayed frozen for 600 s.  The long way round is clear."""
+        import numpy as np
+        from warehouse_navigation.dynamic_guard import Agent, DynamicGuard
+        xs, ys = np.meshgrid(np.linspace(-3.0, -2.6, 9), [-3.45])
+        bin_face = np.column_stack((xs.ravel(), ys.ravel()))
+        side = np.column_stack((np.full(5, -2.6), np.linspace(-3.45, -3.05, 5)))
+        bin_points = np.vstack((bin_face, side))
+        bin_agent = Agent(-2.8, -3.3, radius=0.25, ident='obstacle_4411', points=bin_points)
+        guard = DynamicGuard()
+        guard.obstacles = [bin_agent]
+        pose = (-2.6, -3.84, -3.12)
+        # Controller wants to face south (target below): turn with yaw increasing.
+        decision = guard.filter(0.0, pose, 0.0, 1.2, [(-2.62, -4.12), (-2.62, -4.37)], [])
+        self.assertNotEqual(decision.mode, 'stop')
+        self.assertTrue(abs(decision.angular) > 0.0 or decision.linear < 0.0)

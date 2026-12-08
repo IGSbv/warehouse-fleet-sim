@@ -456,6 +456,11 @@ class DynamicGuard:
                                      reason + ' (backing away)', blockers)
         if abs(angular) > 0.05 and self._turn_ok(pose, angular, agents):
             return GuardDecision(0.0, angular, 'turn', reason, blockers)
+        if abs(angular) > 0.05 and self._turn_ok(pose, -angular, agents):
+            # The short way round swings a corner into something (a bin, a
+            # person); turning the long way is slower but gets the robot
+            # pointed at its route (measurement attempt 6, round 28).
+            return GuardDecision(0.0, -angular, 'turn', reason + ' (turning the other way)', blockers)
         return GuardDecision(0.0, 0.0, 'stop', reason, blockers)
 
     @staticmethod
@@ -471,10 +476,19 @@ class DynamicGuard:
         standing still would (a robot boxed in by neighbours must still be able
         to rotate towards the way out)."""
         horizon = self.config.turn_check_s
-        turn = self._evaluate_unicycle(pose, 0.0, angular, agents, horizon)
+        # Static obstacles (measured LiDAR points of something standing still:
+        # a bin, a pallet) cannot move into the swing, so a turn only has to
+        # keep clear of them (2 cm).  People and robots keep the stricter rule.
+        static = [a for a in agents if a.points is not None]
+        others = [a for a in agents if a.points is None]
+        if static and self._evaluate_unicycle(pose, 0.0, angular, static, horizon).min_gap <= 0.02:
+            return False
+        if not others:
+            return True
+        turn = self._evaluate_unicycle(pose, 0.0, angular, others, horizon)
         if turn.any_time == inf:
             return True
-        hold = self._evaluate_unicycle(pose, 0.0, 0.0, agents, horizon)
+        hold = self._evaluate_unicycle(pose, 0.0, 0.0, others, horizon)
         return turn.min_gap >= min(hold.min_gap, 0.10) - 0.01 and turn.min_gap > 0.03
 
     def _margin(self, agent: Agent) -> float:

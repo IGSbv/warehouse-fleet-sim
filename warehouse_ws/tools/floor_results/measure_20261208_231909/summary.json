@@ -1,0 +1,175 @@
+{
+ "jobs": 300,
+ "succeeded": 299,
+ "rate": 0.9967,
+ "lower_95_exact": 0.9843,
+ "lower_95_wilson": 0.9852,
+ "rounds": [
+  {
+   "round": 1,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 2,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 3,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 4,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 5,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 6,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 7,
+   "ok": 9,
+   "of": 10
+  },
+  {
+   "round": 8,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 9,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 10,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 11,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 12,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 13,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 14,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 15,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 16,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 17,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 18,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 19,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 20,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 21,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 22,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 23,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 24,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 25,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 26,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 27,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 28,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 29,
+   "ok": 10,
+   "of": 10
+  },
+  {
+   "round": 30,
+   "ok": 10,
+   "of": 10
+  }
+ ],
+ "rounds_10_of_10": 29,
+ "mean_job_s": 124.8,
+ "contacts_logged": {
+  "robot_caused": 0,
+  "robot_robot": 0,
+  "obstacle_hit": 17
+ },
+ "failures": [
+  {
+   "task_id": "r007_robot_5_2_232011",
+   "outcome": "timeout",
+   "message": "no result after 600 s",
+   "contacts": []
+  }
+ ],
+ "current_round": 30
+}

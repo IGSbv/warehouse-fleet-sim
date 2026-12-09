@@ -1,0 +1,20 @@
+results -> /mnt/c/Users/SBV/Documents/ChatGPT/aiml/warehouse_ws/tools/dynamic_test_results/20261208_225205
+[22:52:10] START rl_crossing (robots=1)
+rl/crossing: PASS  tasks 1/1  contacts {'robot_caused': 0, 'obstacle_hit': 4, 'robot_robot': 0}  min gap -0.03
+[22:54:08] END rl_crossing
+[22:54:08] START rl_headon (robots=1)
+rl/headon: PASS  tasks 1/1  contacts {'robot_caused': 0, 'obstacle_hit': 0, 'robot_robot': 0}  min gap 0.442
+[22:56:08] END rl_headon
+[22:56:08] START rl_fleet (robots=5)
+rl/fleet: FAIL_TASK  tasks 3/5  contacts {'robot_caused': 0, 'obstacle_hit': 5, 'robot_robot': 0}  min gap -0.026
+[23:02:23] END rl_fleet
+[23:02:23] START classical_crossing (robots=1)
+classical/crossing: PASS  tasks 1/1  contacts {'robot_caused': 0, 'obstacle_hit': 5, 'robot_robot': 0}  min gap -0.026
+[23:03:44] END classical_crossing
+[23:03:44] START classical_headon (robots=1)
+classical/headon: PASS  tasks 1/1  contacts {'robot_caused': 0, 'obstacle_hit': 0, 'robot_robot': 0}  min gap 0.341
+[23:05:31] END classical_headon
+[23:05:31] START classical_fleet (robots=5)
+classical/fleet: PASS  tasks 5/5  contacts {'robot_caused': 0, 'obstacle_hit': 0, 'robot_robot': 0}  min gap 0.222
+[23:08:17] END classical_fleet
+DONE

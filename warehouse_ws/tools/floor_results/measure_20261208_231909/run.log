@@ -1,0 +1,691 @@
+spawn pallet_a: SpawnEntity: Successfully spawned entity [pallet_a]
+spawn pallet_b: SpawnEntity: Successfully spawned entity [pallet_b]
+spawn boxes_c: SpawnEntity: Successfully spawned entity [boxes_c]
+spawn cart_d: SpawnEntity: Successfully spawned entity [cart_d]
+spawn bin_e: SpawnEntity: Successfully spawned entity [bin_e]
+spawn stack_f: SpawnEntity: Successfully spawned entity [stack_f]
+spawn ped_picker: SpawnEntity: Successfully spawned entity [ped_picker]
+spawn ped_aisle: SpawnEntity: Successfully spawned entity [ped_aisle]
+spawn ped_loiter: SpawnEntity: Successfully spawned entity [ped_loiter]
+spawn ped_corridor: SpawnEntity: Successfully spawned entity [ped_corridor]
+spawn agv_north: SpawnEntity: Successfully spawned entity [agv_north]
+spawn agv_south: SpawnEntity: Successfully spawned entity [agv_south]
+World ready: clutter, people and AGVs placed.
+ROUND 1: 10 jobs queued
+assign r001_robot_1_1_232011: (-1.8, -1.0) -> (-1.0, 4.2)
+assign r001_robot_2_1_232011: (-5.95, 1.35) -> (2.5, -1.7)
+assign r001_robot_3_1_232011: (-1.8, -1.0) -> (0.5, 1.7)
+assign r001_robot_4_1_232011: (-4.0, 4.2) -> (5.95, -2.0)
+assign r001_robot_5_1_232011: (4.5, 4.2) -> (4.0, -3.8)
+result r001_robot_1_1_232011: success in 66.9 s Pickup and drop-off goals reached.
+assign r001_robot_1_2_232011: (0.5, 1.7) -> (2.5, -1.7)
+result r001_robot_2_1_232011: success in 105.8 s Pickup and drop-off goals reached.
+assign r001_robot_2_2_232011: (-3.5, 1.0) -> (-1.0, 4.2)
+result r001_robot_4_1_232011: success in 106.4 s Pickup and drop-off goals reached.
+assign r001_robot_4_2_232011: (-1.0, 4.2) -> (-5.95, 1.35)
+result r001_robot_1_2_232011: success in 95.6 s Pickup and drop-off goals reached.
+result r001_robot_5_1_232011: success in 139.8 s Pickup and drop-off goals reached.
+assign r001_robot_5_2_232011: (-4.0, -1.7) -> (0.5, 1.7)
+result r001_robot_3_1_232011: success in 171.6 s Pickup and drop-off goals reached.
+assign r001_robot_3_2_232011: (4.2, 1.0) -> (5.95, -2.0)
+result r001_robot_2_2_232011: success in 103.1 s Pickup and drop-off goals reached.
+result r001_robot_3_2_232011: success in 28.8 s Pickup and drop-off goals reached.
+result r001_robot_4_2_232011: success in 119.2 s Pickup and drop-off goals reached.
+CONTACT obstacle_hit robot_3-ped_picker {'robot_speed': -0.003}
+result r001_robot_5_2_232011: success in 112.7 s Pickup and drop-off goals reached.
+ROUND 1 done: 10/10 jobs succeeded
+ROUND 2: 10 jobs queued
+assign r002_robot_1_1_232011: (5.95, -2.0) -> (2.5, -1.7)
+assign r002_robot_2_1_232011: (-5.95, 1.35) -> (1.5, -3.8)
+assign r002_robot_3_1_232011: (4.2, 1.0) -> (4.0, -3.8)
+assign r002_robot_4_1_232011: (4.0, -3.8) -> (-4.5, -3.8)
+assign r002_robot_5_1_232011: (4.5, 4.2) -> (-1.8, -1.0)
+result r002_robot_1_1_232011: success in 70.2 s Pickup and drop-off goals reached.
+assign r002_robot_1_2_232011: (-1.8, -1.0) -> (4.2, 1.0)
+result r002_robot_4_1_232011: success in 112.6 s Pickup and drop-off goals reached.
+assign r002_robot_4_2_232011: (2.5, -1.7) -> (-1.8, -1.0)
+result r002_robot_2_1_232011: success in 140.5 s Pickup and drop-off goals reached.
+assign r002_robot_2_2_232011: (4.5, 4.2) -> (-4.0, -1.7)
+result r002_robot_1_2_232011: success in 91.8 s Pickup and drop-off goals reached.
+result r002_robot_3_1_232011: success in 147.7 s Pickup and drop-off goals reached.
+assign r002_robot_3_2_232011: (4.2, 1.0) -> (-4.5, -3.8)
+result r002_robot_5_1_232011: success in 152.2 s Pickup and drop-off goals reached.
+assign r002_robot_5_2_232011: (-4.5, -3.8) -> (4.2, 1.0)
+result r002_robot_4_2_232011: success in 69.4 s Pickup and drop-off goals reached.
+result r002_robot_3_2_232011: success in 285.1 s Pickup and drop-off goals reached.
+result r002_robot_5_2_232011: success in 265.2 s Pickup and drop-off goals reached.
+result r002_robot_2_2_232011: success in 416.9 s Pickup and drop-off goals reached.
+ROUND 2 done: 10/10 jobs succeeded
+ROUND 3: 10 jobs queued
+assign r003_robot_1_1_232011: (-3.5, 1.0) -> (5.95, -2.0)
+assign r003_robot_2_1_232011: (4.5, 4.2) -> (-5.95, 1.35)
+assign r003_robot_3_1_232011: (2.0, 4.2) -> (4.0, -3.8)
+assign r003_robot_4_1_232011: (-3.5, 1.0) -> (2.5, -1.7)
+assign r003_robot_5_1_232011: (-4.0, -1.7) -> (4.2, 1.0)
+result r003_robot_4_1_232011: success in 78.8 s Pickup and drop-off goals reached.
+assign r003_robot_4_2_232011: (1.5, -3.8) -> (-4.5, -3.8)
+result r003_robot_3_1_232011: success in 98.6 s Pickup and drop-off goals reached.
+assign r003_robot_3_2_232011: (-3.5, 1.0) -> (4.0, -3.8)
+result r003_robot_1_1_232011: success in 115.4 s Pickup and drop-off goals reached.
+assign r003_robot_1_2_232011: (-1.8, -1.0) -> (4.0, -3.8)
+result r003_robot_2_1_232011: success in 151.8 s Pickup and drop-off goals reached.
+assign r003_robot_2_2_232011: (4.2, 1.0) -> (4.0, -3.8)
+result r003_robot_4_2_232011: success in 62.9 s Pickup and drop-off goals reached.
+result r003_robot_5_1_232011: success in 144.6 s Pickup and drop-off goals reached.
+assign r003_robot_5_2_232011: (-5.95, 1.35) -> (2.5, -1.7)
+result r003_robot_1_2_232011: success in 83.4 s Pickup and drop-off goals reached.
+result r003_robot_3_2_232011: success in 157.2 s Pickup and drop-off goals reached.
+result r003_robot_5_2_232011: success in 106.6 s Pickup and drop-off goals reached.
+result r003_robot_2_2_232011: success in 133.4 s Pickup and drop-off goals reached.
+ROUND 3 done: 10/10 jobs succeeded
+ROUND 4: 10 jobs queued
+assign r004_robot_1_1_232011: (-5.95, 1.35) -> (4.0, -3.8)
+assign r004_robot_2_1_232011: (1.5, -3.8) -> (0.5, 1.7)
+assign r004_robot_3_1_232011: (-3.5, 1.0) -> (2.0, 4.2)
+assign r004_robot_4_1_232011: (4.0, -3.8) -> (-1.0, 4.2)
+assign r004_robot_5_1_232011: (2.0, 4.2) -> (4.2, 1.0)
+result r004_robot_3_1_232011: success in 72.1 s Pickup and drop-off goals reached.
+assign r004_robot_3_2_232011: (1.5, -3.8) -> (0.5, 1.7)
+result r004_robot_2_1_232011: success in 94.6 s Pickup and drop-off goals reached.
+assign r004_robot_2_2_232011: (-5.95, 1.35) -> (2.0, 4.2)
+result r004_robot_1_1_232011: success in 108.5 s Pickup and drop-off goals reached.
+assign r004_robot_1_2_232011: (5.95, -2.0) -> (-1.0, 4.2)
+result r004_robot_4_1_232011: success in 115.6 s Pickup and drop-off goals reached.
+assign r004_robot_4_2_232011: (-1.8, -1.0) -> (4.2, 1.0)
+result r004_robot_5_1_232011: success in 115.4 s Pickup and drop-off goals reached.
+assign r004_robot_5_2_232011: (-4.5, -3.8) -> (5.95, -2.0)
+result r004_robot_2_2_232011: success in 93.1 s Pickup and drop-off goals reached.
+result r004_robot_1_2_232011: success in 97.3 s Pickup and drop-off goals reached.
+result r004_robot_5_2_232011: success in 101.3 s Pickup and drop-off goals reached.
+result r004_robot_3_2_232011: success in 171.4 s Pickup and drop-off goals reached.
+result r004_robot_4_2_232011: success in 144.4 s Pickup and drop-off goals reached.
+ROUND 4 done: 10/10 jobs succeeded
+ROUND 5: 10 jobs queued
+assign r005_robot_1_1_232011: (4.2, 1.0) -> (-4.0, -1.7)
+assign r005_robot_2_1_232011: (-4.5, -3.8) -> (2.0, 4.2)
+assign r005_robot_3_1_232011: (-5.95, 1.35) -> (5.95, -2.0)
+assign r005_robot_4_1_232011: (1.5, -3.8) -> (5.95, -2.0)
+assign r005_robot_5_1_232011: (-4.5, -3.8) -> (-3.5, 1.0)
+result r005_robot_4_1_232011: success in 19.9 s Pickup and drop-off goals reached.
+assign r005_robot_4_2_232011: (-4.5, -3.8) -> (4.5, 4.2)
+result r005_robot_2_1_232011: success in 52.0 s Pickup and drop-off goals reached.
+assign r005_robot_2_2_232011: (0.5, 1.7) -> (1.5, -3.8)
+result r005_robot_5_1_232011: success in 44.9 s Pickup and drop-off goals reached.
+assign r005_robot_5_2_232011: (-4.0, 4.2) -> (4.0, -3.8)
+result r005_robot_3_1_232011: success in 112.6 s Pickup and drop-off goals reached.
+assign r005_robot_3_2_232011: (1.5, -3.8) -> (-4.5, -3.8)
+result r005_robot_4_2_232011: success in 107.6 s Pickup and drop-off goals reached.
+result r005_robot_5_2_232011: success in 81.4 s Pickup and drop-off goals reached.
+result r005_robot_1_1_232011: success in 176.8 s Pickup and drop-off goals reached.
+assign r005_robot_1_2_232011: (-3.5, 1.0) -> (2.5, -1.7)
+result r005_robot_3_2_232011: success in 49.0 s Pickup and drop-off goals reached.
+CONTACT obstacle_hit robot_5-ped_picker {'robot_speed': 0.002}
+result r005_robot_1_2_232011: success in 74.8 s Pickup and drop-off goals reached.
+result r005_robot_2_2_232011: success in 207.3 s Pickup and drop-off goals reached.
+ROUND 5 done: 10/10 jobs succeeded
+ROUND 6: 10 jobs queued
+assign r006_robot_1_1_232011: (-4.0, 4.2) -> (4.2, 1.0)
+assign r006_robot_2_1_232011: (5.95, -2.0) -> (-1.8, -1.0)
+assign r006_robot_3_1_232011: (2.0, 4.2) -> (-3.5, 1.0)
+assign r006_robot_4_1_232011: (-5.95, 1.35) -> (5.95, -2.0)
+assign r006_robot_5_1_232011: (-4.0, 4.2) -> (4.0, -3.8)
+result r006_robot_1_1_232011: success in 70.1 s Pickup and drop-off goals reached.
+assign r006_robot_1_2_232011: (5.95, -2.0) -> (4.2, 1.0)
+result r006_robot_1_2_232011: success in 42.8 s Pickup and drop-off goals reached.
+result r006_robot_2_1_232011: success in 122.0 s Pickup and drop-off goals reached.
+assign r006_robot_2_2_232011: (2.0, 4.2) -> (4.2, 1.0)
+result r006_robot_4_1_232011: success in 117.9 s Pickup and drop-off goals reached.
+assign r006_robot_4_2_232011: (-4.0, 4.2) -> (1.5, -3.8)
+result r006_robot_3_1_232011: success in 129.4 s Pickup and drop-off goals reached.
+assign r006_robot_3_2_232011: (5.95, -2.0) -> (-4.0, 4.2)
+result r006_robot_5_1_232011: success in 117.5 s Pickup and drop-off goals reached.
+assign r006_robot_5_2_232011: (-4.5, -3.8) -> (-3.5, 1.0)
+result r006_robot_2_2_232011: success in 73.2 s Pickup and drop-off goals reached.
+result r006_robot_5_2_232011: success in 100.7 s Pickup and drop-off goals reached.
+result r006_robot_4_2_232011: success in 118.9 s Pickup and drop-off goals reached.
+CONTACT obstacle_hit robot_4-ped_picker {'robot_speed': -0.001}
+result r006_robot_3_2_232011: success in 168.7 s Pickup and drop-off goals reached.
+ROUND 6 done: 10/10 jobs succeeded
+ROUND 7: 10 jobs queued
+assign r007_robot_1_1_232011: (-1.0, 4.2) -> (-4.0, 4.2)
+assign r007_robot_2_1_232011: (5.95, -2.0) -> (-4.0, 4.2)
+assign r007_robot_3_1_232011: (4.0, -3.8) -> (-4.0, 4.2)
+assign r007_robot_4_1_232011: (1.5, -3.8) -> (-4.0, -1.7)
+assign r007_robot_5_1_232011: (-1.0, 4.2) -> (-4.0, 4.2)
+result r007_robot_1_1_232011: success in 49.3 s Pickup and drop-off goals reached.
+assign r007_robot_1_2_232011: (-4.5, -3.8) -> (-1.8, -1.0)
+result r007_robot_1_2_232011: success in 100.5 s Pickup and drop-off goals reached.
+result r007_robot_4_1_232011: success in 135.3 s Pickup and drop-off goals reached.
+assign r007_robot_4_2_232011: (0.5, 1.7) -> (4.5, 4.2)
+result r007_robot_3_1_232011: success in 144.9 s Pickup and drop-off goals reached.
+assign r007_robot_3_2_232011: (2.0, 4.2) -> (5.95, -2.0)
+result r007_robot_2_1_232011: success in 158.2 s Pickup and drop-off goals reached.
+assign r007_robot_2_2_232011: (-4.0, 4.2) -> (-1.8, -1.0)
+result r007_robot_2_2_232011: success in 42.6 s Pickup and drop-off goals reached.
+result r007_robot_3_2_232011: success in 49.8 s Pickup and drop-off goals reached.
+result r007_robot_5_1_232011: success in 187.2 s Pickup and drop-off goals reached.
+assign r007_robot_5_2_232011: (1.5, -3.8) -> (4.5, 4.2)
+result r007_robot_4_2_232011: success in 103.5 s Pickup and drop-off goals reached.
+CONTACT obstacle_hit robot_4-ped_picker {'robot_speed': -0.002}
+result r007_robot_5_2_232011: timeout in 600.0 s no result after 600 s
+ROUND 7 done: 9/10 jobs succeeded
+ROUND 8: 10 jobs queued
+assign r008_robot_1_1_232011: (-4.0, 4.2) -> (2.0, 4.2)
+assign r008_robot_2_1_232011: (1.5, -3.8) -> (2.0, 4.2)
+assign r008_robot_3_1_232011: (-4.5, -3.8) -> (4.0, -3.8)
+assign r008_robot_4_1_232011: (4.5, 4.2) -> (5.95, -2.0)
+assign r008_robot_5_1_232011: (-5.95, 1.35) -> (-1.8, -1.0)
+result r008_robot_1_1_232011: success in 122.2 s Pickup and drop-off goals reached.
+assign r008_robot_1_2_232011: (4.5, 4.2) -> (-1.0, 4.2)
+result r008_robot_1_2_232011: success in 21.7 s Pickup and drop-off goals reached.
+result r008_robot_3_1_232011: success in 152.3 s Pickup and drop-off goals reached.
+assign r008_robot_3_2_232011: (4.2, 1.0) -> (-5.95, 1.35)
+result r008_robot_2_1_232011: success in 206.7 s Pickup and drop-off goals reached.
+assign r008_robot_2_2_232011: (-5.95, 1.35) -> (-4.0, 4.2)
+result r008_robot_4_1_232011: success in 214.1 s Pickup and drop-off goals reached.
+assign r008_robot_4_2_232011: (4.5, 4.2) -> (-4.5, -3.8)
+result r008_robot_2_2_232011: success in 44.7 s Pickup and drop-off goals reached.
+result r008_robot_5_1_232011: success in 262.3 s Pickup and drop-off goals reached.
+assign r008_robot_5_2_232011: (4.5, 4.2) -> (0.5, 1.7)
+result r008_robot_3_2_232011: success in 178.7 s Pickup and drop-off goals reached.
+result r008_robot_4_2_232011: success in 113.9 s Pickup and drop-off goals reached.
+result r008_robot_5_2_232011: success in 270.2 s Pickup and drop-off goals reached.
+ROUND 8 done: 10/10 jobs succeeded
+ROUND 9: 10 jobs queued
+assign r009_robot_1_1_232011: (4.5, 4.2) -> (-5.95, 1.35)
+assign r009_robot_2_1_232011: (2.5, -1.7) -> (-1.0, 4.2)
+assign r009_robot_3_1_232011: (0.5, 1.7) -> (4.5, 4.2)
+assign r009_robot_4_1_232011: (4.0, -3.8) -> (-4.0, 4.2)
+assign r009_robot_5_1_232011: (4.2, 1.0) -> (-3.5, 1.0)
+CONTACT obstacle_hit robot_4-ped_picker {'robot_speed': -0.0}
+result r009_robot_2_1_232011: success in 107.0 s Pickup and drop-off goals reached.
+assign r009_robot_2_2_232011: (2.5, -1.7) -> (-3.5, 1.0)
+result r009_robot_5_1_232011: success in 96.2 s Pickup and drop-off goals reached.
+assign r009_robot_5_2_232011: (2.5, -1.7) -> (2.0, 4.2)
+result r009_robot_4_1_232011: success in 105.0 s Pickup and drop-off goals reached.
+assign r009_robot_4_2_232011: (5.95, -2.0) -> (0.5, 1.7)
+result r009_robot_1_1_232011: success in 159.7 s Pickup and drop-off goals reached.
+assign r009_robot_1_2_232011: (4.0, -3.8) -> (-4.0, 4.2)
+result r009_robot_3_1_232011: success in 203.3 s Pickup and drop-off goals reached.
+assign r009_robot_3_2_232011: (-4.5, -3.8) -> (4.2, 1.0)
+result r009_robot_4_2_232011: success in 108.7 s Pickup and drop-off goals reached.
+result r009_robot_2_2_232011: success in 144.3 s Pickup and drop-off goals reached.
+result r009_robot_5_2_232011: success in 165.0 s Pickup and drop-off goals reached.
+CONTACT obstacle_hit robot_5-ped_picker {'robot_speed': -0.002}
+result r009_robot_1_2_232011: success in 221.6 s Pickup and drop-off goals reached.
+result r009_robot_3_2_232011: success in 186.8 s Pickup and drop-off goals reached.
+ROUND 9 done: 10/10 jobs succeeded
+ROUND 10: 10 jobs queued
+assign r010_robot_1_1_232011: (-3.5, 1.0) -> (4.2, 1.0)
+assign r010_robot_2_1_232011: (4.2, 1.0) -> (-4.0, 4.2)
+assign r010_robot_3_1_232011: (-4.0, -1.7) -> (4.0, -3.8)
+assign r010_robot_4_1_232011: (-4.5, -3.8) -> (0.5, 1.7)
+assign r010_robot_5_1_232011: (2.0, 4.2) -> (5.95, -2.0)
+result r010_robot_1_1_232011: success in 76.9 s Pickup and drop-off goals reached.
+assign r010_robot_1_2_232011: (-4.5, -3.8) -> (-1.0, 4.2)
+result r010_robot_5_1_232011: success in 96.9 s Pickup and drop-off goals reached.
+assign r010_robot_5_2_232011: (0.5, 1.7) -> (2.5, -1.7)
+result r010_robot_3_1_232011: success in 117.4 s Pickup and drop-off goals reached.
+assign r010_robot_3_2_232011: (5.95, -2.0) -> (-4.0, 4.2)
+result r010_robot_4_1_232011: success in 112.6 s Pickup and drop-off goals reached.
+assign r010_robot_4_2_232011: (4.2, 1.0) -> (2.0, 4.2)
+result r010_robot_2_1_232011: success in 155.7 s Pickup and drop-off goals reached.
+assign r010_robot_2_2_232011: (4.2, 1.0) -> (5.95, -2.0)
+result r010_robot_1_2_232011: success in 106.9 s Pickup and drop-off goals reached.
+result r010_robot_4_2_232011: success in 62.7 s Pickup and drop-off goals reached.
+result r010_robot_3_2_232011: success in 66.7 s Pickup and drop-off goals reached.
+result r010_robot_2_2_232011: success in 72.7 s Pickup and drop-off goals reached.
+result r010_robot_5_2_232011: success in 123.1 s Pickup and drop-off goals reached.
+ROUND 10 done: 10/10 jobs succeeded
+ROUND 11: 10 jobs queued
+assign r011_robot_1_1_232011: (-4.0, -1.7) -> (4.2, 1.0)
+assign r011_robot_2_1_232011: (4.5, 4.2) -> (-4.0, -1.7)
+CONTACT obstacle_hit robot_4-agv_south {'robot_speed': -0.202, 'agv_speed': 0.0}
+assign r011_robot_3_1_232011: (-4.0, -1.7) -> (-5.95, 1.35)
+CONTACT obstacle_hit robot_4-agv_south {'robot_speed': -0.0, 'agv_speed': 0.0}
+assign r011_robot_4_1_232011: (4.5, 4.2) -> (-5.95, 1.35)
+assign r011_robot_5_1_232011: (2.0, 4.2) -> (-5.95, 1.35)
+result r011_robot_1_1_232011: success in 111.2 s Pickup and drop-off goals reached.
+assign r011_robot_1_2_232011: (-4.5, -3.8) -> (-1.8, -1.0)
+result r011_robot_3_1_232011: success in 96.4 s Pickup and drop-off goals reached.
+assign r011_robot_3_2_232011: (4.5, 4.2) -> (2.5, -1.7)
+result r011_robot_5_1_232011: success in 147.0 s Pickup and drop-off goals reached.
+assign r011_robot_5_2_232011: (-4.5, -3.8) -> (-1.8, -1.0)
+result r011_robot_1_2_232011: success in 87.1 s Pickup and drop-off goals reached.
+result r011_robot_3_2_232011: success in 97.7 s Pickup and drop-off goals reached.
+result r011_robot_2_1_232011: success in 210.8 s Pickup and drop-off goals reached.
+assign r011_robot_2_2_232011: (5.95, -2.0) -> (-4.0, 4.2)
+result r011_robot_5_2_232011: success in 61.4 s Pickup and drop-off goals reached.
+result r011_robot_4_1_232011: success in 217.9 s Pickup and drop-off goals reached.
+assign r011_robot_4_2_232011: (5.95, -2.0) -> (-4.0, -1.7)
+result r011_robot_2_2_232011: success in 121.9 s Pickup and drop-off goals reached.
+result r011_robot_4_2_232011: success in 134.1 s Pickup and drop-off goals reached.
+ROUND 11 done: 10/10 jobs succeeded
+ROUND 12: 10 jobs queued
+assign r012_robot_1_1_232011: (-4.5, -3.8) -> (0.5, 1.7)
+assign r012_robot_2_1_232011: (-4.0, 4.2) -> (-4.5, -3.8)
+assign r012_robot_3_1_232011: (-4.5, -3.8) -> (-1.8, -1.0)
+assign r012_robot_4_1_232011: (-4.0, -1.7) -> (1.5, -3.8)
+assign r012_robot_5_1_232011: (-1.0, 4.2) -> (-3.5, 1.0)
+result r012_robot_3_1_232011: success in 46.6 s Pickup and drop-off goals reached.
+assign r012_robot_3_2_232011: (5.95, -2.0) -> (1.5, -3.8)
+result r012_robot_1_1_232011: success in 82.7 s Pickup and drop-off goals reached.
+assign r012_robot_1_2_232011: (2.0, 4.2) -> (5.95, -2.0)
+result r012_robot_2_1_232011: success in 94.3 s Pickup and drop-off goals reached.
+assign r012_robot_2_2_232011: (-4.0, -1.7) -> (-4.0, 4.2)
+result r012_robot_3_2_232011: success in 44.1 s Pickup and drop-off goals reached.
+result r012_robot_5_1_232011: success in 91.8 s Pickup and drop-off goals reached.
+assign r012_robot_5_2_232011: (4.5, 4.2) -> (0.5, 1.7)
+result r012_robot_2_2_232011: success in 49.3 s Pickup and drop-off goals reached.
+result r012_robot_4_1_232011: success in 147.0 s Pickup and drop-off goals reached.
+assign r012_robot_4_2_232011: (-3.5, 1.0) -> (-4.0, 4.2)
+result r012_robot_1_2_232011: success in 89.1 s Pickup and drop-off goals reached.
+result r012_robot_4_2_232011: success in 94.2 s Pickup and drop-off goals reached.
+result r012_robot_5_2_232011: success in 180.0 s Pickup and drop-off goals reached.
+ROUND 12 done: 10/10 jobs succeeded
+ROUND 13: 10 jobs queued
+assign r013_robot_1_1_232011: (4.5, 4.2) -> (-1.0, 4.2)
+assign r013_robot_2_1_232011: (-5.95, 1.35) -> (2.5, -1.7)
+assign r013_robot_3_1_232011: (4.5, 4.2) -> (-1.0, 4.2)
+assign r013_robot_4_1_232011: (0.5, 1.7) -> (5.95, -2.0)
+assign r013_robot_5_1_232011: (0.5, 1.7) -> (4.5, 4.2)
+result r013_robot_2_1_232011: success in 57.2 s Pickup and drop-off goals reached.
+assign r013_robot_2_2_232011: (2.0, 4.2) -> (1.5, -3.8)
+result r013_robot_1_1_232011: success in 65.9 s Pickup and drop-off goals reached.
+assign r013_robot_1_2_232011: (4.5, 4.2) -> (1.5, -3.8)
+result r013_robot_3_1_232011: success in 92.8 s Pickup and drop-off goals reached.
+assign r013_robot_3_2_232011: (4.0, -3.8) -> (-3.5, 1.0)
+result r013_robot_1_2_232011: success in 55.0 s Pickup and drop-off goals reached.
+CONTACT obstacle_hit robot_1-ped_picker {'robot_speed': -0.003}
+CONTACT obstacle_hit robot_3-agv_north {'robot_speed': -0.0, 'agv_speed': 0.0}
+CONTACT obstacle_hit robot_3-agv_north {'robot_speed': -0.0, 'agv_speed': 0.0}
+result r013_robot_4_1_232011: success in 156.1 s Pickup and drop-off goals reached.
+assign r013_robot_4_2_232011: (-4.0, 4.2) -> (2.0, 4.2)
+result r013_robot_2_2_232011: success in 159.3 s Pickup and drop-off goals reached.
+result r013_robot_3_2_232011: success in 152.6 s Pickup and drop-off goals reached.
+result r013_robot_4_2_232011: success in 85.1 s Pickup and drop-off goals reached.
+result r013_robot_5_1_232011: success in 368.9 s Pickup and drop-off goals reached.
+assign r013_robot_5_2_232011: (-5.95, 1.35) -> (5.95, -2.0)
+result r013_robot_5_2_232011: success in 150.1 s Pickup and drop-off goals reached.
+ROUND 13 done: 10/10 jobs succeeded
+ROUND 14: 10 jobs queued
+assign r014_robot_1_1_232011: (4.5, 4.2) -> (4.2, 1.0)
+assign r014_robot_2_1_232011: (-3.5, 1.0) -> (5.95, -2.0)
+assign r014_robot_3_1_232011: (0.5, 1.7) -> (4.2, 1.0)
+assign r014_robot_4_1_232011: (-1.0, 4.2) -> (1.5, -3.8)
+assign r014_robot_5_1_232011: (2.5, -1.7) -> (5.95, -2.0)
+result r014_robot_1_1_232011: success in 75.9 s Pickup and drop-off goals reached.
+assign r014_robot_1_2_232011: (4.5, 4.2) -> (-4.5, -3.8)
+result r014_robot_5_1_232011: success in 70.6 s Pickup and drop-off goals reached.
+assign r014_robot_5_2_232011: (-1.0, 4.2) -> (-4.5, -3.8)
+result r014_robot_3_1_232011: success in 94.9 s Pickup and drop-off goals reached.
+assign r014_robot_3_2_232011: (4.5, 4.2) -> (-4.5, -3.8)
+result r014_robot_2_1_232011: success in 232.3 s Pickup and drop-off goals reached.
+assign r014_robot_2_2_232011: (-1.8, -1.0) -> (0.5, 1.7)
+result r014_robot_3_2_232011: success in 155.6 s Pickup and drop-off goals reached.
+result r014_robot_4_1_232011: success in 243.6 s Pickup and drop-off goals reached.
+assign r014_robot_4_2_232011: (2.0, 4.2) -> (4.0, -3.8)
+result r014_robot_1_2_232011: success in 201.4 s Pickup and drop-off goals reached.
+result r014_robot_5_2_232011: success in 197.5 s Pickup and drop-off goals reached.
+result r014_robot_2_2_232011: success in 90.5 s Pickup and drop-off goals reached.
+result r014_robot_4_2_232011: success in 115.5 s Pickup and drop-off goals reached.
+ROUND 14 done: 10/10 jobs succeeded
+ROUND 15: 10 jobs queued
+assign r015_robot_1_1_232011: (-3.5, 1.0) -> (-1.0, 4.2)
+CONTACT obstacle_hit robot_2-ped_picker {'robot_speed': -0.0}
+assign r015_robot_2_1_232011: (5.95, -2.0) -> (4.5, 4.2)
+assign r015_robot_3_1_232011: (5.95, -2.0) -> (-5.95, 1.35)
+assign r015_robot_4_1_232011: (-4.5, -3.8) -> (0.5, 1.7)
+assign r015_robot_5_1_232011: (-3.5, 1.0) -> (-4.5, -3.8)
+result r015_robot_1_1_232011: success in 56.9 s Pickup and drop-off goals reached.
+assign r015_robot_1_2_232011: (-1.0, 4.2) -> (4.0, -3.8)
+result r015_robot_2_1_232011: success in 97.6 s Pickup and drop-off goals reached.
+assign r015_robot_2_2_232011: (-4.0, 4.2) -> (-3.5, 1.0)
+result r015_robot_3_1_232011: success in 128.2 s Pickup and drop-off goals reached.
+assign r015_robot_3_2_232011: (0.5, 1.7) -> (4.0, -3.8)
+result r015_robot_4_1_232011: success in 137.9 s Pickup and drop-off goals reached.
+assign r015_robot_4_2_232011: (1.5, -3.8) -> (-1.0, 4.2)
+result r015_robot_1_2_232011: success in 112.8 s Pickup and drop-off goals reached.
+result r015_robot_5_1_232011: success in 152.9 s Pickup and drop-off goals reached.
+assign r015_robot_5_2_232011: (-1.0, 4.2) -> (-4.5, -3.8)
+result r015_robot_2_2_232011: success in 89.6 s Pickup and drop-off goals reached.
+result r015_robot_3_2_232011: success in 152.1 s Pickup and drop-off goals reached.
+result r015_robot_4_2_232011: success in 181.1 s Pickup and drop-off goals reached.
+result r015_robot_5_2_232011: success in 198.5 s Pickup and drop-off goals reached.
+ROUND 15 done: 10/10 jobs succeeded
+ROUND 16: 10 jobs queued
+assign r016_robot_1_1_232011: (4.0, -3.8) -> (-5.95, 1.35)
+assign r016_robot_2_1_232011: (1.5, -3.8) -> (4.2, 1.0)
+assign r016_robot_3_1_232011: (0.5, 1.7) -> (-3.5, 1.0)
+assign r016_robot_4_1_232011: (-1.0, 4.2) -> (2.5, -1.7)
+assign r016_robot_5_1_232011: (5.95, -2.0) -> (-1.8, -1.0)
+result r016_robot_2_1_232011: success in 118.6 s Pickup and drop-off goals reached.
+assign r016_robot_2_2_232011: (-4.5, -3.8) -> (5.95, -2.0)
+result r016_robot_4_1_232011: success in 119.7 s Pickup and drop-off goals reached.
+assign r016_robot_4_2_232011: (1.5, -3.8) -> (-1.8, -1.0)
+result r016_robot_1_1_232011: success in 193.8 s Pickup and drop-off goals reached.
+assign r016_robot_1_2_232011: (1.5, -3.8) -> (0.5, 1.7)
+result r016_robot_3_1_232011: success in 186.4 s Pickup and drop-off goals reached.
+assign r016_robot_3_2_232011: (5.95, -2.0) -> (-5.95, 1.35)
+result r016_robot_5_1_232011: success in 174.9 s Pickup and drop-off goals reached.
+assign r016_robot_5_2_232011: (2.0, 4.2) -> (-1.8, -1.0)
+result r016_robot_4_2_232011: success in 78.0 s Pickup and drop-off goals reached.
+result r016_robot_2_2_232011: success in 102.9 s Pickup and drop-off goals reached.
+result r016_robot_5_2_232011: success in 146.4 s Pickup and drop-off goals reached.
+result r016_robot_3_2_232011: success in 189.1 s Pickup and drop-off goals reached.
+result r016_robot_1_2_232011: success in 235.9 s Pickup and drop-off goals reached.
+ROUND 16 done: 10/10 jobs succeeded
+ROUND 17: 10 jobs queued
+assign r017_robot_1_1_232011: (-4.0, 4.2) -> (-4.0, -1.7)
+assign r017_robot_2_1_232011: (4.5, 4.2) -> (4.0, -3.8)
+assign r017_robot_3_1_232011: (4.0, -3.8) -> (4.5, 4.2)
+assign r017_robot_4_1_232011: (4.2, 1.0) -> (-4.0, -1.7)
+assign r017_robot_5_1_232011: (-1.8, -1.0) -> (2.5, -1.7)
+CONTACT obstacle_hit robot_3-ped_picker {'robot_speed': 0.0}
+result r017_robot_5_1_232011: success in 52.8 s Pickup and drop-off goals reached.
+assign r017_robot_5_2_232011: (-5.95, 1.35) -> (-4.0, 4.2)
+result r017_robot_3_1_232011: success in 132.1 s Pickup and drop-off goals reached.
+assign r017_robot_3_2_232011: (5.95, -2.0) -> (4.5, 4.2)
+result r017_robot_1_1_232011: success in 155.0 s Pickup and drop-off goals reached.
+assign r017_robot_1_2_232011: (4.5, 4.2) -> (0.5, 1.7)
+result r017_robot_5_2_232011: success in 102.5 s Pickup and drop-off goals reached.
+result r017_robot_2_1_232011: success in 198.7 s Pickup and drop-off goals reached.
+assign r017_robot_2_2_232011: (4.2, 1.0) -> (1.5, -3.8)
+result r017_robot_3_2_232011: success in 116.0 s Pickup and drop-off goals reached.
+result r017_robot_4_1_232011: success in 386.3 s Pickup and drop-off goals reached.
+assign r017_robot_4_2_232011: (4.2, 1.0) -> (-1.8, -1.0)
+result r017_robot_1_2_232011: success in 282.5 s Pickup and drop-off goals reached.
+result r017_robot_2_2_232011: success in 234.3 s Pickup and drop-off goals reached.
+result r017_robot_4_2_232011: success in 148.3 s Pickup and drop-off goals reached.
+ROUND 17 done: 10/10 jobs succeeded
+ROUND 18: 10 jobs queued
+assign r018_robot_1_1_232011: (4.5, 4.2) -> (-5.95, 1.35)
+assign r018_robot_2_1_232011: (1.5, -3.8) -> (0.5, 1.7)
+assign r018_robot_3_1_232011: (-5.95, 1.35) -> (-1.8, -1.0)
+assign r018_robot_4_1_232011: (-1.8, -1.0) -> (1.5, -3.8)
+assign r018_robot_5_1_232011: (-5.95, 1.35) -> (4.5, 4.2)
+result r018_robot_4_1_232011: success in 49.0 s Pickup and drop-off goals reached.
+assign r018_robot_4_2_232011: (5.95, -2.0) -> (4.5, 4.2)
+result r018_robot_3_1_232011: success in 67.5 s Pickup and drop-off goals reached.
+assign r018_robot_3_2_232011: (4.5, 4.2) -> (-3.5, 1.0)
+result r018_robot_5_1_232011: success in 67.7 s Pickup and drop-off goals reached.
+assign r018_robot_5_2_232011: (1.5, -3.8) -> (4.5, 4.2)
+result r018_robot_2_1_232011: success in 142.2 s Pickup and drop-off goals reached.
+assign r018_robot_2_2_232011: (0.5, 1.7) -> (-1.8, -1.0)
+result r018_robot_1_1_232011: success in 190.1 s Pickup and drop-off goals reached.
+assign r018_robot_1_2_232011: (4.5, 4.2) -> (-4.0, -1.7)
+result r018_robot_4_2_232011: success in 118.7 s Pickup and drop-off goals reached.
+result r018_robot_5_2_232011: success in 140.0 s Pickup and drop-off goals reached.
+result r018_robot_2_2_232011: success in 131.0 s Pickup and drop-off goals reached.
+result r018_robot_1_2_232011: success in 130.3 s Pickup and drop-off goals reached.
+CONTACT obstacle_hit robot_3-ped_loiter {'robot_speed': 0.001}
+result r018_robot_3_2_232011: success in 279.0 s Pickup and drop-off goals reached.
+ROUND 18 done: 10/10 jobs succeeded
+ROUND 19: 10 jobs queued
+assign r019_robot_1_1_232011: (4.5, 4.2) -> (5.95, -2.0)
+assign r019_robot_2_1_232011: (-3.5, 1.0) -> (4.0, -3.8)
+assign r019_robot_3_1_232011: (-1.0, 4.2) -> (-5.95, 1.35)
+assign r019_robot_4_1_232011: (2.0, 4.2) -> (-4.0, 4.2)
+assign r019_robot_5_1_232011: (2.5, -1.7) -> (-4.5, -3.8)
+result r019_robot_1_1_232011: success in 90.6 s Pickup and drop-off goals reached.
+assign r019_robot_1_2_232011: (-4.5, -3.8) -> (4.5, 4.2)
+result r019_robot_3_1_232011: success in 121.6 s Pickup and drop-off goals reached.
+assign r019_robot_3_2_232011: (4.2, 1.0) -> (4.0, -3.8)
+result r019_robot_2_1_232011: success in 131.1 s Pickup and drop-off goals reached.
+assign r019_robot_2_2_232011: (-4.0, 4.2) -> (-4.5, -3.8)
+result r019_robot_5_1_232011: success in 109.5 s Pickup and drop-off goals reached.
+assign r019_robot_5_2_232011: (0.5, 1.7) -> (4.2, 1.0)
+result r019_robot_4_1_232011: success in 165.0 s Pickup and drop-off goals reached.
+assign r019_robot_4_2_232011: (-3.5, 1.0) -> (1.5, -3.8)
+result r019_robot_1_2_232011: success in 100.2 s Pickup and drop-off goals reached.
+CONTACT obstacle_hit robot_1-ped_picker {'robot_speed': 0.0}
+result r019_robot_2_2_232011: success in 107.0 s Pickup and drop-off goals reached.
+result r019_robot_5_2_232011: success in 112.4 s Pickup and drop-off goals reached.
+result r019_robot_3_2_232011: success in 125.0 s Pickup and drop-off goals reached.
+result r019_robot_4_2_232011: success in 143.2 s Pickup and drop-off goals reached.
+ROUND 19 done: 10/10 jobs succeeded
+ROUND 20: 10 jobs queued
+assign r020_robot_1_1_232011: (2.5, -1.7) -> (5.95, -2.0)
+assign r020_robot_2_1_232011: (4.5, 4.2) -> (-1.0, 4.2)
+assign r020_robot_3_1_232011: (-4.0, 4.2) -> (-1.0, 4.2)
+assign r020_robot_4_1_232011: (2.0, 4.2) -> (5.95, -2.0)
+assign r020_robot_5_1_232011: (-4.5, -3.8) -> (4.0, -3.8)
+result r020_robot_1_1_232011: success in 42.4 s Pickup and drop-off goals reached.
+assign r020_robot_1_2_232011: (-3.5, 1.0) -> (-1.0, 4.2)
+result r020_robot_3_1_232011: success in 49.5 s Pickup and drop-off goals reached.
+assign r020_robot_3_2_232011: (2.5, -1.7) -> (-3.5, 1.0)
+result r020_robot_2_1_232011: success in 78.9 s Pickup and drop-off goals reached.
+assign r020_robot_2_2_232011: (-4.5, -3.8) -> (4.0, -3.8)
+result r020_robot_5_1_232011: success in 76.5 s Pickup and drop-off goals reached.
+assign r020_robot_5_2_232011: (2.0, 4.2) -> (-1.0, 4.2)
+result r020_robot_4_1_232011: success in 101.4 s Pickup and drop-off goals reached.
+assign r020_robot_4_2_232011: (4.2, 1.0) -> (4.0, -3.8)
+result r020_robot_1_2_232011: success in 95.5 s Pickup and drop-off goals reached.
+result r020_robot_5_2_232011: success in 79.9 s Pickup and drop-off goals reached.
+result r020_robot_3_2_232011: success in 160.1 s Pickup and drop-off goals reached.
+result r020_robot_4_2_232011: success in 125.3 s Pickup and drop-off goals reached.
+result r020_robot_2_2_232011: success in 177.5 s Pickup and drop-off goals reached.
+ROUND 20 done: 10/10 jobs succeeded
+ROUND 21: 10 jobs queued
+assign r021_robot_1_1_232011: (-4.0, 4.2) -> (5.95, -2.0)
+assign r021_robot_2_1_232011: (2.0, 4.2) -> (4.2, 1.0)
+CONTACT obstacle_hit robot_5-ped_picker {'robot_speed': -0.003}
+assign r021_robot_3_1_232011: (-1.8, -1.0) -> (-4.5, -3.8)
+assign r021_robot_4_1_232011: (4.2, 1.0) -> (4.0, -3.8)
+assign r021_robot_5_1_232011: (-4.5, -3.8) -> (2.5, -1.7)
+result r021_robot_3_1_232011: success in 71.5 s Pickup and drop-off goals reached.
+assign r021_robot_3_2_232011: (4.2, 1.0) -> (1.5, -3.8)
+result r021_robot_1_1_232011: success in 87.7 s Pickup and drop-off goals reached.
+assign r021_robot_1_2_232011: (-1.8, -1.0) -> (4.2, 1.0)
+result r021_robot_4_1_232011: success in 71.4 s Pickup and drop-off goals reached.
+assign r021_robot_4_2_232011: (4.5, 4.2) -> (4.0, -3.8)
+result r021_robot_2_1_232011: success in 101.3 s Pickup and drop-off goals reached.
+assign r021_robot_2_2_232011: (-4.0, 4.2) -> (-1.0, 4.2)
+result r021_robot_5_1_232011: success in 113.1 s Pickup and drop-off goals reached.
+assign r021_robot_5_2_232011: (2.5, -1.7) -> (-4.5, -3.8)
+result r021_robot_2_2_232011: success in 55.3 s Pickup and drop-off goals reached.
+result r021_robot_4_2_232011: success in 90.4 s Pickup and drop-off goals reached.
+result r021_robot_3_2_232011: success in 99.2 s Pickup and drop-off goals reached.
+result r021_robot_5_2_232011: success in 54.9 s Pickup and drop-off goals reached.
+result r021_robot_1_2_232011: success in 122.5 s Pickup and drop-off goals reached.
+ROUND 21 done: 10/10 jobs succeeded
+ROUND 22: 10 jobs queued
+assign r022_robot_1_1_232011: (1.5, -3.8) -> (0.5, 1.7)
+assign r022_robot_2_1_232011: (1.5, -3.8) -> (-3.5, 1.0)
+assign r022_robot_3_1_232011: (1.5, -3.8) -> (-4.0, 4.2)
+assign r022_robot_4_1_232011: (-4.5, -3.8) -> (-3.5, 1.0)
+assign r022_robot_5_1_232011: (-5.95, 1.35) -> (1.5, -3.8)
+result r022_robot_2_1_232011: success in 77.5 s Pickup and drop-off goals reached.
+assign r022_robot_2_2_232011: (1.5, -3.8) -> (-3.5, 1.0)
+result r022_robot_4_1_232011: success in 85.7 s Pickup and drop-off goals reached.
+assign r022_robot_4_2_232011: (-1.0, 4.2) -> (4.0, -3.8)
+result r022_robot_3_1_232011: success in 119.8 s Pickup and drop-off goals reached.
+assign r022_robot_3_2_232011: (-4.5, -3.8) -> (2.5, -1.7)
+result r022_robot_1_1_232011: success in 137.8 s Pickup and drop-off goals reached.
+assign r022_robot_1_2_232011: (4.5, 4.2) -> (-1.0, 4.2)
+result r022_robot_5_1_232011: success in 150.4 s Pickup and drop-off goals reached.
+assign r022_robot_5_2_232011: (-4.0, 4.2) -> (2.5, -1.7)
+result r022_robot_1_2_232011: success in 52.2 s Pickup and drop-off goals reached.
+result r022_robot_2_2_232011: success in 128.6 s Pickup and drop-off goals reached.
+result r022_robot_3_2_232011: success in 79.5 s Pickup and drop-off goals reached.
+result r022_robot_4_2_232011: success in 157.0 s Pickup and drop-off goals reached.
+result r022_robot_5_2_232011: success in 132.3 s Pickup and drop-off goals reached.
+ROUND 22 done: 10/10 jobs succeeded
+ROUND 23: 10 jobs queued
+assign r023_robot_1_1_232011: (-1.8, -1.0) -> (5.95, -2.0)
+assign r023_robot_2_1_232011: (-4.5, -3.8) -> (4.0, -3.8)
+assign r023_robot_3_1_232011: (1.5, -3.8) -> (-4.5, -3.8)
+assign r023_robot_4_1_232011: (0.5, 1.7) -> (-4.5, -3.8)
+assign r023_robot_5_1_232011: (4.5, 4.2) -> (4.0, -3.8)
+result r023_robot_1_1_232011: success in 47.5 s Pickup and drop-off goals reached.
+assign r023_robot_1_2_232011: (-5.95, 1.35) -> (4.0, -3.8)
+result r023_robot_2_1_232011: success in 71.1 s Pickup and drop-off goals reached.
+assign r023_robot_2_2_232011: (2.0, 4.2) -> (-4.0, -1.7)
+result r023_robot_3_1_232011: success in 124.1 s Pickup and drop-off goals reached.
+assign r023_robot_3_2_232011: (4.5, 4.2) -> (0.5, 1.7)
+result r023_robot_5_1_232011: success in 141.8 s Pickup and drop-off goals reached.
+assign r023_robot_5_2_232011: (0.5, 1.7) -> (4.5, 4.2)
+result r023_robot_4_1_232011: success in 166.1 s Pickup and drop-off goals reached.
+assign r023_robot_4_2_232011: (4.0, -3.8) -> (4.5, 4.2)
+result r023_robot_1_2_232011: success in 152.4 s Pickup and drop-off goals reached.
+result r023_robot_4_2_232011: success in 80.8 s Pickup and drop-off goals reached.
+result r023_robot_3_2_232011: success in 146.2 s Pickup and drop-off goals reached.
+result r023_robot_2_2_232011: success in 231.4 s Pickup and drop-off goals reached.
+result r023_robot_5_2_232011: success in 172.6 s Pickup and drop-off goals reached.
+ROUND 23 done: 10/10 jobs succeeded
+ROUND 24: 10 jobs queued
+assign r024_robot_1_1_232011: (-3.5, 1.0) -> (2.5, -1.7)
+assign r024_robot_2_1_232011: (4.5, 4.2) -> (-4.0, 4.2)
+assign r024_robot_3_1_232011: (0.5, 1.7) -> (-3.5, 1.0)
+assign r024_robot_4_1_232011: (-3.5, 1.0) -> (2.5, -1.7)
+assign r024_robot_5_1_232011: (-4.0, 4.2) -> (4.5, 4.2)
+result r024_robot_2_1_232011: success in 70.2 s Pickup and drop-off goals reached.
+assign r024_robot_2_2_232011: (4.2, 1.0) -> (2.0, 4.2)
+result r024_robot_1_1_232011: success in 85.8 s Pickup and drop-off goals reached.
+assign r024_robot_1_2_232011: (4.5, 4.2) -> (4.0, -3.8)
+result r024_robot_5_1_232011: success in 80.0 s Pickup and drop-off goals reached.
+assign r024_robot_5_2_232011: (4.0, -3.8) -> (-4.0, -1.7)
+result r024_robot_1_2_232011: success in 97.2 s Pickup and drop-off goals reached.
+result r024_robot_3_1_232011: success in 177.0 s Pickup and drop-off goals reached.
+assign r024_robot_3_2_232011: (-1.8, -1.0) -> (-1.0, 4.2)
+result r024_robot_2_2_232011: success in 163.9 s Pickup and drop-off goals reached.
+result r024_robot_5_2_232011: success in 155.4 s Pickup and drop-off goals reached.
+result r024_robot_3_2_232011: success in 81.0 s Pickup and drop-off goals reached.
+result r024_robot_4_1_232011: success in 298.0 s Pickup and drop-off goals reached.
+assign r024_robot_4_2_232011: (1.5, -3.8) -> (5.95, -2.0)
+result r024_robot_4_2_232011: success in 44.1 s Pickup and drop-off goals reached.
+ROUND 24 done: 10/10 jobs succeeded
+ROUND 25: 10 jobs queued
+assign r025_robot_1_1_232011: (-4.0, -1.7) -> (2.5, -1.7)
+assign r025_robot_2_1_232011: (5.95, -2.0) -> (-1.0, 4.2)
+assign r025_robot_3_1_232011: (4.0, -3.8) -> (4.5, 4.2)
+assign r025_robot_4_1_232011: (2.5, -1.7) -> (-1.8, -1.0)
+assign r025_robot_5_1_232011: (-4.0, 4.2) -> (-3.5, 1.0)
+result r025_robot_1_1_232011: success in 37.6 s Pickup and drop-off goals reached.
+assign r025_robot_1_2_232011: (2.5, -1.7) -> (2.0, 4.2)
+result r025_robot_3_1_232011: success in 106.2 s Pickup and drop-off goals reached.
+assign r025_robot_3_2_232011: (-1.0, 4.2) -> (4.5, 4.2)
+result r025_robot_5_1_232011: success in 113.8 s Pickup and drop-off goals reached.
+assign r025_robot_5_2_232011: (4.2, 1.0) -> (-1.8, -1.0)
+result r025_robot_4_1_232011: success in 139.9 s Pickup and drop-off goals reached.
+assign r025_robot_4_2_232011: (2.5, -1.7) -> (-3.5, 1.0)
+result r025_robot_1_2_232011: success in 133.3 s Pickup and drop-off goals reached.
+result r025_robot_3_2_232011: success in 78.7 s Pickup and drop-off goals reached.
+result r025_robot_4_2_232011: success in 114.3 s Pickup and drop-off goals reached.
+result r025_robot_5_2_232011: success in 136.1 s Pickup and drop-off goals reached.
+result r025_robot_2_1_232011: success in 320.9 s Pickup and drop-off goals reached.
+assign r025_robot_2_2_232011: (-4.5, -3.8) -> (0.5, 1.7)
+result r025_robot_2_2_232011: success in 182.9 s Pickup and drop-off goals reached.
+ROUND 25 done: 10/10 jobs succeeded
+ROUND 26: 10 jobs queued
+assign r026_robot_1_1_232011: (-1.8, -1.0) -> (1.5, -3.8)
+assign r026_robot_2_1_232011: (-4.0, 4.2) -> (1.5, -3.8)
+assign r026_robot_3_1_232011: (4.5, 4.2) -> (1.5, -3.8)
+assign r026_robot_4_1_232011: (2.0, 4.2) -> (5.95, -2.0)
+assign r026_robot_5_1_232011: (-4.0, -1.7) -> (4.5, 4.2)
+result r026_robot_1_1_232011: success in 67.4 s Pickup and drop-off goals reached.
+assign r026_robot_1_2_232011: (-1.8, -1.0) -> (5.95, -2.0)
+result r026_robot_4_1_232011: success in 93.1 s Pickup and drop-off goals reached.
+assign r026_robot_4_2_232011: (-4.0, 4.2) -> (0.5, 1.7)
+result r026_robot_5_1_232011: success in 86.5 s Pickup and drop-off goals reached.
+assign r026_robot_5_2_232011: (2.5, -1.7) -> (-5.95, 1.35)
+result r026_robot_1_2_232011: success in 74.1 s Pickup and drop-off goals reached.
+result r026_robot_3_1_232011: success in 128.7 s Pickup and drop-off goals reached.
+assign r026_robot_3_2_232011: (5.95, -2.0) -> (0.5, 1.7)
+result r026_robot_5_2_232011: success in 74.4 s Pickup and drop-off goals reached.
+result r026_robot_2_1_232011: success in 208.4 s Pickup and drop-off goals reached.
+assign r026_robot_2_2_232011: (4.2, 1.0) -> (-1.0, 4.2)
+result r026_robot_4_2_232011: success in 170.4 s Pickup and drop-off goals reached.
+result r026_robot_2_2_232011: success in 75.8 s Pickup and drop-off goals reached.
+result r026_robot_3_2_232011: success in 227.3 s Pickup and drop-off goals reached.
+ROUND 26 done: 10/10 jobs succeeded
+ROUND 27: 10 jobs queued
+assign r027_robot_1_1_232011: (-4.0, 4.2) -> (5.95, -2.0)
+assign r027_robot_2_1_232011: (2.5, -1.7) -> (4.5, 4.2)
+assign r027_robot_3_1_232011: (-1.0, 4.2) -> (4.0, -3.8)
+assign r027_robot_4_1_232011: (-1.0, 4.2) -> (-3.5, 1.0)
+assign r027_robot_5_1_232011: (1.5, -3.8) -> (-1.0, 4.2)
+result r027_robot_4_1_232011: success in 49.6 s Pickup and drop-off goals reached.
+assign r027_robot_4_2_232011: (4.5, 4.2) -> (-4.0, 4.2)
+result r027_robot_1_1_232011: success in 84.6 s Pickup and drop-off goals reached.
+assign r027_robot_1_2_232011: (-5.95, 1.35) -> (1.5, -3.8)
+result r027_robot_2_1_232011: success in 87.5 s Pickup and drop-off goals reached.
+assign r027_robot_2_2_232011: (1.5, -3.8) -> (-1.8, -1.0)
+result r027_robot_5_1_232011: success in 83.7 s Pickup and drop-off goals reached.
+assign r027_robot_5_2_232011: (0.5, 1.7) -> (2.5, -1.7)
+result r027_robot_4_2_232011: success in 99.2 s Pickup and drop-off goals reached.
+result r027_robot_3_1_232011: success in 167.9 s Pickup and drop-off goals reached.
+assign r027_robot_3_2_232011: (-4.5, -3.8) -> (-1.8, -1.0)
+result r027_robot_1_2_232011: success in 140.9 s Pickup and drop-off goals reached.
+result r027_robot_2_2_232011: success in 140.8 s Pickup and drop-off goals reached.
+result r027_robot_5_2_232011: success in 131.8 s Pickup and drop-off goals reached.
+CONTACT obstacle_hit robot_4-ped_picker {'robot_speed': -0.003}
+result r027_robot_3_2_232011: success in 107.7 s Pickup and drop-off goals reached.
+ROUND 27 done: 10/10 jobs succeeded
+ROUND 28: 10 jobs queued
+assign r028_robot_1_1_232011: (-5.95, 1.35) -> (0.5, 1.7)
+assign r028_robot_2_1_232011: (0.5, 1.7) -> (4.5, 4.2)
+assign r028_robot_3_1_232011: (-4.0, -1.7) -> (4.0, -3.8)
+assign r028_robot_4_1_232011: (2.0, 4.2) -> (4.2, 1.0)
+assign r028_robot_5_1_232011: (-3.5, 1.0) -> (5.95, -2.0)
+result r028_robot_1_1_232011: success in 52.2 s Pickup and drop-off goals reached.
+assign r028_robot_1_2_232011: (5.95, -2.0) -> (4.5, 4.2)
+result r028_robot_3_1_232011: success in 39.9 s Pickup and drop-off goals reached.
+assign r028_robot_3_2_232011: (4.5, 4.2) -> (5.95, -2.0)
+result r028_robot_2_1_232011: success in 102.7 s Pickup and drop-off goals reached.
+assign r028_robot_2_2_232011: (-4.5, -3.8) -> (-5.95, 1.35)
+result r028_robot_1_2_232011: success in 80.9 s Pickup and drop-off goals reached.
+result r028_robot_3_2_232011: success in 115.2 s Pickup and drop-off goals reached.
+result r028_robot_4_1_232011: success in 153.2 s Pickup and drop-off goals reached.
+assign r028_robot_4_2_232011: (2.0, 4.2) -> (-4.0, 4.2)
+result r028_robot_5_1_232011: success in 159.5 s Pickup and drop-off goals reached.
+assign r028_robot_5_2_232011: (-4.5, -3.8) -> (0.5, 1.7)
+result r028_robot_4_2_232011: success in 75.3 s Pickup and drop-off goals reached.
+result r028_robot_2_2_232011: success in 170.8 s Pickup and drop-off goals reached.
+result r028_robot_5_2_232011: success in 191.2 s Pickup and drop-off goals reached.
+ROUND 28 done: 10/10 jobs succeeded
+ROUND 29: 10 jobs queued
+assign r029_robot_1_1_232011: (-4.0, -1.7) -> (2.5, -1.7)
+assign r029_robot_2_1_232011: (4.0, -3.8) -> (-3.5, 1.0)
+assign r029_robot_3_1_232011: (0.5, 1.7) -> (4.0, -3.8)
+assign r029_robot_4_1_232011: (-1.8, -1.0) -> (2.0, 4.2)
+assign r029_robot_5_1_232011: (1.5, -3.8) -> (5.95, -2.0)
+result r029_robot_1_1_232011: success in 43.6 s Pickup and drop-off goals reached.
+assign r029_robot_1_2_232011: (-5.95, 1.35) -> (2.5, -1.7)
+result r029_robot_5_1_232011: success in 21.7 s Pickup and drop-off goals reached.
+assign r029_robot_5_2_232011: (4.5, 4.2) -> (2.5, -1.7)
+result r029_robot_4_1_232011: success in 90.0 s Pickup and drop-off goals reached.
+assign r029_robot_4_2_232011: (-4.0, 4.2) -> (-5.95, 1.35)
+result r029_robot_2_1_232011: success in 109.4 s Pickup and drop-off goals reached.
+assign r029_robot_2_2_232011: (-3.5, 1.0) -> (-4.5, -3.8)
+result r029_robot_1_2_232011: success in 83.9 s Pickup and drop-off goals reached.
+result r029_robot_5_2_232011: success in 80.0 s Pickup and drop-off goals reached.
+result r029_robot_4_2_232011: success in 29.1 s Pickup and drop-off goals reached.
+result r029_robot_2_2_232011: success in 32.3 s Pickup and drop-off goals reached.
+result r029_robot_3_1_232011: success in 162.0 s Pickup and drop-off goals reached.
+assign r029_robot_3_2_232011: (0.5, 1.7) -> (-4.5, -3.8)
+result r029_robot_3_2_232011: success in 250.6 s Pickup and drop-off goals reached.
+ROUND 29 done: 10/10 jobs succeeded
+ROUND 30: 10 jobs queued
+assign r030_robot_1_1_232011: (4.5, 4.2) -> (-4.0, -1.7)
+assign r030_robot_2_1_232011: (1.5, -3.8) -> (-4.0, 4.2)
+assign r030_robot_3_1_232011: (0.5, 1.7) -> (4.5, 4.2)
+assign r030_robot_4_1_232011: (4.2, 1.0) -> (4.0, -3.8)
+assign r030_robot_5_1_232011: (-5.95, 1.35) -> (5.95, -2.0)
+result r030_robot_3_1_232011: success in 92.0 s Pickup and drop-off goals reached.
+assign r030_robot_3_2_232011: (-4.0, 4.2) -> (5.95, -2.0)
+result r030_robot_2_1_232011: success in 102.2 s Pickup and drop-off goals reached.
+assign r030_robot_2_2_232011: (2.0, 4.2) -> (-4.5, -3.8)
+result r030_robot_4_1_232011: success in 109.0 s Pickup and drop-off goals reached.
+assign r030_robot_4_2_232011: (0.5, 1.7) -> (-4.0, 4.2)
+result r030_robot_5_1_232011: success in 160.7 s Pickup and drop-off goals reached.
+assign r030_robot_5_2_232011: (-4.5, -3.8) -> (4.5, 4.2)
+result r030_robot_1_1_232011: success in 207.1 s Pickup and drop-off goals reached.
+assign r030_robot_1_2_232011: (4.0, -3.8) -> (-5.95, 1.35)
+result r030_robot_2_2_232011: success in 107.3 s Pickup and drop-off goals reached.
+result r030_robot_3_2_232011: success in 127.7 s Pickup and drop-off goals reached.
+result r030_robot_1_2_232011: success in 82.7 s Pickup and drop-off goals reached.
+result r030_robot_5_2_232011: success in 105.5 s Pickup and drop-off goals reached.
+result r030_robot_4_2_232011: success in 189.2 s Pickup and drop-off goals reached.
+ROUND 30 done: 10/10 jobs succeeded
+TARGET REACHED

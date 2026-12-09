@@ -170,6 +170,13 @@ class PlanningContext:
                 # Moving through the keep-out area is allowed only to leave it.
                 if neighbour in keep_out and cell not in keep_out:
                     continue
+                # Do not squeeze past another robot to reach the spot (it may
+                # be the very robot we are giving way to); only leaving our own
+                # surroundings may cross a neighbour's zone.
+                if neighbour in crowd:
+                    nx, ny = grid.cell_to_world(neighbour)
+                    if hypot(nx - pose[0], ny - pose[1]) > 0.6:
+                        continue
                 seen.add(neighbour)
                 queue.append((neighbour, travelled + grid.spec.resolution))
         best = best if best is not None else fallback

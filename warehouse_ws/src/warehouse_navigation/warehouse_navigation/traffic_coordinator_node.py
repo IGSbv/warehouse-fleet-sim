@@ -9,7 +9,7 @@ from rclpy.qos import qos_profile_sensor_data
 from std_msgs.msg import Bool
 
 from .grid_map import WarehouseGridMap
-from .traffic import TimeSpaceReservationTable, standoffs
+from .traffic import AvoidOrder, TimeSpaceReservationTable, dilate, standoffs
 
 BODY_RADIUS = 0.40  # cells whose centre is this close to a robot are under its body
 
@@ -38,6 +38,10 @@ class TrafficCoordinator(Node):
         self.poses: dict[str, tuple[float, float, float]] = {}
         self.last_avoid: dict[str, float] = {}
         self.still_since: dict[str, float] = {}
+        # (victim, blocker) -> times the victim was ordered to give way; when a
+        # standoff survives two orders the other robot gives way instead
+        # (measurement attempt 7: the victim's only spot was past the blocker).
+        self.order_history: dict[tuple[str, str], list[float]] = {}
         self.last_log: dict[tuple[str, str], float] = {}
         # ``publishers`` is a read-only property on rclpy.node.Node; keep this
         # collection under an application-specific name.
@@ -117,8 +121,20 @@ class TrafficCoordinator(Node):
         ordered = {o.robot_id for o in orders}
         orders += [o for o in standoffs(self.paths, bodies, positions, still_for) if o.robot_id not in ordered]
         for order in orders:
+            if len(order.blockers) == 1:
+                other = order.blockers[0]
+                sent = [t for t in self.order_history.get((order.robot_id, other), []) if now - t < 60.0]
+                if len(sent) >= 2 and other in self.paths:
+                    self.order_history.pop((order.robot_id, other), None)
+                    order = AvoidOrder(other, frozenset(dilate(bodies.get(order.robot_id, ()), 2)
+                                                        | dilate(self.paths.get(order.robot_id, [])[:8], 1)),
+                                       order.reason + f' (swapped: {order.robot_id} could not get clear)',
+                                       (order.robot_id,))
             if now - self.last_avoid.get(order.robot_id, -1e9) < cooldown:
                 continue
+            if len(order.blockers) == 1:
+                key = (order.robot_id, order.blockers[0])
+                self.order_history[key] = [t for t in self.order_history.get(key, []) if now - t < 60.0] + [now]
             self.last_avoid[order.robot_id] = now
             message = Path()
             message.header.stamp = self.get_clock().now().to_msg()
